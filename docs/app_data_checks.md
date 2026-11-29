@@ -1,24 +1,28 @@
 # App Data Validation Report
 
-**Total files in `data/app/`:** 10
+**Total files in `data/app/`:** 14
 
-**Total size of `data/app/`:** 2.50 MB
+**Total size of `data/app/`:** 3.18 MB
 ✅ **Validation Pass:** Total size is well under 50 MB limit.
 
 ## 1. Output Files Summary
 
-| Output File | Rows | Columns | Size (KB) |
+| Output File | Rows / Features | Columns | Size (KB) |
 | :--- | ---: | ---: | ---: |
-| `app_dropout.csv` | 3,734 | 13 | 461.6 |
-| `app_dropout_district.csv` | 590 | 14 | 66.6 |
-| `app_dropout_kerala.csv` | 47 | 13 | 5.0 |
-| `app_mpi.csv` | 864 | 7 | 51.1 |
-| `app_national.csv` | 4,316 | 14 | 835.5 |
-| `app_national_retention.csv` | 75 | 13 | 8.9 |
-| `app_ptr.csv` | 10,546 | 5 | 482.5 |
-| `app_retention.csv` | 2,712 | 13 | 331.0 |
-| `app_state_lookup.csv` | 110 | 2 | 3.5 |
-| `app_transition.csv` | 2,277 | 13 | 313.9 |
+| `app_dropout.csv` | 3,734 rows | 15 | 519.1 |
+| `app_dropout_district.csv` | 590 rows | 14 | 66.6 |
+| `app_dropout_kerala.csv` | 47 rows | 13 | 5.0 |
+| `app_mpi.csv` | 864 rows | 7 | 51.1 |
+| `app_national.csv` | 4,316 rows | 15 | 858.8 |
+| `app_national_rates.csv` | 1,380 rows | 15 | 247.1 |
+| `app_national_retention.csv` | 75 rows | 14 | 9.3 |
+| `app_ptr.csv` | 10,546 rows | 5 | 473.0 |
+| `app_retention.csv` | 2,712 rows | 14 | 344.6 |
+| `app_state_lookup.csv` | 110 rows | 2 | 3.5 |
+| `app_transition.csv` | 2,277 rows | 14 | 325.3 |
+| `heatmap_secondary.csv` | 253 rows | 4 | 9.3 |
+| `india_states.geojson` | 38 features | N/A | 347.3 |
+| `state_geo_mapping.csv` | 39 rows | 3 | 1.2 |
 
 ## 2. Duplicate Rows Validation
 
@@ -38,10 +42,12 @@ Checking uniqueness on primary key `(state, year, level, gender, social_category
 | `app_dropout_kerala.csv` | 0.00 | 1.35 | 0 | 3 | 0 |
 | `app_mpi.csv` | 0.00 | 56.00 | 0 | 6 | 0 |
 | `app_national.csv` | 0.00 | 1277899944.00 | 0 | 1 | 2,929 |
+| `app_national_rates.csv` | 0.00 | 871.00 | 0 | 1 | 5 |
 | `app_national_retention.csv` | 40.00 | 98.40 | 0 | 0 | 0 |
-| `app_ptr.csv` | 0.00 | 239.00 | 0 | 3,234 | 3 |
+| `app_ptr.csv` | 1.00 | 239.00 | 3,234 | 0 | 3 |
 | `app_retention.csv` | 10.60 | 100.00 | 27 | 0 | 0 |
 | `app_transition.csv` | 31.30 | 119.61 | 9 | 0 | 96 |
+| `heatmap_secondary.csv` | 0.00 | 34.30 | 0 | 4 | 0 |
 
 ## 4. Exact Zeros by Educational Level × Academic Year
 
@@ -57,11 +63,15 @@ Checking uniqueness on primary key `(state, year, level, gender, social_category
 
 ### `app_retention.csv` (Total Zeros: 0)
 
-No exact zeros present.
+No exact zeros present (or all placeholder zeros converted to NaN) ✅
 
 ### `app_transition.csv` (Total Zeros: 0)
 
-No exact zeros present.
+No exact zeros present (or all placeholder zeros converted to NaN) ✅
+
+### `app_ptr.csv` (Total Zeros: 0)
+
+No exact zeros present (or all placeholder zeros converted to NaN) ✅
 
 ## 5. Number of States/UTs Covered per Year
 
@@ -71,4 +81,5 @@ No exact zeros present.
 | `app_retention.csv` | 0 | 37 | 36 | 36 | 36 | 36 | 36 | 36 |
 | `app_transition.csv` | 0 | 37 | 36 | 36 | 36 | 36 | 36 | 36 |
 | `app_ptr.csv` | 0 | 37 | 36 | 36 | 36 | 36 | 36 | 36 |
+| `heatmap_secondary.csv` | 0 | 37 | 36 | 36 | 36 | 36 | 36 | 36 |
 

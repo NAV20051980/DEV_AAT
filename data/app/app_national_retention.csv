@@ -1,76 +1,76 @@
-state,year,level,gender,social_category,management,value,unit,method_series,break_flag,source_id,pre_merger,value_gt_100
-India,2019-20,Primary,Boys,All Categories,All Managements,86.5,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Primary,Girls,All Categories,All Managements,87.5,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Primary,Total,All Categories,All Managements,87.0,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Elementary,Boys,All Categories,All Managements,73.8,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Elementary,Girls,All Categories,All Managements,75.5,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Elementary,Total,All Categories,All Managements,74.6,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Secondary,Boys,All Categories,All Managements,59.5,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Secondary,Girls,All Categories,All Managements,59.6,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Secondary,Total,All Categories,All Managements,59.6,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Higher Secondary,Boys,All Categories,All Managements,40.0,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Higher Secondary,Girls,All Categories,All Managements,40.4,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2019-20,Higher Secondary,Total,All Categories,All Managements,40.2,percent,school_wise,False,S28e0e5f1c258,False,False
-India,2020-21,Primary,Boys,All Categories,All Managements,94.7,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Primary,Girls,All Categories,All Managements,95.9,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Primary,Total,All Categories,All Managements,95.3,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Elementary,Boys,All Categories,All Managements,79.9,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Elementary,Girls,All Categories,All Managements,82.1,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Elementary,Total,All Categories,All Managements,80.9,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Secondary,Boys,All Categories,All Managements,61.9,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Secondary,Girls,All Categories,All Managements,61.1,percent,school_wise,False,S90538b629159,False,False
-India,2020-21,Secondary,Total,All Categories,All Managements,61.5,percent,school_wise,False,S90538b629159,False,False
-India,2021-22,Primary,Boys,All Categories,All Managements,94.9,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Primary,Girls,All Categories,All Managements,96.0,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Primary,Total,All Categories,All Managements,95.4,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Elementary,Boys,All Categories,All Managements,80.5,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Elementary,Girls,All Categories,All Managements,82.1,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Elementary,Total,All Categories,All Managements,81.2,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Secondary,Boys,All Categories,All Managements,64.9,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Secondary,Girls,All Categories,All Managements,64.5,percent,school_wise,False,Sedbd0c671826,False,False
-India,2021-22,Secondary,Total,All Categories,All Managements,64.7,percent,school_wise,False,Sedbd0c671826,False,False
-India,2022-23,Primary,Boys,All Categories,All Managements,90.7,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Primary,Girls,All Categories,All Managements,91.2,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Primary,Total,All Categories,All Managements,90.9,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Elementary,Boys,All Categories,All Managements,75.2,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Elementary,Girls,All Categories,All Managements,76.4,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Elementary,Total,All Categories,All Managements,75.8,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Secondary,Boys,All Categories,All Managements,64.9,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Secondary,Girls,All Categories,All Managements,66.1,percent,student_wise,True,S118168af9f78,False,False
-India,2022-23,Secondary,Total,All Categories,All Managements,65.5,percent,student_wise,True,S118168af9f78,False,False
-India,2023-24,Foundational,Boys,All Categories,All Managements,97.6,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Foundational,Girls,All Categories,All Managements,98.4,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Foundational,Total,All Categories,All Managements,98.0,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Preparatory,Boys,All Categories,All Managements,85.1,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Preparatory,Girls,All Categories,All Managements,85.7,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Preparatory,Total,All Categories,All Managements,85.4,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Middle,Boys,All Categories,All Managements,77.3,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Middle,Girls,All Categories,All Managements,78.9,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Middle,Total,All Categories,All Managements,78.0,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Secondary,Boys,All Categories,All Managements,43.8,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Secondary,Girls,All Categories,All Managements,47.5,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2023-24,Secondary,Total,All Categories,All Managements,45.6,percent,student_wise,True,Sfcfd7b75b7a1,False,False
-India,2024-25,Primary,Boys,All Categories,All Managements,91.5,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Primary,Girls,All Categories,All Managements,93.4,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Primary,Total,All Categories,All Managements,92.4,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Elementary,Boys,All Categories,All Managements,81.5,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Elementary,Girls,All Categories,All Managements,84.2,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Elementary,Total,All Categories,All Managements,82.8,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Secondary,Boys,All Categories,All Managements,61.7,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Secondary,Girls,All Categories,All Managements,64.2,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Secondary,Total,All Categories,All Managements,62.9,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Higher Secondary,Boys,All Categories,All Managements,45.0,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Higher Secondary,Girls,All Categories,All Managements,49.6,percent,student_wise,True,S2a67b302a162,False,False
-India,2024-25,Higher Secondary,Total,All Categories,All Managements,47.2,percent,student_wise,True,S2a67b302a162,False,False
-India,2025-26,Primary,Boys,All Categories,All Managements,90.1,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Primary,Girls,All Categories,All Managements,92.2,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Primary,Total,All Categories,All Managements,91.1,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Elementary,Boys,All Categories,All Managements,82.5,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Elementary,Girls,All Categories,All Managements,85.1,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Elementary,Total,All Categories,All Managements,83.7,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Secondary,Boys,All Categories,All Managements,67.8,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Secondary,Girls,All Categories,All Managements,71.9,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Secondary,Total,All Categories,All Managements,69.8,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Higher Secondary,Boys,All Categories,All Managements,49.2,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Higher Secondary,Girls,All Categories,All Managements,55.0,percent,student_wise,True,Sc929e212ed3d,False,False
-India,2025-26,Higher Secondary,Total,All Categories,All Managements,51.9,percent,student_wise,True,Sc929e212ed3d,False,False
+state,year,level,gender,social_category,management,value,unit,method_series,break_flag,source_id,pre_merger,value_gt_100,is_standard_level
+India,2019-20,Primary,Boys,All Categories,All Managements,86.5,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Primary,Girls,All Categories,All Managements,87.5,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Primary,Total,All Categories,All Managements,87.0,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Elementary,Boys,All Categories,All Managements,73.8,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Elementary,Girls,All Categories,All Managements,75.5,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Elementary,Total,All Categories,All Managements,74.6,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Secondary,Boys,All Categories,All Managements,59.5,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Secondary,Girls,All Categories,All Managements,59.6,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Secondary,Total,All Categories,All Managements,59.6,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Higher Secondary,Boys,All Categories,All Managements,40.0,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Higher Secondary,Girls,All Categories,All Managements,40.4,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2019-20,Higher Secondary,Total,All Categories,All Managements,40.2,percent,school_wise,False,S28e0e5f1c258,False,False,True
+India,2020-21,Primary,Boys,All Categories,All Managements,94.7,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Primary,Girls,All Categories,All Managements,95.9,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Primary,Total,All Categories,All Managements,95.3,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Elementary,Boys,All Categories,All Managements,79.9,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Elementary,Girls,All Categories,All Managements,82.1,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Elementary,Total,All Categories,All Managements,80.9,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Secondary,Boys,All Categories,All Managements,61.9,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Secondary,Girls,All Categories,All Managements,61.1,percent,school_wise,False,S90538b629159,False,False,True
+India,2020-21,Secondary,Total,All Categories,All Managements,61.5,percent,school_wise,False,S90538b629159,False,False,True
+India,2021-22,Primary,Boys,All Categories,All Managements,94.9,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Primary,Girls,All Categories,All Managements,96.0,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Primary,Total,All Categories,All Managements,95.4,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Elementary,Boys,All Categories,All Managements,80.5,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Elementary,Girls,All Categories,All Managements,82.1,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Elementary,Total,All Categories,All Managements,81.2,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Secondary,Boys,All Categories,All Managements,64.9,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Secondary,Girls,All Categories,All Managements,64.5,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2021-22,Secondary,Total,All Categories,All Managements,64.7,percent,school_wise,False,Sedbd0c671826,False,False,True
+India,2022-23,Primary,Boys,All Categories,All Managements,90.7,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Primary,Girls,All Categories,All Managements,91.2,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Primary,Total,All Categories,All Managements,90.9,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Elementary,Boys,All Categories,All Managements,75.2,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Elementary,Girls,All Categories,All Managements,76.4,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Elementary,Total,All Categories,All Managements,75.8,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Secondary,Boys,All Categories,All Managements,64.9,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Secondary,Girls,All Categories,All Managements,66.1,percent,student_wise,True,S118168af9f78,False,False,True
+India,2022-23,Secondary,Total,All Categories,All Managements,65.5,percent,student_wise,True,S118168af9f78,False,False,True
+India,2023-24,Foundational,Boys,All Categories,All Managements,97.6,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Foundational,Girls,All Categories,All Managements,98.4,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Foundational,Total,All Categories,All Managements,98.0,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Preparatory,Boys,All Categories,All Managements,85.1,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Preparatory,Girls,All Categories,All Managements,85.7,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Preparatory,Total,All Categories,All Managements,85.4,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Middle,Boys,All Categories,All Managements,77.3,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Middle,Girls,All Categories,All Managements,78.9,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Middle,Total,All Categories,All Managements,78.0,percent,student_wise,True,Sfcfd7b75b7a1,False,False,False
+India,2023-24,Secondary,Boys,All Categories,All Managements,43.8,percent,student_wise,True,Sfcfd7b75b7a1,False,False,True
+India,2023-24,Secondary,Girls,All Categories,All Managements,47.5,percent,student_wise,True,Sfcfd7b75b7a1,False,False,True
+India,2023-24,Secondary,Total,All Categories,All Managements,45.6,percent,student_wise,True,Sfcfd7b75b7a1,False,False,True
+India,2024-25,Primary,Boys,All Categories,All Managements,91.5,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Primary,Girls,All Categories,All Managements,93.4,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Primary,Total,All Categories,All Managements,92.4,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Elementary,Boys,All Categories,All Managements,81.5,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Elementary,Girls,All Categories,All Managements,84.2,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Elementary,Total,All Categories,All Managements,82.8,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Secondary,Boys,All Categories,All Managements,61.7,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Secondary,Girls,All Categories,All Managements,64.2,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Secondary,Total,All Categories,All Managements,62.9,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Higher Secondary,Boys,All Categories,All Managements,45.0,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Higher Secondary,Girls,All Categories,All Managements,49.6,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2024-25,Higher Secondary,Total,All Categories,All Managements,47.2,percent,student_wise,True,S2a67b302a162,False,False,True
+India,2025-26,Primary,Boys,All Categories,All Managements,90.1,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Primary,Girls,All Categories,All Managements,92.2,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Primary,Total,All Categories,All Managements,91.1,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Elementary,Boys,All Categories,All Managements,82.5,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Elementary,Girls,All Categories,All Managements,85.1,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Elementary,Total,All Categories,All Managements,83.7,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Secondary,Boys,All Categories,All Managements,67.8,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Secondary,Girls,All Categories,All Managements,71.9,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Secondary,Total,All Categories,All Managements,69.8,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Higher Secondary,Boys,All Categories,All Managements,49.2,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Higher Secondary,Girls,All Categories,All Managements,55.0,percent,student_wise,True,Sc929e212ed3d,False,False,True
+India,2025-26,Higher Secondary,Total,All Categories,All Managements,51.9,percent,student_wise,True,Sc929e212ed3d,False,False,True

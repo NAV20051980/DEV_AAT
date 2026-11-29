@@ -1,0 +1,40 @@
+clean_name,geojson_name,matched
+Andaman and Nicobar Islands,Andaman and Nicobar Islands,True
+Andhra Pradesh,Andhra Pradesh,True
+Arunachal Pradesh,Arunachal Pradesh,True
+Assam,Assam,True
+Bihar,Bihar,True
+Chandigarh,Chandigarh,True
+Chhattisgarh,Chhattisgarh,True
+Dadra and Nagar Haveli,Dadra and Nagar Haveli,True
+Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli and Daman and Diu,True
+Daman and Diu,Daman and Diu,True
+Delhi,Delhi,True
+Goa,Goa,True
+Gujarat,Gujarat,True
+Haryana,Haryana,True
+Himachal Pradesh,Himachal Pradesh,True
+India,N/A (National aggregate),False
+Jammu and Kashmir,Jammu and Kashmir,True
+Jharkhand,Jharkhand,True
+Karnataka,Karnataka,True
+Kerala,Kerala,True
+Ladakh,Ladakh,True
+Lakshadweep,Lakshadweep,True
+Madhya Pradesh,Madhya Pradesh,True
+Maharashtra,Maharashtra,True
+Manipur,Manipur,True
+Meghalaya,Meghalaya,True
+Mizoram,Mizoram,True
+Nagaland,Nagaland,True
+Odisha,Odisha,True
+Puducherry,Puducherry,True
+Punjab,Punjab,True
+Rajasthan,Rajasthan,True
+Sikkim,Sikkim,True
+Tamil Nadu,Tamil Nadu,True
+Telangana,Telangana,True
+Tripura,Tripura,True
+Uttar Pradesh,Uttar Pradesh,True
+Uttarakhand,Uttarakhand,True
+West Bengal,West Bengal,True
