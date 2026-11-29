@@ -1,0 +1,591 @@
+state,district,year,level,gender,social_category,management,value,unit,method_series,break_flag,source_id,pre_merger,value_gt_100
+Kerala,Thiruvananthapuram,2019-20,,Not specified,SC,Government,0.14,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,SC,Government Aided,0.19,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,SC,Private Unaided,0.29,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,SC,All Managements,0.17,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,Government,0.09,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,Government Aided,0.04,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,Private Unaided,0.2,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,All Managements,0.07,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,SC,Government,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,SC,All Managements,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Alappuzha,2019-20,,Not specified,SC,Government,0.01,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Alappuzha,2019-20,,Not specified,SC,Government Aided,0.02,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Alappuzha,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Alappuzha,2019-20,,Not specified,SC,All Managements,0.02,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kottayam,2019-20,,Not specified,SC,Government,0.19,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kottayam,2019-20,,Not specified,SC,Government Aided,0.1,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kottayam,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kottayam,2019-20,,Not specified,SC,All Managements,0.12,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Idukky,2019-20,,Not specified,SC,Government,0.56,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Idukky,2019-20,,Not specified,SC,Government Aided,0.39,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Idukky,2019-20,,Not specified,SC,Private Unaided,0.09,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Idukky,2019-20,,Not specified,SC,All Managements,0.44,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Ernakulam,2019-20,,Not specified,SC,Government,0.3,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Ernakulam,2019-20,,Not specified,SC,Government Aided,0.08,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Ernakulam,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Ernakulam,2019-20,,Not specified,SC,All Managements,0.14,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thrissur,2019-20,,Not specified,SC,Government,0.02,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thrissur,2019-20,,Not specified,SC,Government Aided,0.03,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thrissur,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Thrissur,2019-20,,Not specified,SC,All Managements,0.02,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Palakkad,2019-20,,Not specified,SC,Government,0.27,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Palakkad,2019-20,,Not specified,SC,Government Aided,0.14,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Palakkad,2019-20,,Not specified,SC,Private Unaided,0.06,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Palakkad,2019-20,,Not specified,SC,All Managements,0.19,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Malappuram,2019-20,,Not specified,SC,Government,0.06,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Malappuram,2019-20,,Not specified,SC,Government Aided,0.02,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Malappuram,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Malappuram,2019-20,,Not specified,SC,All Managements,0.04,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kozhikode,2019-20,,Not specified,SC,Government,0.13,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kozhikode,2019-20,,Not specified,SC,Government Aided,0.09,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kozhikode,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kozhikode,2019-20,,Not specified,SC,All Managements,0.1,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Wayanad,2019-20,,Not specified,SC,Government,0.12,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Wayanad,2019-20,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Wayanad,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Wayanad,2019-20,,Not specified,SC,All Managements,0.06,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kannur,2019-20,,Not specified,SC,Government,0.03,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kannur,2019-20,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kannur,2019-20,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kannur,2019-20,,Not specified,SC,All Managements,0.01,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kasaragod,2019-20,,Not specified,SC,Government,0.2,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kasaragod,2019-20,,Not specified,SC,Government Aided,3.22,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kasaragod,2019-20,,Not specified,SC,Private Unaided,3.28,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,Kasaragod,2019-20,,Not specified,SC,All Managements,1.59,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,2,2019-20,,Not specified,ST,Government,5.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2,2019-20,,Not specified,ST,Government Aided,8.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2,2019-20,,Not specified,ST,Private Unaided,11.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2,2019-20,,Not specified,ST,All Managements,14.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,ST,Government,0.38,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,ST,Government Aided,0.92,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,ST,Private Unaided,0.56,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,ST,All Managements,0.52,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,Government,0.17,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,Government Aided,0.29,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,All Managements,0.21,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,ST,Government,0.21,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,ST,Government Aided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Pathanamthitta,2019-20,,Not specified,ST,All Managements,0.11,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Alappuzha,2019-20,,Not specified,ST,Government,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Alappuzha,2019-20,,Not specified,ST,Government Aided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Alappuzha,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Alappuzha,2019-20,,Not specified,ST,All Managements,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kottayam,2019-20,,Not specified,ST,Government,0.26,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kottayam,2019-20,,Not specified,ST,Government Aided,0.63,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kottayam,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kottayam,2019-20,,Not specified,ST,All Managements,0.5,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Idukky,2019-20,,Not specified,ST,Government,1.8,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Idukky,2019-20,,Not specified,ST,Government Aided,1.4,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Idukky,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Idukky,2019-20,,Not specified,ST,All Managements,1.58,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Ernakulam,2019-20,,Not specified,ST,Government,0.82,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Ernakulam,2019-20,,Not specified,ST,Government Aided,1.35,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Ernakulam,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Ernakulam,2019-20,,Not specified,ST,All Managements,1.04,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thrissur,2019-20,,Not specified,ST,Government,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thrissur,2019-20,,Not specified,ST,Government Aided,0.37,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thrissur,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Thrissur,2019-20,,Not specified,ST,All Managements,0.15,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Palakkad,2019-20,,Not specified,ST,Government,1.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Palakkad,2019-20,,Not specified,ST,Government Aided,1.34,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Palakkad,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Palakkad,2019-20,,Not specified,ST,All Managements,1.03,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Malappuram,2019-20,,Not specified,ST,Government,1.94,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Malappuram,2019-20,,Not specified,ST,Government Aided,2.93,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Malappuram,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Malappuram,2019-20,,Not specified,ST,All Managements,2.32,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kozhikode,2019-20,,Not specified,ST,Government,1.67,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kozhikode,2019-20,,Not specified,ST,Government Aided,1.57,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kozhikode,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kozhikode,2019-20,,Not specified,ST,All Managements,1.57,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Wayanad,2019-20,,Not specified,ST,Government,2.16,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Wayanad,2019-20,,Not specified,ST,Government Aided,1.12,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Wayanad,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Wayanad,2019-20,,Not specified,ST,All Managements,1.77,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kannur,2019-20,,Not specified,ST,Government,0.33,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kannur,2019-20,,Not specified,ST,Government Aided,0.35,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kannur,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kannur,2019-20,,Not specified,ST,All Managements,0.34,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kasaragod,2019-20,,Not specified,ST,Government,0.39,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kasaragod,2019-20,,Not specified,ST,Government Aided,0.22,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kasaragod,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kasaragod,2019-20,,Not specified,ST,All Managements,0.32,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,Government,0.05,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,Government Aided,0.02,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,Private Unaided,0.1,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,Kollam,2019-20,,Not specified,SC,All Managements,0.04,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,Kasaragod,2019-20,,Not specified,SC,Government Aided,0.27,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,Kasaragod,2019-20,,Not specified,SC,All Managements,0.28,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,Thiruvananthapuram,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,Government,0.84,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,Government Aided,1.43,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,Kollam,2019-20,,Not specified,ST,All Managements,1.04,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,SC,Government,0.05,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,SC,Private Unaided,0.04,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,SC,All Managements,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kollam,2021-22,,Not specified,SC,Government,0.02,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kollam,2021-22,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kollam,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kollam,2021-22,,Not specified,SC,All Managements,0.01,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,SC,Government,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,SC,All Managements,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Alappuzha,2021-22,,Not specified,SC,Government,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Alappuzha,2021-22,,Not specified,SC,Government Aided,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Alappuzha,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Alappuzha,2021-22,,Not specified,SC,All Managements,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kottayam,2021-22,,Not specified,SC,Government,0.24,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kottayam,2021-22,,Not specified,SC,Government Aided,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kottayam,2021-22,,Not specified,SC,Private Unaided,0.19,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kottayam,2021-22,,Not specified,SC,All Managements,0.09,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Idukky,2021-22,,Not specified,SC,Government,0.08,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Idukky,2021-22,,Not specified,SC,Government Aided,0.22,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Idukky,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Idukky,2021-22,,Not specified,SC,All Managements,0.14,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Ernakulam,2021-22,,Not specified,SC,Government,0.11,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Ernakulam,2021-22,,Not specified,SC,Government Aided,0.09,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Ernakulam,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Ernakulam,2021-22,,Not specified,SC,All Managements,0.09,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thrissur,2021-22,,Not specified,SC,Government,0.02,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thrissur,2021-22,,Not specified,SC,Government Aided,0.04,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thrissur,2021-22,,Not specified,SC,Private Unaided,0.07,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Thrissur,2021-22,,Not specified,SC,All Managements,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Palakkad,2021-22,,Not specified,SC,Government,0.06,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Palakkad,2021-22,,Not specified,SC,Government Aided,0.02,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Palakkad,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Palakkad,2021-22,,Not specified,SC,All Managements,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Malappuram,2021-22,,Not specified,SC,Government,0.01,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Malappuram,2021-22,,Not specified,SC,Government Aided,0.02,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Malappuram,2021-22,,Not specified,SC,Private Unaided,0.23,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Malappuram,2021-22,,Not specified,SC,All Managements,0.02,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kozhikode,2021-22,,Not specified,SC,Government,0.01,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kozhikode,2021-22,,Not specified,SC,Government Aided,0.01,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kozhikode,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kozhikode,2021-22,,Not specified,SC,All Managements,0.01,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Wayanad,2021-22,,Not specified,SC,Government,0.11,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Wayanad,2021-22,,Not specified,SC,Government Aided,0.1,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Wayanad,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Wayanad,2021-22,,Not specified,SC,All Managements,0.1,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kannur,2021-22,,Not specified,SC,Government,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kannur,2021-22,,Not specified,SC,Government Aided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kannur,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kannur,2021-22,,Not specified,SC,All Managements,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kasaragod,2021-22,,Not specified,SC,Government,0.15,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kasaragod,2021-22,,Not specified,SC,Government Aided,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kasaragod,2021-22,,Not specified,SC,Private Unaided,0.0,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,Kasaragod,2021-22,,Not specified,SC,All Managements,0.09,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,2,2021-22,,Not specified,ST,Government,5.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2,2021-22,,Not specified,ST,Government Aided,8.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2,2021-22,,Not specified,ST,Private Unaided,11.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2,2021-22,,Not specified,ST,All Managements,14.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,ST,Government,0.05,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,ST,Government Aided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thiruvananthapuram,2021-22,,Not specified,ST,All Managements,0.04,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kollam,2021-22,,Not specified,ST,Government,0.2,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kollam,2021-22,,Not specified,ST,Government Aided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kollam,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kollam,2021-22,,Not specified,ST,All Managements,0.11,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,ST,Government,0.22,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,ST,Government Aided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Pathanamthitta,2021-22,,Not specified,ST,All Managements,0.11,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Alappuzha,2021-22,,Not specified,ST,Government,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Alappuzha,2021-22,,Not specified,ST,Government Aided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Alappuzha,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Alappuzha,2021-22,,Not specified,ST,All Managements,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kottayam,2021-22,,Not specified,ST,Government,0.14,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kottayam,2021-22,,Not specified,ST,Government Aided,0.07,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kottayam,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kottayam,2021-22,,Not specified,ST,All Managements,0.1,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Idukky,2021-22,,Not specified,ST,Government,0.86,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Idukky,2021-22,,Not specified,ST,Government Aided,0.22,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Idukky,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Idukky,2021-22,,Not specified,ST,All Managements,0.62,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Ernakulam,2021-22,,Not specified,ST,Government,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Ernakulam,2021-22,,Not specified,ST,Government Aided,0.55,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Ernakulam,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Ernakulam,2021-22,,Not specified,ST,All Managements,0.26,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thrissur,2021-22,,Not specified,ST,Government,0.52,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thrissur,2021-22,,Not specified,ST,Government Aided,2.15,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thrissur,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thrissur,2021-22,,Not specified,ST,All Managements,1.12,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Palakkad,2021-22,,Not specified,ST,Government,0.15,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Palakkad,2021-22,,Not specified,ST,Government Aided,0.6,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Palakkad,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Palakkad,2021-22,,Not specified,ST,All Managements,0.29,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Malappuram,2021-22,,Not specified,ST,Government,2.32,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Malappuram,2021-22,,Not specified,ST,Government Aided,1.06,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Malappuram,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Malappuram,2021-22,,Not specified,ST,All Managements,1.81,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kozhikode,2021-22,,Not specified,ST,Government,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kozhikode,2021-22,,Not specified,ST,Government Aided,0.1,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kozhikode,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kozhikode,2021-22,,Not specified,ST,All Managements,0.06,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Wayanad,2021-22,,Not specified,ST,Government,0.33,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Wayanad,2021-22,,Not specified,ST,Government Aided,0.11,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Wayanad,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Wayanad,2021-22,,Not specified,ST,All Managements,0.25,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kannur,2021-22,,Not specified,ST,Government,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kannur,2021-22,,Not specified,ST,Government Aided,0.03,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kannur,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kannur,2021-22,,Not specified,ST,All Managements,0.02,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kasaragod,2021-22,,Not specified,ST,Government,0.08,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kasaragod,2021-22,,Not specified,ST,Government Aided,0.05,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kasaragod,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Kasaragod,2021-22,,Not specified,ST,All Managements,0.06,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,SC,Government,0.02,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,SC,Government Aided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,SC,All Managements,0.01,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kollam,2022-23,,Not specified,SC,Government,0.06,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kollam,2022-23,,Not specified,SC,Government Aided,0.01,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kollam,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kollam,2022-23,,Not specified,SC,All Managements,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,SC,Government,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,SC,Government Aided,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,SC,All Managements,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Alappuzha,2022-23,,Not specified,SC,Government,0.02,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Alappuzha,2022-23,,Not specified,SC,Government Aided,0.05,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Alappuzha,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Alappuzha,2022-23,,Not specified,SC,All Managements,0.04,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kottayam,2022-23,,Not specified,SC,Government,0.11,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kottayam,2022-23,,Not specified,SC,Government Aided,0.05,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kottayam,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kottayam,2022-23,,Not specified,SC,All Managements,0.06,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Idukky,2022-23,,Not specified,SC,Government,0.55,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Idukky,2022-23,,Not specified,SC,Government Aided,0.31,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Idukky,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Idukky,2022-23,,Not specified,SC,All Managements,0.4,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Ernakulam,2022-23,,Not specified,SC,Government,0.15,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Ernakulam,2022-23,,Not specified,SC,Government Aided,0.14,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Ernakulam,2022-23,,Not specified,SC,Private Unaided,0.05,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Ernakulam,2022-23,,Not specified,SC,All Managements,0.14,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thrissur,2022-23,,Not specified,SC,Government,0.04,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thrissur,2022-23,,Not specified,SC,Government Aided,0.04,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thrissur,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Thrissur,2022-23,,Not specified,SC,All Managements,0.04,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Palakkad,2022-23,,Not specified,SC,Government,0.1,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Palakkad,2022-23,,Not specified,SC,Government Aided,0.09,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Palakkad,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Palakkad,2022-23,,Not specified,SC,All Managements,0.09,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Malappuram,2022-23,,Not specified,SC,Government,0.04,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Malappuram,2022-23,,Not specified,SC,Government Aided,0.02,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Malappuram,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Malappuram,2022-23,,Not specified,SC,All Managements,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kozhikode,2022-23,,Not specified,SC,Government,0.02,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kozhikode,2022-23,,Not specified,SC,Government Aided,0.01,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kozhikode,2022-23,,Not specified,SC,Private Unaided,0.3,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kozhikode,2022-23,,Not specified,SC,All Managements,0.02,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Wayanad,2022-23,,Not specified,SC,Government,0.19,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Wayanad,2022-23,,Not specified,SC,Government Aided,0.1,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Wayanad,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Wayanad,2022-23,,Not specified,SC,All Managements,0.15,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kannur,2022-23,,Not specified,SC,Government,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kannur,2022-23,,Not specified,SC,Government Aided,0.05,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kannur,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kannur,2022-23,,Not specified,SC,All Managements,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kasaragod,2022-23,,Not specified,SC,Government,0.15,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kasaragod,2022-23,,Not specified,SC,Government Aided,0.03,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kasaragod,2022-23,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,Kasaragod,2022-23,,Not specified,SC,All Managements,0.09,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,2,2022-23,,Not specified,ST,Government,5.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2,2022-23,,Not specified,ST,Government Aided,8.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2,2022-23,,Not specified,ST,Private Unaided,11.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2,2022-23,,Not specified,ST,All Managements,14.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,ST,Government,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thiruvananthapuram,2022-23,,Not specified,ST,All Managements,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kollam,2022-23,,Not specified,ST,Government,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kollam,2022-23,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kollam,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kollam,2022-23,,Not specified,ST,All Managements,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,ST,Government,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Pathanamthitta,2022-23,,Not specified,ST,All Managements,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Alappuzha,2022-23,,Not specified,ST,Government,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Alappuzha,2022-23,,Not specified,ST,Government Aided,1.34,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Alappuzha,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Alappuzha,2022-23,,Not specified,ST,All Managements,0.68,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kottayam,2022-23,,Not specified,ST,Government,0.14,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kottayam,2022-23,,Not specified,ST,Government Aided,0.16,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kottayam,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kottayam,2022-23,,Not specified,ST,All Managements,0.15,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Idukky,2022-23,,Not specified,ST,Government,0.56,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Idukky,2022-23,,Not specified,ST,Government Aided,0.59,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Idukky,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Idukky,2022-23,,Not specified,ST,All Managements,0.55,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Ernakulam,2022-23,,Not specified,ST,Government,0.13,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Ernakulam,2022-23,,Not specified,ST,Government Aided,0.42,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Ernakulam,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Ernakulam,2022-23,,Not specified,ST,All Managements,0.26,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thrissur,2022-23,,Not specified,ST,Government,0.77,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thrissur,2022-23,,Not specified,ST,Government Aided,1.64,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thrissur,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thrissur,2022-23,,Not specified,ST,All Managements,1.09,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Palakkad,2022-23,,Not specified,ST,Government,0.95,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Palakkad,2022-23,,Not specified,ST,Government Aided,1.24,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Palakkad,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Palakkad,2022-23,,Not specified,ST,All Managements,1.01,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Malappuram,2022-23,,Not specified,ST,Government,0.52,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Malappuram,2022-23,,Not specified,ST,Government Aided,0.82,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Malappuram,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Malappuram,2022-23,,Not specified,ST,All Managements,0.64,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kozhikode,2022-23,,Not specified,ST,Government,0.36,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kozhikode,2022-23,,Not specified,ST,Government Aided,0.2,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kozhikode,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kozhikode,2022-23,,Not specified,ST,All Managements,0.26,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Wayanad,2022-23,,Not specified,ST,Government,0.68,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Wayanad,2022-23,,Not specified,ST,Government Aided,0.39,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Wayanad,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Wayanad,2022-23,,Not specified,ST,All Managements,0.57,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kannur,2022-23,,Not specified,ST,Government,0.45,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kannur,2022-23,,Not specified,ST,Government Aided,0.54,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kannur,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kannur,2022-23,,Not specified,ST,All Managements,0.49,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kasaragod,2022-23,,Not specified,ST,Government,0.2,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kasaragod,2022-23,,Not specified,ST,Government Aided,0.08,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kasaragod,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Kasaragod,2022-23,,Not specified,ST,All Managements,0.15,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,SC,Government,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,SC,Government Aided,0.03,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,SC,All Managements,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kollam,2023-24,,Not specified,SC,Government,0.07,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kollam,2023-24,,Not specified,SC,Government Aided,0.04,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kollam,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kollam,2023-24,,Not specified,SC,All Managements,0.05,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,SC,Government,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,SC,Government Aided,0.04,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,SC,All Managements,0.03,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Alappuzha,2023-24,,Not specified,SC,Government,0.06,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Alappuzha,2023-24,,Not specified,SC,Government Aided,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Alappuzha,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Alappuzha,2023-24,,Not specified,SC,All Managements,0.03,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kottayam,2023-24,,Not specified,SC,Government,0.11,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kottayam,2023-24,,Not specified,SC,Government Aided,0.11,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kottayam,2023-24,,Not specified,SC,Private Unaided,0.2,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kottayam,2023-24,,Not specified,SC,All Managements,0.11,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Idukky,2023-24,,Not specified,SC,Government,0.43,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Idukky,2023-24,,Not specified,SC,Government Aided,0.38,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Idukky,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Idukky,2023-24,,Not specified,SC,All Managements,0.38,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Ernakulam,2023-24,,Not specified,SC,Government,0.17,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Ernakulam,2023-24,,Not specified,SC,Government Aided,0.07,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Ernakulam,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Ernakulam,2023-24,,Not specified,SC,All Managements,0.1,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thrissur,2023-24,,Not specified,SC,Government,0.06,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thrissur,2023-24,,Not specified,SC,Government Aided,0.1,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thrissur,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Thrissur,2023-24,,Not specified,SC,All Managements,0.09,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Palakkad,2023-24,,Not specified,SC,Government,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Palakkad,2023-24,,Not specified,SC,Government Aided,0.03,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Palakkad,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Palakkad,2023-24,,Not specified,SC,All Managements,0.03,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Malappuram,2023-24,,Not specified,SC,Government,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Malappuram,2023-24,,Not specified,SC,Government Aided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Malappuram,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Malappuram,2023-24,,Not specified,SC,All Managements,0.01,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kozhikode,2023-24,,Not specified,SC,Government,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kozhikode,2023-24,,Not specified,SC,Government Aided,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kozhikode,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kozhikode,2023-24,,Not specified,SC,All Managements,0.02,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Wayanad,2023-24,,Not specified,SC,Government,0.35,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Wayanad,2023-24,,Not specified,SC,Government Aided,0.2,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Wayanad,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Wayanad,2023-24,,Not specified,SC,All Managements,0.28,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kannur,2023-24,,Not specified,SC,Government,0.14,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kannur,2023-24,,Not specified,SC,Government Aided,0.05,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kannur,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kannur,2023-24,,Not specified,SC,All Managements,0.08,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kasaragod,2023-24,,Not specified,SC,Government,0.29,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kasaragod,2023-24,,Not specified,SC,Government Aided,0.12,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kasaragod,2023-24,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,Kasaragod,2023-24,,Not specified,SC,All Managements,0.22,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,2,2023-24,,Not specified,ST,Government,5.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2,2023-24,,Not specified,ST,Government Aided,8.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2,2023-24,,Not specified,ST,Private Unaided,11.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2,2023-24,,Not specified,ST,All Managements,14.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,ST,Government,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thiruvananthapuram,2023-24,,Not specified,ST,All Managements,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kollam,2023-24,,Not specified,ST,Government,0.22,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kollam,2023-24,,Not specified,ST,Government Aided,0.66,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kollam,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kollam,2023-24,,Not specified,ST,All Managements,0.44,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,ST,Government,1.51,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,ST,Government Aided,0.23,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Pathanamthitta,2023-24,,Not specified,ST,All Managements,0.87,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Alappuzha,2023-24,,Not specified,ST,Government,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Alappuzha,2023-24,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Alappuzha,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Alappuzha,2023-24,,Not specified,ST,All Managements,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kottayam,2023-24,,Not specified,ST,Government,0.45,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kottayam,2023-24,,Not specified,ST,Government Aided,0.92,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kottayam,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kottayam,2023-24,,Not specified,ST,All Managements,0.75,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Idukky,2023-24,,Not specified,ST,Government,0.8,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Idukky,2023-24,,Not specified,ST,Government Aided,0.55,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Idukky,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Idukky,2023-24,,Not specified,ST,All Managements,0.69,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Ernakulam,2023-24,,Not specified,ST,Government,2.27,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Ernakulam,2023-24,,Not specified,ST,Government Aided,0.67,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Ernakulam,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Ernakulam,2023-24,,Not specified,ST,All Managements,1.39,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thrissur,2023-24,,Not specified,ST,Government,0.77,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thrissur,2023-24,,Not specified,ST,Government Aided,0.22,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thrissur,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thrissur,2023-24,,Not specified,ST,All Managements,0.56,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Palakkad,2023-24,,Not specified,ST,Government,0.56,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Palakkad,2023-24,,Not specified,ST,Government Aided,0.2,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Palakkad,2023-24,,Not specified,ST,Private Unaided,0.17,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Palakkad,2023-24,,Not specified,ST,All Managements,0.41,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Malappuram,2023-24,,Not specified,ST,Government,0.12,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Malappuram,2023-24,,Not specified,ST,Government Aided,0.48,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Malappuram,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Malappuram,2023-24,,Not specified,ST,All Managements,0.27,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kozhikode,2023-24,,Not specified,ST,Government,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kozhikode,2023-24,,Not specified,ST,Government Aided,0.49,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kozhikode,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kozhikode,2023-24,,Not specified,ST,All Managements,0.31,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Wayanad,2023-24,,Not specified,ST,Government,1.2,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Wayanad,2023-24,,Not specified,ST,Government Aided,0.86,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Wayanad,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Wayanad,2023-24,,Not specified,ST,All Managements,1.08,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kannur,2023-24,,Not specified,ST,Government,0.52,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kannur,2023-24,,Not specified,ST,Government Aided,0.71,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kannur,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kannur,2023-24,,Not specified,ST,All Managements,0.62,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kasaragod,2023-24,,Not specified,ST,Government,0.17,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kasaragod,2023-24,,Not specified,ST,Government Aided,0.05,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kasaragod,2023-24,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Kasaragod,2023-24,,Not specified,ST,All Managements,0.12,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,SC,Government,0.03,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,SC,Government Aided,0.02,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,SC,Private Unaided,0.04,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,SC,All Managements,0.03,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kollam,2024-25,,Not specified,SC,Government,0.05,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kollam,2024-25,,Not specified,SC,Government Aided,0.12,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kollam,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kollam,2024-25,,Not specified,SC,All Managements,0.09,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,SC,Government,0.02,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,SC,Government Aided,0.07,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,SC,All Managements,0.05,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Alappuzha,2024-25,,Not specified,SC,Government,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Alappuzha,2024-25,,Not specified,SC,Government Aided,0.02,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Alappuzha,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Alappuzha,2024-25,,Not specified,SC,All Managements,0.01,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kottayam,2024-25,,Not specified,SC,Government,0.12,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kottayam,2024-25,,Not specified,SC,Government Aided,0.04,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kottayam,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kottayam,2024-25,,Not specified,SC,All Managements,0.06,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Idukky,2024-25,,Not specified,SC,Government,0.25,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Idukky,2024-25,,Not specified,SC,Government Aided,0.13,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Idukky,2024-25,,Not specified,SC,Private Unaided,0.12,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Idukky,2024-25,,Not specified,SC,All Managements,0.18,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Ernakulam,2024-25,,Not specified,SC,Government,0.24,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Ernakulam,2024-25,,Not specified,SC,Government Aided,0.09,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Ernakulam,2024-25,,Not specified,SC,Private Unaided,0.11,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Ernakulam,2024-25,,Not specified,SC,All Managements,0.14,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thrissur,2024-25,,Not specified,SC,Government,0.08,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thrissur,2024-25,,Not specified,SC,Government Aided,0.1,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thrissur,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Thrissur,2024-25,,Not specified,SC,All Managements,0.09,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Palakkad,2024-25,,Not specified,SC,Government,0.1,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Palakkad,2024-25,,Not specified,SC,Government Aided,0.05,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Palakkad,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Palakkad,2024-25,,Not specified,SC,All Managements,0.07,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Malappuram,2024-25,,Not specified,SC,Government,0.06,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Malappuram,2024-25,,Not specified,SC,Government Aided,0.02,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Malappuram,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Malappuram,2024-25,,Not specified,SC,All Managements,0.04,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kozhikode,2024-25,,Not specified,SC,Government,0.11,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kozhikode,2024-25,,Not specified,SC,Government Aided,0.04,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kozhikode,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kozhikode,2024-25,,Not specified,SC,All Managements,0.06,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Wayanad,2024-25,,Not specified,SC,Government,0.08,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Wayanad,2024-25,,Not specified,SC,Government Aided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Wayanad,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Wayanad,2024-25,,Not specified,SC,All Managements,0.04,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kannur,2024-25,,Not specified,SC,Government,0.14,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kannur,2024-25,,Not specified,SC,Government Aided,0.12,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kannur,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kannur,2024-25,,Not specified,SC,All Managements,0.13,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kasaragod,2024-25,,Not specified,SC,Government,0.12,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kasaragod,2024-25,,Not specified,SC,Government Aided,0.22,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kasaragod,2024-25,,Not specified,SC,Private Unaided,0.0,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,Kasaragod,2024-25,,Not specified,SC,All Managements,0.16,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,2,2024-25,,Not specified,ST,Government,5.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,2,2024-25,,Not specified,ST,Government Aided,8.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,2,2024-25,,Not specified,ST,Private Unaided,11.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,2,2024-25,,Not specified,ST,All Managements,14.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,ST,Government,0.06,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thiruvananthapuram,2024-25,,Not specified,ST,All Managements,0.04,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kollam,2024-25,,Not specified,ST,Government,1.12,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kollam,2024-25,,Not specified,ST,Government Aided,1.45,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kollam,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kollam,2024-25,,Not specified,ST,All Managements,1.27,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,ST,Government,0.21,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,ST,Government Aided,0.65,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Pathanamthitta,2024-25,,Not specified,ST,All Managements,0.42,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Alappuzha,2024-25,,Not specified,ST,Government,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Alappuzha,2024-25,,Not specified,ST,Government Aided,0.47,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Alappuzha,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Alappuzha,2024-25,,Not specified,ST,All Managements,0.23,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kottayam,2024-25,,Not specified,ST,Government,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kottayam,2024-25,,Not specified,ST,Government Aided,0.23,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kottayam,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kottayam,2024-25,,Not specified,ST,All Managements,0.15,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Idukky,2024-25,,Not specified,ST,Government,0.74,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Idukky,2024-25,,Not specified,ST,Government Aided,0.73,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Idukky,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Idukky,2024-25,,Not specified,ST,All Managements,0.7,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Ernakulam,2024-25,,Not specified,ST,Government,0.57,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Ernakulam,2024-25,,Not specified,ST,Government Aided,0.25,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Ernakulam,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Ernakulam,2024-25,,Not specified,ST,All Managements,0.39,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thrissur,2024-25,,Not specified,ST,Government,0.26,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thrissur,2024-25,,Not specified,ST,Government Aided,0.22,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thrissur,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Thrissur,2024-25,,Not specified,ST,All Managements,0.25,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Palakkad,2024-25,,Not specified,ST,Government,1.27,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Palakkad,2024-25,,Not specified,ST,Government Aided,1.56,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Palakkad,2024-25,,Not specified,ST,Private Unaided,1.34,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Palakkad,2024-25,,Not specified,ST,All Managements,1.37,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Malappuram,2024-25,,Not specified,ST,Government,0.84,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Malappuram,2024-25,,Not specified,ST,Government Aided,0.82,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Malappuram,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Malappuram,2024-25,,Not specified,ST,All Managements,0.81,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kozhikode,2024-25,,Not specified,ST,Government,0.17,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kozhikode,2024-25,,Not specified,ST,Government Aided,0.29,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kozhikode,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kozhikode,2024-25,,Not specified,ST,All Managements,0.24,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Wayanad,2024-25,,Not specified,ST,Government,1.83,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Wayanad,2024-25,,Not specified,ST,Government Aided,1.02,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Wayanad,2024-25,,Not specified,ST,Private Unaided,4.17,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Wayanad,2024-25,,Not specified,ST,All Managements,1.57,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kannur,2024-25,,Not specified,ST,Government,0.99,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kannur,2024-25,,Not specified,ST,Government Aided,0.35,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kannur,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kannur,2024-25,,Not specified,ST,All Managements,0.65,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kasaragod,2024-25,,Not specified,ST,Government,0.02,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kasaragod,2024-25,,Not specified,ST,Government Aided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kasaragod,2024-25,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,Kasaragod,2024-25,,Not specified,ST,All Managements,0.01,percent,student_wise,True,S9a9f5431923b,False,False

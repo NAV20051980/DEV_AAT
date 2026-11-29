@@ -1,0 +1,20 @@
+{
+  "project_title": "Public School Dropout and Retention Rates in India",
+  "input_archive": "../complete_data_collection_v9.zip",
+  "expected_input_sha256": "a81c085f149626c40b4cc71b7a1394e6e23c26199917dcf72b804d98c9c024e2",
+  "working_input": "../../work/phase2/input_v9",
+  "output": ".",
+  "academic_years": [
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "imputation": false,
+  "cross_family_joins": false,
+  "api_enrolment_policy": "Student population codes0aggregate,1General,2SC,3ST,4OBC verified in original frontend; explicit overall/class fields cleaned. Religious/unknown populations and unresolved NEP/stage/Trans fields retained in quarantine, never recoded.",
+  "intermediate_storage": "CSV.gz streaming intermediates; final ZIP contains ordinary CSV members"
+}

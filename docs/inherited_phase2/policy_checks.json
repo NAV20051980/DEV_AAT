@@ -1,0 +1,5 @@
+{
+  "policy_checks": "PASS",
+  "checks": 18,
+  "covers": "Zero vs missing, numeric commas/percent/footnotes, multiline errors, survey periods, historical UTs, management scope, NEP stages and transition semantics"
+}

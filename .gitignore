@@ -1,0 +1,15 @@
+# Data directories
+data/big/
+data/incoming/
+
+# Python / Environment / OS artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+# Parquet files
+*.parquet

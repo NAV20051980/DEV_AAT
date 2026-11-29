@@ -1,0 +1,44 @@
+field,type,description
+observation_id,string,Source-preserving observation dimension or provenance field; see README and mappings
+state_ut,string,Source-preserving observation dimension or provenance field; see README and mappings
+district,string,Source-preserving observation dimension or provenance field; see README and mappings
+academic_year,string,Source-preserving observation dimension or provenance field; see README and mappings
+reference_period,string,"Poverty/survey reference period, not an academic-year assignment"
+education_level,string,Source-preserving observation dimension or provenance field; see README and mappings
+gender,string,Source-preserving observation dimension or provenance field; see README and mappings
+social_category,string,Source-preserving observation dimension or provenance field; see README and mappings
+management_category,string,Source-preserving observation dimension or provenance field; see README and mappings
+location_category,string,Source-preserving observation dimension or provenance field; see README and mappings
+indicator,string,Source-preserving observation dimension or provenance field; see README and mappings
+indicator_family,string,Separate base indicator family; not a merged measurement
+value,decimal string / numeric CSV value,Converted numeric value in source units; blank for source missing marker
+unit,string,Source-preserving observation dimension or provenance field; see README and mappings
+raw_value,string,"Original source-capture value, unchanged"
+original_state_name,string,Source-preserving observation dimension or provenance field; see README and mappings
+original_year_label,string,Source-preserving observation dimension or provenance field; see README and mappings
+original_education_level,string,Original printed class range/stage or native field code; no NEP crosswalk guessed
+original_gender,string,Source-preserving observation dimension or provenance field; see README and mappings
+original_social_category,string,Source-preserving observation dimension or provenance field; see README and mappings
+original_management,string,Source-preserving observation dimension or provenance field; see README and mappings
+original_column_header,string,Source-preserving observation dimension or provenance field; see README and mappings
+methodology,string,"Indicator-specific methodology after final correction: institutional school/teacher/facility profiles are School-wise institutional profile, not Student-wise. Source-specific student-indicator regimes retained."
+methodology_break_flag,string,True for verified student-wise UDISE period from2022-23; source-specific methods distinct
+comparability_note,string,Source-preserving observation dimension or provenance field; see README and mappings
+structure_edition,string,Source-preserving observation dimension or provenance field; see README and mappings
+coverage_status,string,Source-preserving observation dimension or provenance field; see README and mappings
+provisional_flag,string,Source-preserving observation dimension or provenance field; see README and mappings
+source_id,string,"Lookup in source_registry.csv; exact original URL, filename, table and page"
+source_row,string,Source-preserving observation dimension or provenance field; see README and mappings
+source_column,string,Source-preserving observation dimension or provenance field; see README and mappings
+verification_status,string,Source-preserving observation dimension or provenance field; see README and mappings
+scope_group,string,A direct Govt outcome; B Govt support; C comparison/context; D excluded/quarantined
+original_population_code,string,"Native source category/item code, retained without unsupported interpretation"
+school_category_as_source,string,Source-preserving observation dimension or provenance field; see README and mappings
+school_type_as_source,string,Source-preserving observation dimension or provenance field; see README and mappings
+footnote_marker,string,Source-preserving observation dimension or provenance field; see README and mappings
+missing_reason,string,Conservative reason from source marker; dash not assigned zero
+source_edition,string,Publication/report edition; conflicting editions are not averaged
+value_status,string,Source-preserving observation dimension or provenance field; see README and mappings
+source_page,string,Source-preserving observation dimension or provenance field; see README and mappings
+pdf_page,string,Source-preserving observation dimension or provenance field; see README and mappings
+survey_round,string,NFHS-4 for source survey period2015-16; NFHS-5 for2019-21. Added only to poverty/national files; no academic year assigned.

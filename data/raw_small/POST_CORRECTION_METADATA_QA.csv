@@ -1,0 +1,7 @@
+dataset,rows_reread,post_correction_metadata_failures,result
+infrastructure_clean.csv,1794223,0,PASS
+management_clean.csv,15967,0,PASS
+rural_urban_clean.csv,13334814,0,PASS
+mpi_state_clean.csv,864,0,PASS
+india_rows.csv,4316,0,PASS
+government_infrastructure_clean.csv,859379,0,PASS

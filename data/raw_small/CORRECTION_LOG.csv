@@ -1,0 +1,6 @@
+dataset,correction,records_affected
+infrastructure_clean.csv,Institutional profile methodology corrected; numeric values unchanged; observation IDs remain stable lineage identifiers,47376
+management_clean.csv,Institutional profile methodology corrected; numeric values unchanged; observation IDs remain stable lineage identifiers,9288
+rural_urban_clean.csv,Institutional profile methodology corrected; numeric values unchanged; observation IDs remain stable lineage identifiers,360
+india_rows.csv,Institutional profile methodology corrected; numeric values unchanged; observation IDs remain stable lineage identifiers,1584
+government_infrastructure_clean.csv,Institutional profile methodology corrected; numeric values unchanged; observation IDs remain stable lineage identifiers,3168

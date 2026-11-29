@@ -1,0 +1,127 @@
+original_state_name,state_ut,mapping_rule,historical_unit,boundary_note
+India,India,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Andaman and Nicobar
+Islands",Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Andhra Pradesh,Andhra Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Arunachal Pradesh,Arunachal Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Assam,Assam,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Bihar,Bihar,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Chandigarh,Chandigarh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Chhattisgarh,Chhattisgarh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Dadra and Nagar Haveli,Dadra and Nagar Haveli,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Daman and Diu,Daman and Diu,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Delhi,Delhi,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Goa,Goa,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Gujarat,Gujarat,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Haryana,Haryana,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Himachal Pradesh,Himachal Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Jammu and Kashmir,Jammu and Kashmir,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Jharkhand,Jharkhand,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Karnataka,Karnataka,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Kerala,Kerala,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Ladakh,Ladakh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Lakshadweep,Lakshadweep,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Madhya Pradesh,Madhya Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Maharashtra,Maharashtra,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Manipur,Manipur,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Meghalaya,Meghalaya,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Mizoram,Mizoram,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Nagaland,Nagaland,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Odisha,Odisha,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Puducherry,Puducherry,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Punjab,Punjab,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Rajasthan,Rajasthan,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Sikkim,Sikkim,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Tamil Nadu,Tamil Nadu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Telangana,Telangana,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Tripura,Tripura,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Uttar Pradesh,Uttar Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Uttarakhand,Uttarakhand,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+West Bengal,West Bengal,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Andaman and Nicobar Islands,Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra and Nagar Haveli and Daman
+and Diu",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Andaman & Nicobar Islands,Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Jammu & Kashmir,Jammu and Kashmir,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Andaman and
+Nicobar Islands",Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Arunachal
+Pradesh",Arunachal Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra and Nagar
+Haveli",Dadra and Nagar Haveli,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Jammu and
+Kashmir",Jammu and Kashmir,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra and Nagar Haveli and
+Daman and Diu",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra & Nagar Haveli and
+Daman & Diu",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Dadra & Nagar Haveli and Daman & Diu,Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Andaman & Nicobar
+Islands",Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra & Nagar
+Haveli",Dadra and Nagar Haveli,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Daman & Diu,Daman and Diu,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Tamilnadu,Tamil Nadu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+All India,India,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+INDIA,India,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Daman & Diu@,Daman and Diu,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Ladakh*,Ladakh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Telangana*,Telangana,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra & Nagar Haveli and Daman
+& Diu",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra & Nagar Haveli and Daman &
+Diu",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Dadra & Nagar Haveli & Daman & Diu,Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+ALL INDIA,India,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+A & N Islands,Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Dadra & Nagar Haveli 
+& Daman & Diu",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+all-India,India,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+ANDAMAN & NICOBAR ISLANDS,Andaman and Nicobar Islands,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+ANDHRA PRADESH,Andhra Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+ARUNACHAL PRADESH,Arunachal Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+ASSAM,Assam,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+BIHAR,Bihar,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+CHANDIGARH,Chandigarh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+CHHATTISGARH,Chhattisgarh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+DADRA & NAGAR HAVELI AND DAMAN & DIU,Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+DELHI,Delhi,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+GOA,Goa,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+GUJARAT,Gujarat,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+HARYANA,Haryana,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+HIMACHAL PRADESH,Himachal Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+JAMMU & KASHMIR,Jammu and Kashmir,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+JHARKHAND,Jharkhand,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+KARNATAKA,Karnataka,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+KERALA,Kerala,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+LADAKH,Ladakh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+LAKSHADWEEP,Lakshadweep,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+MADHYA PRADESH,Madhya Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+MAHARASHTRA,Maharashtra,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+MANIPUR,Manipur,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+MEGHALAYA,Meghalaya,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+MIZORAM,Mizoram,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+NAGALAND,Nagaland,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+ODISHA,Odisha,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+PUDUCHERRY,Puducherry,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+PUNJAB,Punjab,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+RAJASTHAN,Rajasthan,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+SIKKIM,Sikkim,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+TAMILNADU,Tamil Nadu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+TELANGANA,Telangana,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+TRIPURA,Tripura,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+UTTARAKHAND,Uttarakhand,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+UTTAR PRADESH,Uttar Pradesh,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+WEST BENGAL,West Bengal,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Dadra & Nagar Haveli,Dadra and Nagar Haveli,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+TAMIL NADU,Tamil Nadu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+DADRA & NAGAR HAVELI,Dadra and Nagar Haveli,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+DAMAN & DIU,Daman and Diu,Exact normalised alias; no historical aggregation,True,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Daman and Diu and
+Dadra and Nagar Haveli",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+Daman & Diu and Dadra & Nagar Haveli,Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Daman & Diu and Dadra &
+Nagar Haveli",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes
+"Daman & Diu and Dadra & Nagar
+Haveli",Dadra and Nagar Haveli and Daman and Diu,Exact normalised alias; no historical aggregation,False,Do not combine historical units or assume constant Jammu/Kashmir boundaries; preserve source footnotes

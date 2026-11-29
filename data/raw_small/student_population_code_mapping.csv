@@ -1,0 +1,6 @@
+original_code,standardised_social_category,population_type,source
+0,All Categories,All categories aggregate,"Official collected frontend, exact excerpts and hash in evidence/official_frontend_definition_excerpts.json"
+1,General,Social category,"Official collected frontend, exact excerpts and hash in evidence/official_frontend_definition_excerpts.json"
+2,SC,Social category,"Official collected frontend, exact excerpts and hash in evidence/official_frontend_definition_excerpts.json"
+3,ST,Social category,"Official collected frontend, exact excerpts and hash in evidence/official_frontend_definition_excerpts.json"
+4,OBC,Social category,"Official collected frontend, exact excerpts and hash in evidence/official_frontend_definition_excerpts.json"

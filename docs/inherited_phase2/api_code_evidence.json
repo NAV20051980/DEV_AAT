@@ -1,0 +1,30 @@
+{
+  "management_labels": {
+    "5": "Private Unaided (Recognized)",
+    "1": "Department of Education",
+    "3": "Local Body",
+    "4": "Government Aided",
+    "93": "Jawahar Navodaya Vidyalaya",
+    "92": "Kendriya Vidyalaya",
+    "90": "Social Welfare Department",
+    "95": "Railway School",
+    "2": "Tribal Welfare Department",
+    "98": "Madarsa Unrecognized",
+    "97": "Madrasa Private Unaided (Recognized)",
+    "6": "Other State Govt. Managed",
+    "101": "Other Central Govt./PSU Schools",
+    "94": "Sainik School",
+    "8": "Unrecognized",
+    "96": "Central Tibetan School",
+    "99": "Madrasa Aided (Recognized)",
+    "7": "Partially Govt. Aided",
+    "102": "Veda Schools/Gurukuls/Pathashalas(Aided/Unaided)",
+    "91": "Ministry of Labour",
+    "89": "Minority Affairs Department"
+  },
+  "location_labels": {
+    "2": "Urban",
+    "1": "Rural"
+  },
+  "caste0_basis": "Original public frontend filters casteId==0 for aggregate enrolment/class tables. Other caste codes not inferred from teacher codebook."
+}

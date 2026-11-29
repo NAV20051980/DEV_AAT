@@ -1,0 +1,48 @@
+state,year,level,gender,social_category,management,value,unit,method_series,break_flag,source_id,pre_merger,value_gt_100
+Kerala,2019-20,,Not specified,SC,Government,0.14,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,2019-20,,Not specified,SC,Government Aided,0.13,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,2019-20,,Not specified,SC,Private Unaided,0.12,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,2019-20,,Not specified,SC,All Managements,0.13,percent,school_wise,False,Sccc69d6ee7f0,False,False
+Kerala,2019-20,,Not specified,ST,Government,1.34,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2019-20,,Not specified,ST,Government Aided,0.96,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2019-20,,Not specified,ST,Private Unaided,0.06,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2019-20,,Not specified,ST,All Managements,1.16,percent,school_wise,False,S63cc7151bfd3,False,False
+Kerala,2019-20,,Not specified,SC,Government Aided,0.08,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,2019-20,,Not specified,SC,Private Unaided,0.11,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,2019-20,,Not specified,SC,All Managements,0.11,percent,school_wise,False,S5af18ea0e5ee,False,False
+Kerala,2019-20,,Not specified,ST,Government,1.35,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,2019-20,,Not specified,ST,Government Aided,0.97,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,2019-20,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,2019-20,,Not specified,ST,All Managements,1.17,percent,school_wise,False,S6c514e2a8890,False,False
+Kerala,2021-22,,Not specified,SC,Government,0.05,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,2021-22,,Not specified,SC,Government Aided,0.03,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,2021-22,,Not specified,SC,Private Unaided,0.04,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,2021-22,,Not specified,SC,All Managements,0.04,percent,school_wise,False,S9daee3d109a1,False,False
+Kerala,2021-22,,Not specified,ST,Government,0.36,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2021-22,,Not specified,ST,Government Aided,0.22,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2021-22,,Not specified,ST,Private Unaided,0.0,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2021-22,,Not specified,ST,All Managements,0.3,percent,school_wise,False,S2f65409e1fe7,False,False
+Kerala,2022-23,,Not specified,SC,Government,0.08,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,2022-23,,Not specified,SC,Government Aided,0.05,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,2022-23,,Not specified,SC,Private Unaided,0.02,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,2022-23,,Not specified,SC,All Managements,0.06,percent,student_wise,True,S375ae76d9d8c,False,False
+Kerala,2022-23,,Not specified,ST,Government,0.53,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2022-23,,Not specified,ST,Government Aided,0.47,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2022-23,,Not specified,ST,Private Unaided,0.0,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2022-23,,Not specified,ST,All Managements,0.5,percent,student_wise,True,Sd1094f52fd31,False,False
+Kerala,2023-24,,Not specified,SC,Government,0.07,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,2023-24,,Not specified,SC,Government Aided,0.06,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,2023-24,,Not specified,SC,Private Unaided,0.01,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,2023-24,,Not specified,SC,All Managements,0.06,percent,student_wise,True,Sf3fe31b9857c,False,False
+Kerala,2023-24,,Not specified,ST,Government,0.76,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2023-24,,Not specified,ST,Government Aided,0.56,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2023-24,,Not specified,ST,Private Unaided,0.06,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2023-24,,Not specified,ST,All Managements,0.67,percent,student_wise,True,Sc2730227aeb1,False,False
+Kerala,2024-25,,Not specified,SC,Government,0.08,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,2024-25,,Not specified,SC,Government Aided,0.07,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,2024-25,,Not specified,SC,Private Unaided,0.03,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,2024-25,,Not specified,SC,All Managements,0.07,percent,student_wise,True,S3bf7addb71dc,False,False
+Kerala,2024-25,,Not specified,ST,Government,1.06,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,2024-25,,Not specified,ST,Government Aided,0.68,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,2024-25,,Not specified,ST,Private Unaided,0.99,percent,student_wise,True,S9a9f5431923b,False,False
+Kerala,2024-25,,Not specified,ST,All Managements,0.92,percent,student_wise,True,S9a9f5431923b,False,False

@@ -1,0 +1,10 @@
+requirement,weight_percent,points_awarded,criterion_percent,evidence_and_residual_limitation
+Numerical accuracy,20,18,90.0,"Full exported-record raw-to-number checks pass; 10,617 retained original-source checks independently reconciled; no new exhaustive PDF re-extraction."
+Structural and schema consistency,10,9,90.0,All20 datasets scanned; 18 populated; two supported empty schemas. Units/indicators remain distinct; native-stage definitions remain incomplete.
+Missing-value handling,10,9,90.0,"Blank/zero/raw markers checked across all exports;1,811 unique base missing observations retained. Some dash/suppression semantics remain source-unspecified."
+Duplicate and conflict handling,10,8,80.0,"All exported IDs rechecked for duplicates;256,346 prior removals retain provenance;33 conflict groups remain alternatives. Full historical duplicate-selection replay not performed."
+"State, year and category standardisation",15,13,86.67,All exported state/year values validated; historical units remain separate;109 reverse-order combined-UT rows recovered earlier. No unsafe NEP crosswalk; coded-field definitions incomplete.
+Management scope accuracy,15,13,86.67,Every Government/comparison view scope rechecked; source registry/original paths resolved. Institutional methodology corrected; some detailed code classifications rely on documented source descriptors.
+Source traceability,10,9,90.0,Every used source ID resolves to original/capture paths in V9 and URL; old continuation-page check errors documented. Not every PDF page/footnote independently revisited.
+Reproducibility,10,8,80.0,"Frozen inputs, scripts, correction adapter and checksums provided; full original cleaning replay deliberately avoided. Historical repair ordering/primary duplicate citations can differ."
+TOTAL,100,87,87,"Evidence-based audit judgement, not a fraction of source data available."

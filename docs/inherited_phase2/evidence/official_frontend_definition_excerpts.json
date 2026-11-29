@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "student social codes",
+    "source_path": "evidence/v8/dashboard_main.js",
+    "source_sha256": "a4327c573514e66cb36e09c286e421decb89d076a8df6bcadb7d05c79ec0c66f",
+    "offset_0_based": 13391603,
+    "excerpt": "ta:[]}];let $e=[{name:\"Foundational and Preparatory\",data:{}},{name:\"Middle\",data:{}},{name:\"Secondary\",data:{}}];const et={1:\"General\",2:\"SC\",3:\"ST\",4:\"OBC\"},tt=()=>{const e=[\"State Government\",\"Govt. Aided\",\"Private Unaided\",\"Central Government\",\"Others\"],t=new Set(e),o={1:0,2:1,3:2,4:3};new Map;me.forEach((a=>{if(!t.has(a.schManagementBroad))return;const i=Be(a),n=e.indexOf(a.schManagementBroad);void 0"
+  },
+  {
+    "topic": "religion codes",
+    "source_path": "evidence/v8/dashboard_main.js",
+    "source_sha256": "a4327c573514e66cb36e09c286e421decb89d076a8df6bcadb7d05c79ec0c66f",
+    "offset_0_based": 13422269,
+    "excerpt": "ta:[]}];let et=[{name:\"Foundational and Preparatory\",data:{}},{name:\"Middle\",data:{}},{name:\"Secondary\",data:{}}];const tt={5:\"Muslim\",6:\"Christian\",7:\"Sikh\",8:\"Buddhist\",9:\"PARSI\",10:\"Jain\"},ot=()=>{const e=[\"State Government\",\"Govt. Aided\",\"Private Unaided\",\"Central Government\",\"Others\"],t=new Set(e),o={5:0,6:1,7:2,8:3,9:4,10:5};new Map;console.log(\"data\",he),he.forEach((a=>{if(!t.has(a.schManagementBroad))return;const i=Ee(a),n=e.inde"
+  },
+  {
+    "topic": "aggregate code0",
+    "source_path": "evidence/v8/dashboard_main.js",
+    "source_sha256": "a4327c573514e66cb36e09c286e421decb89d076a8df6bcadb7d05c79ec0c66f",
+    "offset_0_based": 13294544,
+    "excerpt": "sc&&l.push(i),t.schCategoryBroad&&l.push(n),t.schCategoryIdDesc&&l.push(s),t.schLocURDesc&&l.push(r),l.join(\"-\")})(e,t);\"0\"==e.casteId&&(o[a]||(o[a]={...e,totEnrPrePryG:0,totEnrPrePryB:0,totEnrPryG:0,totEnrPryB:0,totEnrUPryG:0,totEnrSecG:0,totEnrSecB:0,totEnrUPryB:0}),o[a].totEnrPrePryG+=parseInt(e.totEnrPrePryG,10),o[a].totEnrPrePryB+=parseInt(e.totEnrPrePryB,10),o[a].totEnrPryG+="
+  },
+  {
+    "topic": "Preparatory versus Primary",
+    "source_path": "evidence/v8/dashboard_main.js",
+    "source_sha256": "a4327c573514e66cb36e09c286e421decb89d076a8df6bcadb7d05c79ec0c66f",
+    "offset_0_based": 12722,
+    "excerpt": "children:[{headerNameKey:\"Girls\",field:\"totEnrPrePryG\",hide:!1},{headerNameKey:\"Boys\",field:\"totEnrPrePryB\",hide:!1}]},{headerNameKey:\"Preparatory\",children:[{headerNameKey:\"Girls\",field:\"totEnrPryG\"},{headerNameKey:\"Boys\",field:\"totEnrPryB\"}]},{headerNameKey:\"Middle\",children:[{headerNameKey:\"Girls\",field:\"totEnrUPryG\"},{headerNameKey:\"Boys\",field:\"totEnrUPryB\"}]},{headerNameKey:\"Secondary\",children:[{h"
+  },
+  {
+    "topic": "PTR Preparatory",
+    "source_path": "evidence/v8/dashboard_main.js",
+    "source_sha256": "a4327c573514e66cb36e09c286e421decb89d076a8df6bcadb7d05c79ec0c66f",
+    "offset_0_based": 13079172,
+    "excerpt": ",field:\"schManagementBroad\",suppressColumnsToolPanel:!0,hide:!0},{headerName:\"Foundational\",field:\"ptrPrePry\",hide:!1},{headerName:\"Preparatory\",field:\"ptrPry\",hide:!1},{headerName:\"Middle\",field:\"ptrUPry\",hide:!1},{headerName:\"Secondary\",field:\"ptrSec\",hide:!1}]),[gt]=(0,t.useState)({flex:1,minWidth:150,enableValue:!0,enableRowGroup:!0,enablePivot:!0,autoHeaderHeight:!0,headerClass:\"headerStyle\"}),mt=(0,t"
+  }
+]

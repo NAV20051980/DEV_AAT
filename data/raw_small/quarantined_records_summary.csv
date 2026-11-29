@@ -1,0 +1,16 @@
+reason,quarantine_register_rows,affected_known_value_cells,note
+Private Schools source does not distinguish aided/unaided; requested broad management crosswalk unavailable,222,222,Source-row groups may hold multiple values; do not equate register rows with observations
+Management population not established; excluded from usable datasets,10875,10875,Source-row groups may hold multiple values; do not equate register rows with observations
+Structured source row lacks confidently identifiable state label,1,0,Source-row groups may hold multiple values; do not equate register rows with observations
+"Partial HTML/positional table, not confidently reconstructed",1,0,Source-row groups may hold multiple values; do not equate register rows with observations
+API outcome/flow/GER indicator stage/management definition not resolved; not admitted as verified outcome,3811,0,Source-row groups may hold multiple values; do not equate register rows with observations
+Native Trans field meaning not independently defined; not guessed as a transfer or gender category,193969,3103504,Source-row groups may hold multiple values; do not equate register rows with observations
+Source religion/population group is not a caste category; kept outside comparable social-category datasets,170048,12923648,Source-row groups may hold multiple values; do not equate register rows with observations
+Native building/classroom unit definition not established: school counts vs room/building counts must not be inferred,39120,78240,Source-row groups may hold multiple values; do not equate register rows with observations
+Source population code is unresolved; no student-category guess,12788,971888,Source-row groups may hold multiple values; do not equate register rows with observations
+Unmapped or ambiguous geographical label,15654,15654,Source-row groups may hold multiple values; do not equate register rows with observations
+"Partial/unresolved source layout, coded table semantics or unsupported parser; no guessing",1998,0,Source-row groups may hold multiple values; do not equate register rows with observations
+Social outcomes use latest supported parent/orientation version; teacher layout not confidently parsed,93,0,Source-row groups may hold multiple values; do not equate register rows with observations
+Multiple stage columns but missing printed gender labels; no positional gender inference,333,333,Source-row groups may hold multiple values; do not equate register rows with observations
+Positioned narrative/dashboard capture cannot establish state-cell correspondence,145,0,Source-row groups may hold multiple values; do not equate register rows with observations
+Published change column retained as context; not an MPI level observation and not an annual change estimate,333,333,Source-row groups may hold multiple values; do not equate register rows with observations

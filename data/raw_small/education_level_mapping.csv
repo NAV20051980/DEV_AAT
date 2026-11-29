@@ -1,0 +1,159 @@
+original_education_level,structure_edition,indicator_family,education_level,crosswalk_note
+Primary (1 to 5),unknown,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary (6-8),unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (9-10),unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),existing,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary (6-8),existing,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (9-10),existing,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Preparatory (Class III to Class V),nep,dropout,,NEP stage retained without existing-structure crosswalk
+Middle (Class VI to Class VIII),nep,dropout,,NEP stage retained without existing-structure crosswalk
+Secondary (Class IX to XII),nep,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,unknown,infrastructure,,Not reported
+Total Schools having Secondary Sections,unknown,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Schools with Secondary Sections having Integrated Science Lab facility available,unknown,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Percentage of Schools with Secondary Sections having Integrated Science Lab facility available,unknown,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,existing,infrastructure,,Not reported
+Total Schools having Secondary Sections,existing,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Schools with Secondary Sections having Integrated Science Lab facility available,existing,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Percentage of Schools with Secondary Sections having Integrated Science Lab facility available,existing,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,nep,infrastructure,,Not reported
+Total Schools having Secondary Sections,nep,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Schools with Secondary Sections having Integrated Science Lab facility available,nep,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Percentage of Schools with Secondary Sections having Integrated Science Lab facility available,nep,infrastructure,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,unknown,management,,Not reported
+Primary,unknown,management,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary,unknown,management,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary,unknown,management,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary,unknown,management,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Total (Pre-primary to 12),unknown,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Pre- Primary,unknown,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),unknown,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary (6-8),unknown,enrolment,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Elementary (1-8),unknown,enrolment,Elementary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (9-10),unknown,enrolment,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary (11-12),unknown,enrolment,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Pre-Primary,unknown,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary to Higher Secondary (1-12),unknown,enrolment,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Total (Pre-Primary to Higher Secondary),unknown,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+(Pre-primary,unknown,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary,unknown,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary,unknown,enrolment,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,unknown,enrolment,,Not reported
+,existing,management,,Not reported
+Primary,existing,management,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary,existing,management,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary,existing,management,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary,existing,management,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+(Pre-primary,existing,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Pre- Primary,existing,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),existing,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary,existing,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Elementary (1-8),existing,enrolment,Elementary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (9-10),existing,enrolment,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary,existing,enrolment,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Pre-Primary,existing,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary (6-8),existing,enrolment,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary (11-12),existing,enrolment,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary to Higher Secondary (1-12),existing,enrolment,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Total (Pre-Primary to Higher Secondary),existing,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+,existing,enrolment,,Not reported
+,nep,management,,Not reported
+Foundational + Preparatory,nep,management,,NEP stage retained without existing-structure crosswalk
+Middle,nep,management,,NEP stage retained without existing-structure crosswalk
+Secondary,nep,management,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,nep,enrolment,,Not reported
+Foundational,nep,enrolment,,NEP stage retained without existing-structure crosswalk
+Preparatory,nep,enrolment,,NEP stage retained without existing-structure crosswalk
+Middle,nep,enrolment,,NEP stage retained without existing-structure crosswalk
+Secondary,nep,enrolment,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),unknown,ptr,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary (6-8),unknown,ptr,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (9-10),unknown,ptr,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary (11-12),unknown,ptr,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),existing,ptr,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary (6-8),existing,ptr,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (9-10),existing,ptr,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary (11-12),existing,ptr,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Foundational,nep,ptr,,NEP stage retained without existing-structure crosswalk
+Preparatory,nep,ptr,,NEP stage retained without existing-structure crosswalk
+Middle,nep,ptr,,NEP stage retained without existing-structure crosswalk
+Secondary,nep,ptr,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),unknown,retention,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Elementary (1 to 8),unknown,retention,Elementary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (1 to 10),unknown,retention,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary (1 to 12),unknown,retention,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary (1 to 5),existing,retention,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Elementary (1 to 8),existing,retention,Elementary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary (1 to 10),existing,retention,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Foundational,nep,retention,,NEP stage retained without existing-structure crosswalk
+Preparatory,nep,retention,,NEP stage retained without existing-structure crosswalk
+Middle,nep,retention,,NEP stage retained without existing-structure crosswalk
+Secondary,nep,retention,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Higher Secondary (1 to 12),existing,retention,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,existing,rural_urban,,Not reported
+Primary to Upper Primary (5 to 6),unknown,transition,Primary to Upper Primary,Source transition spans retained
+Upper Primary to Secondary (8 to 9),unknown,transition,Upper Primary to Secondary,Source transition spans retained
+Secondary to Higher Secondary (10 to 11),unknown,transition,Secondary to Higher Secondary,Source transition spans retained
+Primary to Upper Primary (5 to 6),existing,transition,Primary to Upper Primary,Source transition spans retained
+Upper Primary to Secondary (8 to 9),existing,transition,Upper Primary to Secondary,Source transition spans retained
+Secondary to Higher Secondary (10 to 11),existing,transition,Secondary to Higher Secondary,Source transition spans retained
+Foundational to Preparatory,nep,transition,,NEP stage retained without existing-structure crosswalk
+Preparatory to Middle,nep,transition,,NEP stage retained without existing-structure crosswalk
+Middle to Secondary,nep,transition,,NEP stage retained without existing-structure crosswalk
+,unknown,dropout,,Not reported
+Primary(1 to 5),unknown,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary(9 to 10),unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary level,unknown,retention,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Drop Out Rate (Class 8 to Class 12),unknown,dropout,,No defensible crosswalk established
+Primary Girls,unknown,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary Boys,unknown,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary Overall,unknown,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary Girls,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary Boys,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary Overall,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary Girls,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary Boys,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary Overall,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+2019-20 Upper Primary,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+2019-20 Secondary,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+2020-21 Upper Primary,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+2020-21 Secondary,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+2021-22 Upper Primary,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+2021-22 Secondary,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Primary,unknown,dropout,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Upper Primary,unknown,dropout,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+Secondary,unknown,dropout,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+,unknown,mpi_state,,Not reported
+School education overall,unknown,enrolment,,No defensible crosswalk established
+pre-primary,unknown,enrolment,Pre-Primary,Original class span and edition retained; no cross-edition equivalence asserted
+primary,unknown,enrolment,Primary,Original class span and edition retained; no cross-edition equivalence asserted
+upper primary,unknown,enrolment,Upper Primary,Original class span and edition retained; no cross-edition equivalence asserted
+secondary,unknown,enrolment,Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+higher secondary,unknown,enrolment,Higher Secondary,Original class span and edition retained; no cross-edition equivalence asserted
+Overall,unknown,enrolment,Overall,Original class span and edition retained; no cross-edition equivalence asserted
+totEnrPrePry,unknown,enrolment,,No defensible crosswalk established
+totEnrPry,unknown,enrolment,,No defensible crosswalk established
+totEnrUPry,unknown,enrolment,,No defensible crosswalk established
+totEnrSec,unknown,enrolment,,No defensible crosswalk established
+totEnrHSec,unknown,enrolment,,No defensible crosswalk established
+prePry3,unknown,enrolment,,No defensible crosswalk established
+prePry2,unknown,enrolment,,No defensible crosswalk established
+prePry1,unknown,enrolment,,No defensible crosswalk established
+Class-1,unknown,enrolment,Class 1,Original class span and edition retained; no cross-edition equivalence asserted
+Class-2,unknown,enrolment,Class 2,Original class span and edition retained; no cross-edition equivalence asserted
+Class-3,unknown,enrolment,Class 3,Original class span and edition retained; no cross-edition equivalence asserted
+Class-4,unknown,enrolment,Class 4,Original class span and edition retained; no cross-edition equivalence asserted
+Class-5,unknown,enrolment,Class 5,Original class span and edition retained; no cross-edition equivalence asserted
+Class-6,unknown,enrolment,Class 6,Original class span and edition retained; no cross-edition equivalence asserted
+Class-7,unknown,enrolment,Class 7,Original class span and edition retained; no cross-edition equivalence asserted
+Class-8,unknown,enrolment,Class 8,Original class span and edition retained; no cross-edition equivalence asserted
+Class-9,unknown,enrolment,Class 9,Original class span and edition retained; no cross-edition equivalence asserted
+Class-10,unknown,enrolment,Class 10,Original class span and edition retained; no cross-edition equivalence asserted
+Class-11,unknown,enrolment,Class 11,Original class span and edition retained; no cross-edition equivalence asserted
+Class-12,unknown,enrolment,Class 12,Original class span and edition retained; no cross-edition equivalence asserted
+all_school_levels,unknown,ptr,Overall,Original class span and edition retained; no cross-edition equivalence asserted
+ptrPrePry,unknown,ptr,,No defensible crosswalk established
+ptrPry,unknown,ptr,,No defensible crosswalk established
+ptrUPry,unknown,ptr,,No defensible crosswalk established
+ptrSec,unknown,ptr,,No defensible crosswalk established
+ptrHSec,unknown,ptr,,No defensible crosswalk established

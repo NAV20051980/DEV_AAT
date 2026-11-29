@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "a81c085f149626c40b4cc71b7a1394e6e23c26199917dcf72b804d98c9c024e2",
+  "archive_members": 4445,
+  "member_hash_failures": 0,
+  "logical_tables": 637,
+  "verified_tables": 589,
+  "verified_percent": 92.46,
+  "remaining_partial": 48,
+  "full_new_source_comparison_cells": 507,
+  "general_rubric_points": 93,
+  "verification_limit": "Independently recounted ledger; inherited verification evidence not treated as a fresh recheck of every original table."
+}

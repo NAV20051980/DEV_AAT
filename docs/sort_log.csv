@@ -1,0 +1,86 @@
+original_path,new_path,size_mb,rule_applied
+all_school_dropout_clean.csv,data/raw_small/all_school_dropout_clean.csv,2.122,< 50 MB .csv -> data/raw_small/
+all_school_retention_clean.csv,data/raw_small/all_school_retention_clean.csv,1.686,< 50 MB .csv -> data/raw_small/
+all_school_transition_clean.csv,data/raw_small/all_school_transition_clean.csv,1.438,< 50 MB .csv -> data/raw_small/
+CORRECTION_LOG.csv,data/raw_small/CORRECTION_LOG.csv,0.001,< 50 MB .csv -> data/raw_small/
+CURRENT_DATA_DICTIONARY.csv,data/raw_small/CURRENT_DATA_DICTIONARY.csv,0.005,< 50 MB .csv -> data/raw_small/
+dropout_clean.csv,data/raw_small/dropout_clean.csv,2.883,< 50 MB .csv -> data/raw_small/
+enrolment_clean.csv,data/big/enrolment_clean.csv,6487.344,>= 50 MB -> data/big/ (keep relative subfolder)
+FILE_MANIFEST.csv,data/raw_small/FILE_MANIFEST.csv,0.009,< 50 MB .csv -> data/raw_small/
+final_audit.py,docs/final_audit.py,0.018,.py doc/code -> docs/ (keep inherited_phase2 structure)
+FINAL_CLEANING_AUDIT.md,docs/FINAL_CLEANING_AUDIT.md,0.010,.md doc/code -> docs/ (keep inherited_phase2 structure)
+FINAL_CLEANING_SCORECARD.csv,data/raw_small/FINAL_CLEANING_SCORECARD.csv,0.002,< 50 MB .csv -> data/raw_small/
+FINAL_DATASET_QA.csv,data/raw_small/FINAL_DATASET_QA.csv,0.010,< 50 MB .csv -> data/raw_small/
+FRESH_ORIGINAL_SOURCE_CHECKS.csv,data/raw_small/FRESH_ORIGINAL_SOURCE_CHECKS.csv,0.013,< 50 MB .csv -> data/raw_small/
+government_dropout_clean.csv,data/raw_small/government_dropout_clean.csv,0.345,< 50 MB .csv -> data/raw_small/
+government_enrolment_clean.csv,data/big/government_enrolment_clean.csv,4886.433,>= 50 MB -> data/big/ (keep relative subfolder)
+government_infrastructure_clean.csv,data/big/government_infrastructure_clean.csv,493.222,>= 50 MB -> data/big/ (keep relative subfolder)
+government_ptr_clean.csv,data/raw_small/government_ptr_clean.csv,5.621,< 50 MB .csv -> data/raw_small/
+government_retention_clean.csv,data/raw_small/government_retention_clean.csv,0.004,< 50 MB .csv -> data/raw_small/
+government_transition_clean.csv,data/raw_small/government_transition_clean.csv,0.001,< 50 MB .csv -> data/raw_small/
+india_rows.csv,data/raw_small/india_rows.csv,3.006,< 50 MB .csv -> data/raw_small/
+infrastructure_clean.csv,data/big/infrastructure_clean.csv,1041.445,>= 50 MB -> data/big/ (keep relative subfolder)
+lightweight_consistency_checks.csv,data/raw_small/lightweight_consistency_checks.csv,0.002,< 50 MB .csv -> data/raw_small/
+management_clean.csv,data/raw_small/management_clean.csv,11.042,< 50 MB .csv -> data/raw_small/
+monetary_poverty_clean.csv,data/raw_small/monetary_poverty_clean.csv,0.001,< 50 MB .csv -> data/raw_small/
+mpi_state_clean.csv,data/raw_small/mpi_state_clean.csv,0.471,< 50 MB .csv -> data/raw_small/
+POST_CORRECTION_METADATA_QA.csv,data/raw_small/POST_CORRECTION_METADATA_QA.csv,0.000,< 50 MB .csv -> data/raw_small/
+ptr_clean.csv,data/raw_small/ptr_clean.csv,9.653,< 50 MB .csv -> data/raw_small/
+retention_clean.csv,data/raw_small/retention_clean.csv,1.689,< 50 MB .csv -> data/raw_small/
+rural_urban_clean.csv,data/big/rural_urban_clean.csv,7440.188,>= 50 MB -> data/big/ (keep relative subfolder)
+transition_clean.csv,data/raw_small/transition_clean.csv,1.438,< 50 MB .csv -> data/raw_small/
+inherited_phase2/api_code_evidence.json,docs/inherited_phase2/api_code_evidence.json,0.001,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/api_source_equality_checks.csv,data/raw_small/api_source_equality_checks.csv,0.015,< 50 MB .csv -> data/raw_small/
+inherited_phase2/api_year_filter_checks.csv,data/raw_small/api_year_filter_checks.csv,0.017,< 50 MB .csv -> data/raw_small/
+inherited_phase2/assumptions_and_uncertainties.md,docs/inherited_phase2/assumptions_and_uncertainties.md,0.002,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/cleaned_dataset_scope_register.csv,data/raw_small/cleaned_dataset_scope_register.csv,0.004,< 50 MB .csv -> data/raw_small/
+inherited_phase2/cleaned_data_coverage_matrix.csv,data/raw_small/cleaned_data_coverage_matrix.csv,1.334,< 50 MB .csv -> data/raw_small/
+inherited_phase2/cleaning_log.md,docs/inherited_phase2/cleaning_log.md,0.003,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/cleaning_summary.csv,data/raw_small/cleaning_summary.csv,0.016,< 50 MB .csv -> data/raw_small/
+inherited_phase2/config.json,docs/inherited_phase2/config.json,0.001,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/dataset_qa_checks.csv,data/raw_small/dataset_qa_checks.csv,0.001,< 50 MB .csv -> data/raw_small/
+inherited_phase2/data_dictionary.csv,data/raw_small/data_dictionary.csv,0.004,< 50 MB .csv -> data/raw_small/
+inherited_phase2/duplicate_records_log.csv,data/raw_small/duplicate_records_log.csv,46.675,< 50 MB .csv -> data/raw_small/
+inherited_phase2/education_level_mapping.csv,data/raw_small/education_level_mapping.csv,0.017,< 50 MB .csv -> data/raw_small/
+inherited_phase2/input_archive_validation.csv,data/raw_small/input_archive_validation.csv,0.618,< 50 MB .csv -> data/raw_small/
+inherited_phase2/input_validation_metrics.json,docs/inherited_phase2/input_validation_metrics.json,0.000,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/input_validation_report.md,docs/inherited_phase2/input_validation_report.md,0.002,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/logical_table_cleaning_status.csv,data/raw_small/logical_table_cleaning_status.csv,0.173,< 50 MB .csv -> data/raw_small/
+inherited_phase2/management_category_mapping.csv,data/raw_small/management_category_mapping.csv,0.007,< 50 MB .csv -> data/raw_small/
+inherited_phase2/missing_value_report.csv,data/raw_small/missing_value_report.csv,0.195,< 50 MB .csv -> data/raw_small/
+inherited_phase2/numeric_conversion_log.csv,data/raw_small/numeric_conversion_log.csv,0.171,< 50 MB .csv -> data/raw_small/
+inherited_phase2/phase2_completion_report.md,docs/inherited_phase2/phase2_completion_report.md,0.002,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/phase2_metrics.json,docs/inherited_phase2/phase2_metrics.json,0.002,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/policy_checks.json,docs/inherited_phase2/policy_checks.json,0.000,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/processing_metrics.json,docs/inherited_phase2/processing_metrics.json,0.001,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/qa_report.md,docs/inherited_phase2/qa_report.md,0.003,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/quarantined_records.csv,data/big/inherited_phase2/quarantined_records.csv,537.410,>= 50 MB -> data/big/ (keep relative subfolder)
+inherited_phase2/quarantined_records_summary.csv,data/raw_small/quarantined_records_summary.csv,0.003,< 50 MB .csv -> data/raw_small/
+inherited_phase2/README.md,docs/inherited_phase2/README.md,0.005,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/requirements.txt,docs/inherited_phase2/requirements.txt,0.000,.txt doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/research_question_readiness.md,docs/inherited_phase2/research_question_readiness.md,0.002,.md doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/run_cleaning.py,docs/inherited_phase2/run_cleaning.py,0.003,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/source_capture_selection.csv,data/raw_small/source_capture_selection.csv,0.189,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_check_page_reference_corrections.csv,data/raw_small/source_check_page_reference_corrections.csv,0.069,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_cleaning_summary.csv,data/raw_small/source_cleaning_summary.csv,0.264,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_confirmed_range_exceptions.csv,data/raw_small/source_confirmed_range_exceptions.csv,0.015,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_conflict_register.csv,data/raw_small/source_conflict_register.csv,0.006,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_processing_counts.csv,data/raw_small/source_processing_counts.csv,0.018,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_registry.csv,data/raw_small/source_registry.csv,0.255,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_row_coverage_checks.csv,data/raw_small/source_row_coverage_checks.csv,0.028,< 50 MB .csv -> data/raw_small/
+inherited_phase2/source_spot_checks.csv,data/raw_small/source_spot_checks.csv,2.761,< 50 MB .csv -> data/raw_small/
+inherited_phase2/state_name_mapping.csv,data/raw_small/state_name_mapping.csv,0.020,< 50 MB .csv -> data/raw_small/
+inherited_phase2/student_population_code_mapping.csv,data/raw_small/student_population_code_mapping.csv,0.001,< 50 MB .csv -> data/raw_small/
+inherited_phase2/targeted_reexport_log.csv,data/raw_small/targeted_reexport_log.csv,0.002,< 50 MB .csv -> data/raw_small/
+inherited_phase2/unmapped_source_rows.csv,data/raw_small/unmapped_source_rows.csv,0.000,< 50 MB .csv -> data/raw_small/
+inherited_phase2/evidence/initial_unmapped_source_rows_109.csv,data/raw_small/initial_unmapped_source_rows_109.csv,0.028,< 50 MB .csv -> data/raw_small/
+inherited_phase2/evidence/methodology_and_edition_source_evidence.csv,data/raw_small/methodology_and_edition_source_evidence.csv,0.021,< 50 MB .csv -> data/raw_small/
+inherited_phase2/evidence/official_frontend_definition_excerpts.json,docs/inherited_phase2/evidence/official_frontend_definition_excerpts.json,0.003,.json doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/check_policy.py,docs/inherited_phase2/scripts/check_policy.py,0.001,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/evidence_notes.py,docs/inherited_phase2/scripts/evidence_notes.py,0.004,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/normalise.py,docs/inherited_phase2/scripts/normalise.py,0.006,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/package_outputs.py,docs/inherited_phase2/scripts/package_outputs.py,0.007,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/pipeline.py,docs/inherited_phase2/scripts/pipeline.py,0.042,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/quality.py,docs/inherited_phase2/scripts/quality.py,0.017,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/repair_tables.py,docs/inherited_phase2/scripts/repair_tables.py,0.008,.py doc/code -> docs/ (keep inherited_phase2 structure)
+inherited_phase2/scripts/reports.py,docs/inherited_phase2/scripts/reports.py,0.021,.py doc/code -> docs/ (keep inherited_phase2 structure)
