@@ -3,7 +3,7 @@
 import streamlit as st
 
 from scripts import dashboard
-from scripts.research_questions import QUESTIONS, evidence, options
+from scripts.research_questions import QUESTIONS, default_year, evidence, options
 
 
 def render():
@@ -13,12 +13,14 @@ def render():
                           format_func=lambda value: f"Q{value} · {QUESTIONS[value-1].title}")
     question = QUESTIONS[number-1]
     years = options(number)
-    year = st.selectbox("Academic year", years, index=len(years)-1, key=f"question_year_{number}") if years else None
+    year = st.selectbox("Academic year", years, index=years.index(default_year(number)), key=f"question_year_{number}") if years else None
     result = evidence(number, year)
     st.header(f"Q{number}. {question.title}")
     st.caption(f"{question.scope} · {result.period} · n = {result.n}")
     if "2025-26" in result.period:
         st.caption("2025–26 coverage is source-dependent. Compare only the stages and cohorts shown.")
+    st.markdown("**Why this matters**")
+    st.write(question.objective)
     result.figure.update_layout(title=None)
     st.plotly_chart(result.figure, width="stretch", config={"displaylogo": False})
     with st.container(border=True):
@@ -26,7 +28,7 @@ def render():
         st.write(result.observation)
         st.markdown("**Answer**")
         st.write(result.answer)
-    st.markdown("**Interpretation**")
+    st.markdown("**Patterns and interpretation**")
     st.write(result.interpretation)
     st.markdown("**Limitations**")
     st.write(question.limitation)

@@ -916,6 +916,27 @@ cells.append(make_markdown_cell("""## 5. Statistical Synthesis & Export Verifica
   - `notebooks/figures/fig9_multivariate_state_year_heatmap.png`
 """))
 
+cells.append(make_markdown_cell("""## 6. Final faculty research questions
+
+The dashboard and the exported figures share the computations below. The independent CSV recomputation is in `tests/test_research_questions.py`. The default benchmark is 2024–25 where appropriate. Historical and matched-source analyses keep their own periods.
+"""))
+cells.append(make_code_cell("""from pathlib import Path
+import sys
+
+root = next(p for p in (Path.cwd(), *Path.cwd().parents) if (p / "scripts" / "research_questions.py").is_file())
+sys.path.insert(0, str(root))
+from scripts.research_questions import QUESTIONS, evidence
+
+faculty_rows = []
+for number, question in enumerate(QUESTIONS, 1):
+    finding = evidence(number)
+    faculty_rows.append({"question": f"Q{number}", "title": question.title, "period": finding.period,
+                         "scope": question.scope, "n": finding.n, "observation": finding.observation,
+                         "answer": finding.answer, "limitation": question.limitation})
+faculty_findings = pd.DataFrame(faculty_rows)
+display(faculty_findings)
+"""))
+
 notebook_content = {
     "cells": cells,
     "metadata": {

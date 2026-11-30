@@ -44,8 +44,10 @@ python tests/interaction_matrix.py "$PWD"
 
 ## Faculty research material
 
-- [Ten questions](TEN_RESEARCH_QUESTIONS.md)
-- [Answers, methods and sources](RESEARCH_QUESTIONS_AND_ANSWERS.md)
+- [Final ten questions](FINAL_10_RESEARCH_QUESTIONS.md)
+- [Research question quality audit](RESEARCH_QUESTION_QUALITY_AUDIT.md)
+- [Question quality scorecard](RESEARCH_QUESTION_SCORECARD.csv)
+- [Final answers, methods and sources](FINAL_OBSERVATIONS_AND_ANSWERS.md)
 - [Visualization observations](VISUALIZATION_OBSERVATIONS.md)
 - [Question validation](RESEARCH_QUESTION_VALIDATION.csv)
 - [Exported figures](docs/figures/)

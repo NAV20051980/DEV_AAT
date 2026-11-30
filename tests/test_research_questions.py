@@ -3,10 +3,10 @@
 from collections import defaultdict
 import csv
 from pathlib import Path
-from statistics import median
+from statistics import median, quantiles
 import unittest
 
-from scipy.stats import spearmanr
+from scipy.stats import spearmanr, wilcoxon
 from streamlit.testing.v1 import AppTest
 
 from scripts import loaders
@@ -28,57 +28,73 @@ def values(name, **conditions):
 
 class QuestionEvidenceTest(unittest.TestCase):
     def test_independent_calculation(self):
+        year = "2024-25"
         all_school = {"management": "All Managements", "gender": "Total", "social_category": "All Categories"}
         sec = dict(all_school, level="Secondary")
-        nat = from_table("app_national_rates", indicator="dropout_rate", **all_school)
-        endpoints = defaultdict(list)
-        for r in sorted(nat, key=lambda r: r["year"]):
-            if r["level"] == "Secondary":
-                endpoints[r["method_series"]].append(float(r["value"]))
-        stage = {r["level"]: float(r["value"]) for r in nat if r["year"] == "2025-26"}
-        ranks = values("app_dropout", year="2025-26", **sec)
-        sex = {g: values("app_dropout", year="2025-26", **(sec | {"gender": g})) for g in ("Boys", "Girls")}
-        gap = [sex["Boys"][s] - sex["Girls"][s] for s in sex["Boys"].keys() & sex["Girls"].keys()]
-        retention = {r["level"]: float(r["value"]) for r in from_table("app_national_retention", year="2025-26", **all_school)}
-        steps = defaultdict(dict)
-        for r in from_table("app_transition", year="2025-26", **all_school):
-            steps[r["level"]][r["state"]] = float(r["value"])
-        paired = set.intersection(*(set(row) for row in steps.values()))
-        progression = {label: median(row[s] for s in paired) for label, row in steps.items()}
-        mpi_rows = from_table("app_mpi", indicator="headcount_ratio", survey_round="NFHS-5", location="Not specified")
-        self.assertEqual(len(mpi_rows), 72)
-        mpi = {r["state"]: float(r["value"]) for r in mpi_rows}
-        dropout20 = values("app_dropout", year="2020-21", **sec)
-        ptr = values("app_ptr", year="2025-26", level="Secondary", management="All")
-        scst = {c: values("app_dropout", year="2024-25",
-                          **(sec | {"gender": "Not specified", "social_category": c})) for c in ("SC", "ST")}
-        gov = {l: values("app_dropout", year="2020-21", level=l, management="Government",
-                         gender="Not specified", social_category="Not specified", source_id="S7b35bdc262af")
-               for l in ("Primary", "Secondary")}
 
-        def rank_correlation(left, right):
+        def panel(table, tag, labels, filters):
+            columns = [values(table, **(filters | {tag: label})) for label in labels]
+            common = set.intersection(*(set(column) for column in columns))
+            return {state: tuple(column[state] for column in columns) for state in common}
+
+        national = [r for r in from_table("app_national_rates", indicator="dropout_rate", **sec)
+                    if r["year"] != "2025-26"]
+        groups = defaultdict(list)
+        for row in sorted(national,key=lambda r:r["year"]):
+            groups[row["method_series"]].append(float(row["value"]))
+        endpoint_changes = [round(v[-1]-v[0],1) for v in groups.values()]
+
+        stages = panel("app_dropout","level",("Primary","Upper Primary","Secondary"),all_school|{"year":year})
+        rising = sum(a < b < c for a,b,c in stages.values())
+        ranks = values("app_dropout",year=year,**sec)
+        q1,_,q3 = quantiles(list(ranks.values()),n=4,method="inclusive")
+        fences = (q1-1.5*(q3-q1),q3+1.5*(q3-q1))
+        self.assertTrue(all(fences[0] <= rate <= fences[1] for rate in ranks.values()))
+        genders = panel("app_dropout","gender",("Boys","Girls"),sec|{"year":year})
+        gender = {k:a-b for k,(a,b) in genders.items()}
+        retention = panel("app_retention","level",("Primary","Higher Secondary"),all_school|{"year":year})
+        ret_gap = {k:a-b for k,(a,b) in retention.items()}
+        steps = ("Primary to Upper Primary","Upper Primary to Secondary","Secondary to Higher Secondary")
+        progression = panel("app_transition","level",steps,all_school|{"year":year})
+        lowest = sum(r[2]==min(r) for r in progression.values())
+
+        def correlation(left,right):
             keys = sorted(left.keys() & right.keys())
-            return spearmanr([left[k] for k in keys], [right[k] for k in keys]).statistic
+            return spearmanr([left[k] for k in keys],[right[k] for k in keys])
 
+        mpi = values("app_mpi",indicator="headcount_ratio",survey_round="NFHS-5",location="Not specified")
+        mpi_result=correlation(mpi,values("app_dropout",year="2020-21",**sec))
+        ptr_result=correlation(values("app_ptr",year=year,level="Secondary",management="All"),ranks)
+        social=panel("app_dropout","social_category",("ST","SC"),sec|{"year":year,"gender":"Not specified"})
+        social_gap=[a-b for a,b in social.values()]
+        p_value=wilcoxon(social_gap,alternative="greater").pvalue
+        government=panel("app_dropout","year",("2019-20","2020-21"),
+                         {"management":"Government","gender":"Not specified","social_category":"Not specified",
+                          "level":"Secondary","source_id":"S7b35bdc262af"})
+        excluded={"Jammu and Kashmir","Ladakh","Dadra and Nagar Haveli","Daman and Diu",
+                  "Dadra and Nagar Haveli and Daman and Diu"}
+        change={k:b-a for k,(a,b) in government.items() if k not in excluded}
         cases = {
-            1: ("-3.5 pp", "-6.9 pp"),
-            2: (f"{max(stage, key=stage.get)}", f"{max(stage.values()):.1f}%"),
-            3: (min(ranks, key=ranks.get), max(ranks, key=ranks.get)),
-            4: (f"{sum(g > 0 for g in gap)} of {len(gap)}",),
-            5: (min(retention, key=retention.get), f"{min(retention.values()):.1f}%"),
-            6: (min(progression, key=progression.get), f"{min(progression.values()):.2f}%"),
-            7: (f"{rank_correlation(mpi, dropout20):.3f}",),
-            8: (f"{rank_correlation(ptr, ranks):.3f}",),
-            9: (f"{sum(scst['ST'][s] > scst['SC'][s] for s in scst['ST'].keys() & scst['SC'].keys())} of 36",),
-            10: (f"{sum(gov['Secondary'][s] > gov['Primary'][s] for s in gov['Primary'].keys() & gov['Secondary'].keys())} of 35",),
+            1:(7, tuple(f"{value:+.1f} pp" for value in endpoint_changes)),
+            2:(len(stages),(f"{rising} of {len(stages)}",)),
+            3:(len(ranks),(f"{median(ranks.values()):.2f}%", "No jurisdiction crossed")),
+            4:(len(gender),(max(gender,key=gender.get), min(gender,key=gender.get),f"{median(gender.values()):+.2f} pp")),
+            5:(len(ret_gap),(min(ret_gap,key=ret_gap.get),max(ret_gap,key=ret_gap.get),f"{median(ret_gap.values()):.2f} pp")),
+            6:(len(progression),(f"{lowest} of {len(progression)}",)),
+            7:(len(mpi.keys() & values("app_dropout",year="2020-21",**sec).keys()),
+               (f"{mpi_result.statistic:.3f}",f"{mpi_result.pvalue:.3g}")),
+            8:(len(ranks),(f"{ptr_result.statistic:.3f}",f"{ptr_result.pvalue:.3g}")),
+            9:(len(social),(f"{sum(x>0 for x in social_gap)} of {len(social)}",f"{p_value:.3g}")),
+            10:(len(change),(min(change,key=change.get),max(change,key=change.get),
+                 f"{min(change.values()):+.1f} pp", f"{max(change.values()):+.1f} pp")),
         }
-        self.assertEqual([round(v[-1] - v[0], 1) for v in endpoints.values()], [-3.5, -6.9])
-        for number, fragments in cases.items():
+        for number,(sample,fragments) in cases.items():
             with self.subTest(question=number):
                 current = evidence(number)
+                self.assertEqual(current.n,sample)
                 self.assertTrue(current.figure.data)
                 for fragment in fragments:
-                    self.assertIn(fragment, f"{current.answer} {current.observation}")
+                    self.assertIn(fragment,f"{current.answer} {current.observation} {current.interpretation}")
 
     def test_every_filter_slice(self):
         self.assertEqual(len({q.title for q in QUESTIONS}), 10)

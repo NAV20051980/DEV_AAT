@@ -4,79 +4,79 @@
 
 The observations describe source records. Inferences are exploratory and do not establish causation.
 
-### Q1. How did national secondary dropout change within each reporting period?
+### Q1. How did national secondary dropout evolve within comparable reporting periods?
 
 2019-20 to 2025-26 · All Managements · n = 7
 
-school wise 2019-20–2021-22: 16.1% to 12.6% (-3.5 pp); student wise 2022-23–2025-26: 16.4% to 9.5% (-6.9 pp).
+2019-20 to 2021-22: 16.1% to 12.6% (-3.5 pp). 2022-23 to 2024-25: 16.4% to 11.5% (-4.9 pp). 2025–26 extract: 9.5%.
 
-Secondary dropout fell between the first and last available observations in each reporting period.
+Secondary dropout fell between the comparable endpoints in both reporting series.
 
-[Segmented line](docs/figures/Q01.html)
+[Segmented trend](docs/figures/Q01.html)
 
-The 2022–23 methods are different. The lines cannot estimate change across the break.
+The 2022–23 boundary is not comparable. The 2025–26 endpoint is shown separately because extract coverage varies.
 
-### Q2. Which standard stage had the highest national dropout rate in a common reporting year?
+### Q2. How consistently did dropout increase across the three standard stages within states and UTs?
 
-2025-26 · All Managements · n = 3
+2024-25 · All Managements · n = 36
 
-Primary 0.3%, Upper Primary 3.6%, Secondary 9.5%.
+Median gap 9.15 pp; middle half 5.62–13.53 pp. Exceptions (ties or reversals): Bihar, Kerala, Rajasthan, Puducherry, Manipur, Telangana.
 
-Secondary recorded the highest rate at 9.5%.
+Dropout strictly increased at both stage boundaries in 30 of 36 jurisdictions.
 
-[Ordered bars](docs/figures/Q02.html)
+[Jurisdiction-by-stage heatmap](docs/figures/Q02.html)
 
-Stage rates describe different education cohorts. 2025–26 source coverage varies.
+Stages represent different cohorts. NEP-only stage bins are excluded.
 
-### Q3. How widely did secondary dropout rates vary between reporting states and UTs?
+### Q3. Which jurisdictions had unusually high or low secondary dropout relative to the state distribution?
 
-2025-26 · All Managements · n = 36
+2024-25 · All Managements · n = 36
 
-36 jurisdictions reported rates. The median was 8.7%.
+Median 11.35%; IQR 9.18 pp (6.50%–15.68%). Tukey fences -7.26% and 29.44%.
 
-Rates spanned 16.8 pp, from Chandigarh (1.3%) to Karnataka (18.1%).
+No jurisdiction crossed either Tukey fence.
 
-[Horizontal ranked bars](docs/figures/Q03.html)
+[Ranked dot plot with IQR and fences](docs/figures/Q03.html)
 
-The ranking can change as coverage changes. It is neither a school ranking nor population-weighted.
+The reference is an unweighted distribution of reporting jurisdictions. A flag is descriptive.
 
-### Q4. How did secondary dropout differ between boys and girls across matched jurisdictions?
+### Q4. Which jurisdictions had the largest secondary dropout gender gaps, and in which direction?
 
-2025-26 · All Managements · n = 36
+2024-25 · All Managements · n = 36
 
-36 paired jurisdictions. Boys was higher in 34, Girls was higher in 2, and 0 tied. Median paired gap (Boys minus Girls) was +2.40 pp. Paired Wilcoxon p = 1.93e-06 (two-sided).
+36 paired jurisdictions. Boys was higher in 35, Girls was higher in 1, and 0 tied. Median paired gap (Boys minus Girls) was +3.15 pp. Paired Wilcoxon p = 3.43e-07 (two-sided).
 
-Boys had the higher reported rate in 34 of 36 matched jurisdictions.
+Boys had the higher reported rate in 35 of 36 matched jurisdictions. Largest boys-minus-girls gap: Chhattisgarh (+7.6 pp).  Lowest: Lakshadweep (-1.8 pp).
 
 [Diverging horizontal bars](docs/figures/Q04.html)
 
-Matched jurisdictions are weighted equally. The test is exploratory and jurisdiction-level.
+The paired comparison gives equal weight to jurisdictions. Differences alone cannot explain causes.
 
-### Q5. At which reported stage was national retention lowest?
+### Q5. How did the primary-to-higher-secondary retention gap vary across reporting jurisdictions?
 
-2025-26 · All Managements · n = 4
+2024-25 · All Managements · n = 36
 
-Primary 91.1%, Elementary 83.7%, Secondary 69.8%, Higher Secondary 51.9%.
+Median gap 36.35 pp; middle half 28.05–46.75 pp.
 
-Higher Secondary recorded the lowest rate at 51.9%.
+Gaps ranged from -7.5 pp in Lakshadweep to 62.2 pp in Bihar.
 
-[Ordered bars](docs/figures/Q05.html)
+[Dumbbell chart](docs/figures/Q05.html)
 
-These are published cumulative stage rates. The difference is not the observed loss of one tracked cohort.
+These are cumulative reported measures for different cohorts. Their gap is not individual attrition.
 
-### Q6. Which transition had the lowest median progression rate across comparable jurisdictions?
+### Q6. Which transition was most often the lowest reported progression point within jurisdictions?
 
-2025-26 · All Managements · n = 36
+2024-25 · All Managements · n = 36
 
-36 jurisdictions with all three rates. Medians: Primary to Upper Primary 97.00%, Upper Primary to Secondary 92.50%, Secondary to Higher Secondary 80.90%.
+36 complete jurisdictions; 0 tied minima. Medians: Primary to Upper Primary 96.50%, Upper Primary to Secondary 91.80%, Secondary to Higher Secondary 77.60%.
 
-Secondary to Higher Secondary had the lowest median, 80.90%.
+Secondary to Higher Secondary was lowest in 34 of 36 jurisdictions. Its median was 77.60%.
 
-[Grouped box plots](docs/figures/Q06.html)
+[Box plots and jurisdiction minima](docs/figures/Q06.html)
 
-Medians are unweighted. Progression rates cannot be interpreted as complements of dropout.
+Ties count for each tied stage. Results are descriptive and unweighted.
 
-### Q7. How was multidimensional poverty associated with state-level secondary dropout?
+### Q7. To what extent was multidimensional poverty associated with secondary dropout across jurisdictions?
 
 2020-21 dropout · NFHS-5 (2019–21) · All Managements · n = 36
 
@@ -86,40 +86,40 @@ The observed association was positive. The rank test reached the 5% threshold.
 
 [Scatter with linear fit](docs/figures/Q07.html)
 
-Ecological observational comparison. Neither correlation nor the fitted line establishes causation.
+This exploratory ecological comparison cannot establish causation or individual risk.
 
-### Q8. How was pupil–teacher ratio associated with secondary dropout in the latest matched year?
+### Q8. Did higher pupil–teacher ratios correspond to higher secondary dropout across jurisdictions?
 
-2025-26 · All Managements · n = 36
+2024-25 · All Managements · n = 36
 
-36 matched jurisdictions. Spearman ρ = 0.209, p = 0.221. OLS slope +0.111 pp per unit; R² = 0.026.
+36 matched jurisdictions. Spearman ρ = 0.124, p = 0.472. OLS slope +0.027 pp per unit; R² = 0.001.
 
 The observed association was positive. The rank test did not reach the 5% threshold.
 
 [Scatter with linear fit](docs/figures/Q08.html)
 
-Coverage varies in 2025–26. The association cannot quantify the effect of hiring teachers.
+Cross-sectional association. Aggregate ratios do not identify individual exposure or staffing effects.
 
-### Q9. How did secondary dropout differ between SC and ST in jurisdictions reporting both?
+### Q9. How consistent was the direction of the SC–ST secondary dropout gap across jurisdictions?
 
 2024-25 · All Managements · n = 36
 
-36 paired jurisdictions. ST was higher in 20, SC was higher in 16, and 0 tied. Median paired gap (ST minus SC) was +1.70 pp. Paired Wilcoxon p = 0.428 (one-sided ST > SC).
+36 paired jurisdictions. ST was higher in 20, SC was higher in 16, and 0 tied. Median paired gap (ST minus SC) was +1.70 pp. Paired Wilcoxon p = 0.428 (one-sided ST > SC). IQR of paired gaps: -4.30 to +5.47 pp.
 
 ST had the higher reported rate in 20 of 36 matched jurisdictions. The paired test does not establish a higher ST rate at the 5% level.
 
 [Paired comparison scatter](docs/figures/Q09.html)
 
-A directly comparable OBC series is unavailable. The comparison is descriptive at jurisdiction level.
+Comparable OBC data are unavailable. The paired test is exploratory and jurisdiction-level.
 
-### Q10. How did Government-school primary and secondary dropout differ in the Lok Sabha Q2444 series?
+### Q10. Which jurisdictions recorded the largest falls or rises in Government-school secondary dropout?
 
-2020-21 · Government · n = 35
+2019-20 to 2020-21 · Government · n = 33
 
-35 paired jurisdictions. Secondary was higher in 29, Primary was higher in 3, and 3 tied. Median paired gap (Secondary minus Primary) was +9.10 pp.
+29 fell, 4 rose, 0 were unchanged; median -3.50 pp.
 
-Secondary had the higher reported rate in 29 of 35 matched jurisdictions.
+Largest fall: Arunachal Pradesh (-28.4 pp). Largest rise: Meghalaya (+5.3 pp).
 
-[Grouped paired bars](docs/figures/Q10.html)
+[Diverging year-over-year bars](docs/figures/Q10.html)
 
-Gender and social groups are unspecified. The source does not establish a matched Government-versus-all-school comparison.
+The Annexure labels 2018–19 UDISE, so it is excluded. Jammu and Kashmir, Ladakh and the merger-affected UT records are excluded. No causal claim.

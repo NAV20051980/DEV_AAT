@@ -51,11 +51,11 @@ def export():
                              r.observation, r.answer, "Independent CSV recalculation in tests/test_research_questions.py",
                              q.limitation, " | ".join(r.source_ids)])
     index += ["## Scope decisions",
-              "The earlier ten course objectives are preserved in the legacy objectives code and notebook. The dedicated faculty view expresses them as distinct research questions and retains the original material locally.",
-              "Q9 uses SC and ST because the audited dropout tables lack a matched OBC series. Q10 uses within-Government stage differences because the source-specific Government and national All Managements series lack verified cohort equivalence. Neither substitute claims to answer the unsupported broader comparison.",
-              "No evidence of separately faculty-approved wording was present in the workspace. If wording was approved outside the repository, confirm the replacement wording with the faculty before submission."]
+              "Q9 uses SC and ST because the audit lacks a compatible OBC series. Q10 uses comparable Government-school UDISE+ years within one annexure. The 2018–19 UDISE edition and boundary-affected jurisdictions are outside that comparison.",
+              "No separately faculty-approved wording was recorded in the materials reviewed. The prior wording is preserved in the quality comparison and Git history."]
     for filename, content in [
-        ("TEN_RESEARCH_QUESTIONS.md", index), ("RESEARCH_QUESTIONS_AND_ANSWERS.md", detail),
+        ("TEN_RESEARCH_QUESTIONS.md", index), ("FINAL_10_RESEARCH_QUESTIONS.md", index),
+        ("RESEARCH_QUESTIONS_AND_ANSWERS.md", detail), ("FINAL_OBSERVATIONS_AND_ANSWERS.md", detail),
         ("VISUALIZATION_OBSERVATIONS.md", notes),
     ]:
         (ROOT / filename).write_text("\n\n".join(content) + "\n")
