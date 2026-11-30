@@ -1,0 +1,2 @@
+# Offline vendor asset is copied verbatim from Plotly.
+docs/figures/plotly.min.js -whitespace

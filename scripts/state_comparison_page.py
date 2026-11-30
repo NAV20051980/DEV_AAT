@@ -332,6 +332,11 @@ def render_state_comparison_page(filters: Optional[Dict[str, Any]] = None) -> No
         ui_components.render_data_notes_expander()
         return
 
+    unmapped = sorted(set(data_df.dropna(subset=["value"])["state"]) - set(geo_mapping.loc[geo_mapping["matched"], "clean_name"]))
+    if unmapped:
+        st.info("Historical records without matching polygons remain in the table: " + ", ".join(unmapped))
+    st.caption("Boundary layer: DataMeet via geoBoundaries · CC BY 2.5 IN.")
+
     # 7. SC/ST Ranking Warning Notice
     if selected_social in ["SC", "ST"] and "Dropout" in indicator_choice:
         st.warning(

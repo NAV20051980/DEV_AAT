@@ -21,3 +21,7 @@ The local application is suitable for review. Obtain project and data redistribu
 ## Remote status
 
 Created and verified [NAV20051980/DEV_AAT](https://github.com/NAV20051980/DEV_AAT) as a private, independent repository. The remote remains empty pending redistribution clearance. The local `origin` points to this repository. No history or files were sent to either remote.
+
+## Faculty revision and final publication checkpoint
+
+The current working tree uses the openly licensed DataMeet boundary distributed through geoBoundaries. The original blob remains reachable. See the exact boundary and [release disposition](docs/PUBLICATION_CLEARANCE.md) for publisher extracts and historical objects. The ten-question evidence package passed local verification. Final project readiness is 91/100. Team authorization and approval to prepare a clean-history release were confirmed. The publisher data remains outside the independently tested publication tree.

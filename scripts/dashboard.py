@@ -14,7 +14,7 @@ from scripts.objectives_page import (
 from scripts.overview_page import render_overview_page
 from scripts.state_comparison_page import _build_choropleth_map
 
-ROOT = Path(__file__).resolve().parents[1]
+RAW_DATA = Path(loaders.DATA_RAW_DIR)
 PROJECT_TITLE = "Public School Dropout and Retention Rates in India"
 ACCENTS = ["#38BDF8", "#14B8A6", "#818CF8", "#F59E0B"]
 
@@ -23,6 +23,7 @@ def style():
     st.html("""<style>
     .ed-hero{background:#111827;border:1px solid #334155;border-left:5px solid #38bdf8;
     border-radius:18px;padding:clamp(1.15rem,4vw,3.1rem);overflow-wrap:anywhere}
+    @media (min-width: 900px){ .st-key-compact_navigation{display:none} }
     .ed-hero p{margin:0;color:#cbd5e1;max-width:44rem}
     .ed-hero .ed-brand{font-weight:650;color:#67e8f9;letter-spacing:.065em}
     .ed-hero h1{font-size:clamp(1.9rem,4.4vw,4rem);line-height:1.08;max-width:17ch;
@@ -56,7 +57,7 @@ def home():
     for column, (title, detail, path) in zip(st.columns(3), [
         ("National Overview", "View milestones, scope-aware indicators and the state map.", "overview"),
         ("Government School Insights", "See source-specific evidence and where records are unavailable.", "government"),
-        ("Research Findings", "Review ten analyses and their limitations.", "render_objectives_page"),
+        ("10 Research Questions & Findings", "Explore ten charts and their evidence-based answers.", "render_objectives_page"),
     ]):
         with column.container(border=True):
             st.markdown(f"**{title}**")
@@ -133,7 +134,7 @@ def overview():
                                    reverse_color=indicator == "Retention")
     st.plotly_chart(outline, width="stretch")
     st.caption(f"UDISE+ app extract · {scope} · {gender} · {social} · {available.state.nunique()} jurisdictions. "
-               "Grey indicates unavailable or outside the filter. Historical UTs use the inherited boundary layer.")
+               "Grey indicates unavailable or outside the filter. Historical UTs without separate geometry remain in the table. Boundary layer: DataMeet via geoBoundaries (CC BY 2.5 IN).")
     absent = sorted(set(available.state) - set(mapping.loc[mapping.matched, "clean_name"]))
     if absent:
         st.info("Available records without a matching boundary: " + ", ".join(absent))
@@ -187,7 +188,7 @@ def government():
 
 @st.cache_data
 def source_registry():
-    return pd.read_csv(ROOT / "data/raw_small/source_registry.csv", usecols=["source_id", "source_filename", "source_url"])
+    return pd.read_csv(RAW_DATA / "source_registry.csv", usecols=["source_id", "source_filename", "source_url"])
 
 
 @st.cache_data
@@ -196,7 +197,7 @@ def government_records(filename):
                "gender", "social_category", "management_category", "indicator", "value", "unit", "source_id",
                "location_category", "school_type_as_source", "school_category_as_source", "original_population_code",
                "source_edition", "observation_id"]
-    return pd.read_csv(ROOT / "data/raw_small" / filename, usecols=columns).rename(columns={
+    return pd.read_csv(RAW_DATA / filename, usecols=columns).rename(columns={
         "state_ut": "state", "academic_year": "year", "education_level": "level", "management_category": "management",
     })
 

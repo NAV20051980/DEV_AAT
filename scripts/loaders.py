@@ -24,7 +24,23 @@ except ImportError:
             return args[0]
         return decorator
 
-DATA_APP_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "app")
+REPOSITORY_DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+DATA_ROOT = os.path.expanduser(os.environ.get("DEV_AAT_DATA_DIR", REPOSITORY_DATA))
+DATA_APP_DIR = os.path.join(DATA_ROOT, "app")
+DATA_RAW_DIR = os.path.join(DATA_ROOT, "raw_small")
+RUNTIME_INPUTS = (
+    ("app", "app_dropout.csv"), ("app", "app_mpi.csv"), ("app", "app_national.csv"),
+    ("app", "app_national_rates.csv"), ("app", "app_national_retention.csv"),
+    ("app", "app_ptr.csv"), ("app", "app_retention.csv"), ("app", "app_transition.csv"),
+    ("app", "heatmap_secondary.csv"), ("app", "state_geo_mapping.csv"),
+    ("raw_small", "source_registry.csv"), ("raw_small", "government_dropout_clean.csv"),
+    ("raw_small", "government_retention_clean.csv"), ("raw_small", "government_ptr_clean.csv"),
+)
+
+
+def missing_runtime_inputs():
+    return [f"{folder}/{name}" for folder, name in RUNTIME_INPUTS
+            if not os.path.isfile(os.path.join(DATA_ROOT, folder, name))]
 
 # Expected required columns for validation
 REQUIRED_COLUMNS: Dict[str, List[str]] = {
@@ -181,7 +197,7 @@ def load_dropout_kerala() -> pd.DataFrame:
 @cache_data
 def load_geojson() -> Dict[str, Any]:
     """Load india_states.geojson."""
-    geojson_path = os.path.join(DATA_APP_DIR, "india_states.geojson")
+    geojson_path = os.path.join(REPOSITORY_DATA, "app", "india_states.geojson")
     if not os.path.exists(geojson_path):
         raise FileNotFoundError(f"GeoJSON map file not found at: {geojson_path}")
     with open(geojson_path, "r", encoding="utf-8") as f:

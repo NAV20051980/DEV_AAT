@@ -1428,4 +1428,3 @@ def render_objectives_page(filters: Optional[Dict[str, Any]] = None) -> None:
 
     # Standard Data Notes Expander
     ui_components.render_data_notes_expander()
-

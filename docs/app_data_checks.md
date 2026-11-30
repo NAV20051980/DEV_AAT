@@ -2,7 +2,7 @@
 
 **Total files in `data/app/`:** 14
 
-**Total size of `data/app/`:** 3.16 MB
+**Total size of `data/app/`:** 7.11 MB
 ✅ **Validation Pass:** Total size is well under 50 MB limit.
 
 ## 1. Output Files Summary
@@ -21,7 +21,7 @@
 | `app_state_lookup.csv` | 110 rows | 2 | 3.4 |
 | `app_transition.csv` | 2,277 rows | 14 | 323.1 |
 | `heatmap_secondary.csv` | 253 rows | 4 | 9.1 |
-| `india_states.geojson` | 38 features | N/A | 333.3 |
+| `india_states.geojson` | 36 features | N/A | 4,377.0 |
 | `state_geo_mapping.csv` | 39 rows | 3 | 1.1 |
 
 ## 2. Duplicate Rows Validation

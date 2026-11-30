@@ -27,6 +27,7 @@ DATA_APP_DIR = os.path.join(ROOT_DIR, "data", "app")
 NOTEBOOKS_DIR = os.path.join(ROOT_DIR, "notebooks")
 FIGS_DIR = os.path.join(NOTEBOOKS_DIR, "figures")
 os.makedirs(FIGS_DIR, exist_ok=True)
+os.makedirs(os.path.join(NOTEBOOKS_DIR, "data"), exist_ok=True)
 for filename in ("app_dropout.csv", "app_retention.csv", "app_transition.csv", "app_ptr.csv", "app_mpi.csv", "heatmap_secondary.csv"):
     shutil.copyfile(os.path.join(DATA_APP_DIR, filename), os.path.join(NOTEBOOKS_DIR, "data", filename))
 
@@ -114,7 +115,7 @@ for r_idx, (s_name, yr) in enumerate([("school_wise", "2021-22"), ("student_wise
         z_cnt = int((vals == 0.0).sum())
         z_pct = (z_cnt / n) * 100
         skew = stats.skew(vals)
-        
+
         color = "#2ca02c" if lvl == "Primary" else ("#ff7f0e" if lvl == "Upper Primary" else "#d62728")
         sns.histplot(vals, kde=True, ax=ax, color=color, bins=10, edgecolor="black", alpha=0.6)
         ax.set_title(f"{lvl} ({yr}, {s_name})\nn={n}, Zeros={z_cnt} ({z_pct:.1f}%), Skew={skew:.2f}")
@@ -565,7 +566,7 @@ for r_idx, (s_name, yr) in enumerate([("school_wise", "2021-22"), ("student_wise
         z_cnt = int((vals == 0.0).sum())
         z_pct = (z_cnt / n) * 100
         skew = stats.skew(vals)
-        
+
         color = "#2ca02c" if lvl == "Primary" else ("#ff7f0e" if lvl == "Upper Primary" else "#d62728")
         sns.histplot(vals, kde=True, ax=ax, color=color, bins=10, edgecolor="black", alpha=0.6)
         ax.set_title(f"{lvl} ({yr}, {s_name})\\nn={n}, Zeros={z_cnt} ({z_pct:.1f}%), Skew={skew:.2f}")

@@ -324,8 +324,8 @@ def render_trends_page(filters: Optional[Dict[str, Any]] = None) -> None:
             In **2023-24**, UDISE+ introduced stage nomenclature aligned with the **National Education Policy (NEP 2020)**:
             - **Preparatory Stage:** Class III to Class V
             - **Middle Stage:** Class VI to Class VIII
-            
-            Because the grade spans differ from standard Primary (Class I-V) and Upper Primary (Class VI-VIII), 
+
+            Because the grade spans differ from standard Primary (Class I-V) and Upper Primary (Class VI-VIII),
             NEP stages are tracked on this dedicated chart and are never merged or averaged with standard series.
             """
         )
