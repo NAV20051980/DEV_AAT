@@ -1,0 +1,254 @@
+state,year,value,method_series
+Andaman and Nicobar Islands,2019-20,15.7,school_wise
+Andaman and Nicobar Islands,2020-21,7.2,school_wise
+Andaman and Nicobar Islands,2021-22,5.0,school_wise
+Andaman and Nicobar Islands,2022-23,5.5,student_wise
+Andaman and Nicobar Islands,2023-24,5.1,student_wise
+Andaman and Nicobar Islands,2024-25,5.4,student_wise
+Andaman and Nicobar Islands,2025-26,3.6,student_wise
+Andhra Pradesh,2019-20,14.8,school_wise
+Andhra Pradesh,2020-21,16.7,school_wise
+Andhra Pradesh,2021-22,16.3,school_wise
+Andhra Pradesh,2022-23,14.7,student_wise
+Andhra Pradesh,2023-24,10.1,student_wise
+Andhra Pradesh,2024-25,15.5,student_wise
+Andhra Pradesh,2025-26,9.7,student_wise
+Arunachal Pradesh,2019-20,34.3,school_wise
+Arunachal Pradesh,2020-21,10.7,school_wise
+Arunachal Pradesh,2021-22,11.7,school_wise
+Arunachal Pradesh,2022-23,16.9,student_wise
+Arunachal Pradesh,2023-24,16.7,student_wise
+Arunachal Pradesh,2024-25,18.3,student_wise
+Arunachal Pradesh,2025-26,13.0,student_wise
+Assam,2019-20,32.3,school_wise
+Assam,2020-21,31.0,school_wise
+Assam,2021-22,20.3,school_wise
+Assam,2022-23,29.5,student_wise
+Assam,2023-24,19.5,student_wise
+Assam,2024-25,17.5,student_wise
+Assam,2025-26,14.3,student_wise
+Bihar,2019-20,21.4,school_wise
+Bihar,2020-21,17.6,school_wise
+Bihar,2021-22,20.5,school_wise
+Bihar,2022-23,29.5,student_wise
+Bihar,2023-24,20.9,student_wise
+Bihar,2024-25,6.9,student_wise
+Bihar,2025-26,9.0,student_wise
+Chandigarh,2019-20,4.7,school_wise
+Chandigarh,2020-21,1.6,school_wise
+Chandigarh,2021-22,0.0,school_wise
+Chandigarh,2022-23,1.1,student_wise
+Chandigarh,2023-24,5.2,student_wise
+Chandigarh,2024-25,2.0,student_wise
+Chandigarh,2025-26,1.3,student_wise
+Chhattisgarh,2019-20,18.3,school_wise
+Chhattisgarh,2020-21,13.6,school_wise
+Chhattisgarh,2021-22,9.7,school_wise
+Chhattisgarh,2022-23,18.2,student_wise
+Chhattisgarh,2023-24,14.5,student_wise
+Chhattisgarh,2024-25,15.3,student_wise
+Chhattisgarh,2025-26,16.1,student_wise
+Dadra and Nagar Haveli,2019-20,20.3,school_wise
+Dadra and Nagar Haveli and Daman and Diu,2020-21,22.4,school_wise
+Dadra and Nagar Haveli and Daman and Diu,2021-22,9.5,school_wise
+Dadra and Nagar Haveli and Daman and Diu,2022-23,18.8,student_wise
+Dadra and Nagar Haveli and Daman and Diu,2023-24,16.5,student_wise
+Dadra and Nagar Haveli and Daman and Diu,2024-25,12.5,student_wise
+Dadra and Nagar Haveli and Daman and Diu,2025-26,12.4,student_wise
+Daman and Diu,2019-20,20.0,school_wise
+Delhi,2019-20,13.8,school_wise
+Delhi,2020-21,8.8,school_wise
+Delhi,2021-22,4.8,school_wise
+Delhi,2022-23,7.3,student_wise
+Delhi,2023-24,10.4,student_wise
+Delhi,2024-25,7.5,student_wise
+Delhi,2025-26,7.1,student_wise
+Goa,2019-20,10.2,school_wise
+Goa,2020-21,5.9,school_wise
+Goa,2021-22,9.0,school_wise
+Goa,2022-23,8.8,student_wise
+Goa,2023-24,7.8,student_wise
+Goa,2024-25,9.3,student_wise
+Goa,2025-26,6.4,student_wise
+Gujarat,2019-20,23.7,school_wise
+Gujarat,2020-21,23.3,school_wise
+Gujarat,2021-22,17.9,school_wise
+Gujarat,2022-23,23.3,student_wise
+Gujarat,2023-24,16.7,student_wise
+Gujarat,2024-25,16.9,student_wise
+Gujarat,2025-26,15.7,student_wise
+Haryana,2019-20,13.3,school_wise
+Haryana,2020-21,14.3,school_wise
+Haryana,2021-22,5.9,school_wise
+Haryana,2022-23,15.4,student_wise
+Haryana,2023-24,11.4,student_wise
+Haryana,2024-25,6.6,student_wise
+Haryana,2025-26,5.4,student_wise
+Himachal Pradesh,2019-20,7.2,school_wise
+Himachal Pradesh,2020-21,7.7,school_wise
+Himachal Pradesh,2021-22,1.5,school_wise
+Himachal Pradesh,2022-23,6.7,student_wise
+Himachal Pradesh,2023-24,4.6,student_wise
+Himachal Pradesh,2024-25,6.2,student_wise
+Himachal Pradesh,2025-26,5.6,student_wise
+Jammu and Kashmir,2019-20,16.7,school_wise
+Jammu and Kashmir,2020-21,3.5,school_wise
+Jammu and Kashmir,2021-22,6.0,school_wise
+Jammu and Kashmir,2022-23,9.0,student_wise
+Jammu and Kashmir,2023-24,16.1,student_wise
+Jammu and Kashmir,2024-25,12.9,student_wise
+Jammu and Kashmir,2025-26,11.6,student_wise
+Jharkhand,2019-20,16.6,school_wise
+Jharkhand,2020-21,13.4,school_wise
+Jharkhand,2021-22,9.3,school_wise
+Jharkhand,2022-23,25.7,student_wise
+Jharkhand,2023-24,10.3,student_wise
+Jharkhand,2024-25,3.5,student_wise
+Jharkhand,2025-26,6.6,student_wise
+Karnataka,2019-20,16.8,school_wise
+Karnataka,2020-21,16.7,school_wise
+Karnataka,2021-22,14.7,school_wise
+Karnataka,2022-23,14.9,student_wise
+Karnataka,2023-24,18.7,student_wise
+Karnataka,2024-25,18.3,student_wise
+Karnataka,2025-26,18.1,student_wise
+Kerala,2019-20,7.9,school_wise
+Kerala,2020-21,7.1,school_wise
+Kerala,2021-22,5.5,school_wise
+Kerala,2022-23,6.7,student_wise
+Kerala,2023-24,2.2,student_wise
+Kerala,2024-25,4.8,student_wise
+Kerala,2025-26,4.1,student_wise
+Ladakh,2019-20,0.0,school_wise
+Ladakh,2020-21,3.4,school_wise
+Ladakh,2021-22,4.9,school_wise
+Ladakh,2022-23,11.6,student_wise
+Ladakh,2023-24,20.1,student_wise
+Ladakh,2024-25,16.2,student_wise
+Ladakh,2025-26,16.8,student_wise
+Lakshadweep,2019-20,6.7,school_wise
+Lakshadweep,2020-21,0.0,school_wise
+Lakshadweep,2021-22,0.0,school_wise
+Lakshadweep,2022-23,9.8,student_wise
+Lakshadweep,2023-24,1.6,student_wise
+Lakshadweep,2024-25,4.1,student_wise
+Lakshadweep,2025-26,2.6,student_wise
+Madhya Pradesh,2019-20,23.2,school_wise
+Madhya Pradesh,2020-21,26.1,school_wise
+Madhya Pradesh,2021-22,10.1,school_wise
+Madhya Pradesh,2022-23,21.4,student_wise
+Madhya Pradesh,2023-24,15.2,student_wise
+Madhya Pradesh,2024-25,16.8,student_wise
+Madhya Pradesh,2025-26,13.0,student_wise
+Maharashtra,2019-20,15.2,school_wise
+Maharashtra,2020-21,11.3,school_wise
+Maharashtra,2021-22,10.7,school_wise
+Maharashtra,2022-23,16.0,student_wise
+Maharashtra,2023-24,7.7,student_wise
+Maharashtra,2024-25,11.5,student_wise
+Maharashtra,2025-26,9.0,student_wise
+Manipur,2019-20,9.2,school_wise
+Manipur,2020-21,9.4,school_wise
+Manipur,2021-22,1.3,school_wise
+Manipur,2022-23,13.5,student_wise
+Manipur,2023-24,12.4,student_wise
+Manipur,2024-25,9.1,student_wise
+Manipur,2025-26,8.6,student_wise
+Meghalaya,2019-20,22.2,school_wise
+Meghalaya,2020-21,27.9,school_wise
+Meghalaya,2021-22,21.7,school_wise
+Meghalaya,2022-23,28.9,student_wise
+Meghalaya,2023-24,17.5,student_wise
+Meghalaya,2024-25,17.4,student_wise
+Meghalaya,2025-26,6.7,student_wise
+Mizoram,2019-20,20.4,school_wise
+Mizoram,2020-21,20.1,school_wise
+Mizoram,2021-22,11.9,school_wise
+Mizoram,2022-23,24.0,student_wise
+Mizoram,2023-24,11.7,student_wise
+Mizoram,2024-25,17.4,student_wise
+Mizoram,2025-26,9.3,student_wise
+Nagaland,2019-20,21.2,school_wise
+Nagaland,2020-21,24.4,school_wise
+Nagaland,2021-22,17.5,school_wise
+Nagaland,2022-23,21.5,student_wise
+Nagaland,2023-24,10.3,student_wise
+Nagaland,2024-25,12.1,student_wise
+Nagaland,2025-26,13.3,student_wise
+Odisha,2019-20,23.6,school_wise
+Odisha,2020-21,16.0,school_wise
+Odisha,2021-22,27.3,school_wise
+Odisha,2022-23,17.7,student_wise
+Odisha,2023-24,9.1,student_wise
+Odisha,2024-25,15.0,student_wise
+Odisha,2025-26,13.7,student_wise
+Puducherry,2019-20,7.9,school_wise
+Puducherry,2020-21,6.9,school_wise
+Puducherry,2021-22,6.3,school_wise
+Puducherry,2022-23,7.5,student_wise
+Puducherry,2023-24,5.9,student_wise
+Puducherry,2024-25,5.9,student_wise
+Puducherry,2025-26,2.9,student_wise
+Punjab,2019-20,1.6,school_wise
+Punjab,2020-21,9.0,school_wise
+Punjab,2021-22,17.2,school_wise
+Punjab,2022-23,9.7,student_wise
+Punjab,2023-24,5.2,student_wise
+Punjab,2024-25,6.2,student_wise
+Punjab,2025-26,5.6,student_wise
+Rajasthan,2019-20,12.3,school_wise
+Rajasthan,2020-21,8.9,school_wise
+Rajasthan,2021-22,7.7,school_wise
+Rajasthan,2022-23,11.9,student_wise
+Rajasthan,2023-24,9.4,student_wise
+Rajasthan,2024-25,7.7,student_wise
+Rajasthan,2025-26,8.8,student_wise
+Sikkim,2019-20,23.2,school_wise
+Sikkim,2020-21,23.9,school_wise
+Sikkim,2021-22,11.9,school_wise
+Sikkim,2022-23,15.4,student_wise
+Sikkim,2023-24,14.3,student_wise
+Sikkim,2024-25,11.4,student_wise
+Sikkim,2025-26,13.1,student_wise
+Tamil Nadu,2019-20,9.6,school_wise
+Tamil Nadu,2020-21,6.4,school_wise
+Tamil Nadu,2021-22,4.5,school_wise
+Tamil Nadu,2022-23,10.3,student_wise
+Tamil Nadu,2023-24,5.4,student_wise
+Tamil Nadu,2024-25,8.5,student_wise
+Tamil Nadu,2025-26,6.2,student_wise
+Telangana,2019-20,12.3,school_wise
+Telangana,2020-21,13.9,school_wise
+Telangana,2021-22,13.7,school_wise
+Telangana,2022-23,11.6,student_wise
+Telangana,2023-24,8.0,student_wise
+Telangana,2024-25,13.2,student_wise
+Telangana,2025-26,5.8,student_wise
+Tripura,2019-20,26.7,school_wise
+Tripura,2020-21,29.8,school_wise
+Tripura,2021-22,8.3,school_wise
+Tripura,2022-23,17.9,student_wise
+Tripura,2023-24,8.9,student_wise
+Tripura,2024-25,11.3,student_wise
+Tripura,2025-26,10.4,student_wise
+Uttar Pradesh,2019-20,14.4,school_wise
+Uttar Pradesh,2020-21,12.3,school_wise
+Uttar Pradesh,2021-22,9.7,school_wise
+Uttar Pradesh,2022-23,14.7,student_wise
+Uttar Pradesh,2023-24,5.9,student_wise
+Uttar Pradesh,2024-25,7.0,student_wise
+Uttar Pradesh,2025-26,8.4,student_wise
+Uttarakhand,2019-20,8.4,school_wise
+Uttarakhand,2020-21,9.1,school_wise
+Uttarakhand,2021-22,5.0,school_wise
+Uttarakhand,2022-23,8.4,student_wise
+Uttarakhand,2023-24,5.6,student_wise
+Uttarakhand,2024-25,4.6,student_wise
+Uttarakhand,2025-26,6.1,student_wise
+West Bengal,2019-20,13.8,school_wise
+West Bengal,2020-21,15.7,school_wise
+West Bengal,2021-22,18.0,school_wise
+West Bengal,2022-23,8.5,student_wise
+West Bengal,2023-24,12.0,student_wise
+West Bengal,2024-25,20.0,student_wise
+West Bengal,2025-26,5.5,student_wise

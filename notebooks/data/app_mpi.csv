@@ -1,0 +1,865 @@
+state,survey_round,reference_period,indicator,location,value,unit
+Andhra Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,11.77,percent
+Andhra Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,6.06,percent
+Andhra Pradesh,NFHS-4,2015-16,intensity,Not specified,43.28,percent
+Andhra Pradesh,NFHS-5,2019-21,intensity,Not specified,41.12,percent
+Andhra Pradesh,NFHS-4,2015-16,mpi,Not specified,0.051,index
+Andhra Pradesh,NFHS-5,2019-21,mpi,Not specified,0.025,index
+Arunachal Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,24.23,percent
+Arunachal Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,13.76,percent
+Arunachal Pradesh,NFHS-4,2015-16,intensity,Not specified,47.25,percent
+Arunachal Pradesh,NFHS-5,2019-21,intensity,Not specified,43.04,percent
+Arunachal Pradesh,NFHS-4,2015-16,mpi,Not specified,0.115,index
+Arunachal Pradesh,NFHS-5,2019-21,mpi,Not specified,0.059,index
+Assam,NFHS-4,2015-16,headcount_ratio,Not specified,32.65,percent
+Assam,NFHS-5,2019-21,headcount_ratio,Not specified,19.35,percent
+Assam,NFHS-4,2015-16,intensity,Not specified,47.88,percent
+Assam,NFHS-5,2019-21,intensity,Not specified,44.41,percent
+Assam,NFHS-4,2015-16,mpi,Not specified,0.156,index
+Assam,NFHS-5,2019-21,mpi,Not specified,0.086,index
+Bihar,NFHS-4,2015-16,headcount_ratio,Not specified,51.89,percent
+Bihar,NFHS-5,2019-21,headcount_ratio,Not specified,33.76,percent
+Bihar,NFHS-4,2015-16,intensity,Not specified,51.01,percent
+Bihar,NFHS-5,2019-21,intensity,Not specified,47.4,percent
+Bihar,NFHS-4,2015-16,mpi,Not specified,0.265,index
+Bihar,NFHS-5,2019-21,mpi,Not specified,0.16,index
+Chhattisgarh,NFHS-4,2015-16,headcount_ratio,Not specified,29.9,percent
+Chhattisgarh,NFHS-5,2019-21,headcount_ratio,Not specified,16.37,percent
+Chhattisgarh,NFHS-4,2015-16,intensity,Not specified,44.64,percent
+Chhattisgarh,NFHS-5,2019-21,intensity,Not specified,42.61,percent
+Chhattisgarh,NFHS-4,2015-16,mpi,Not specified,0.133,index
+Chhattisgarh,NFHS-5,2019-21,mpi,Not specified,0.07,index
+Goa,NFHS-4,2015-16,headcount_ratio,Not specified,3.76,percent
+Goa,NFHS-5,2019-21,headcount_ratio,Not specified,0.84,percent
+Goa,NFHS-4,2015-16,intensity,Not specified,40.13,percent
+Goa,NFHS-5,2019-21,intensity,Not specified,38.69,percent
+Goa,NFHS-4,2015-16,mpi,Not specified,0.015,index
+Goa,NFHS-5,2019-21,mpi,Not specified,0.003,index
+Gujarat,NFHS-4,2015-16,headcount_ratio,Not specified,18.47,percent
+Gujarat,NFHS-5,2019-21,headcount_ratio,Not specified,11.66,percent
+Gujarat,NFHS-4,2015-16,intensity,Not specified,44.97,percent
+Gujarat,NFHS-5,2019-21,intensity,Not specified,43.25,percent
+Gujarat,NFHS-4,2015-16,mpi,Not specified,0.083,index
+Gujarat,NFHS-5,2019-21,mpi,Not specified,0.05,index
+Haryana,NFHS-4,2015-16,headcount_ratio,Not specified,11.88,percent
+Haryana,NFHS-5,2019-21,headcount_ratio,Not specified,7.07,percent
+Haryana,NFHS-4,2015-16,intensity,Not specified,44.4,percent
+Haryana,NFHS-5,2019-21,intensity,Not specified,43.34,percent
+Haryana,NFHS-4,2015-16,mpi,Not specified,0.053,index
+Haryana,NFHS-5,2019-21,mpi,Not specified,0.031,index
+Himachal Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,7.59,percent
+Himachal Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,4.93,percent
+Himachal Pradesh,NFHS-4,2015-16,intensity,Not specified,39.44,percent
+Himachal Pradesh,NFHS-5,2019-21,intensity,Not specified,40.22,percent
+Himachal Pradesh,NFHS-4,2015-16,mpi,Not specified,0.03,index
+Himachal Pradesh,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Jharkhand,NFHS-4,2015-16,headcount_ratio,Not specified,42.1,percent
+Jharkhand,NFHS-5,2019-21,headcount_ratio,Not specified,28.81,percent
+Jharkhand,NFHS-4,2015-16,intensity,Not specified,47.92,percent
+Jharkhand,NFHS-5,2019-21,intensity,Not specified,45.59,percent
+Jharkhand,NFHS-4,2015-16,mpi,Not specified,0.202,index
+Jharkhand,NFHS-5,2019-21,mpi,Not specified,0.131,index
+Karnataka,NFHS-4,2015-16,headcount_ratio,Not specified,12.77,percent
+Karnataka,NFHS-5,2019-21,headcount_ratio,Not specified,7.58,percent
+Karnataka,NFHS-4,2015-16,intensity,Not specified,42.76,percent
+Karnataka,NFHS-5,2019-21,intensity,Not specified,41.21,percent
+Karnataka,NFHS-4,2015-16,mpi,Not specified,0.055,index
+Karnataka,NFHS-5,2019-21,mpi,Not specified,0.031,index
+Kerala,NFHS-4,2015-16,headcount_ratio,Not specified,0.7,percent
+Kerala,NFHS-5,2019-21,headcount_ratio,Not specified,0.55,percent
+Kerala,NFHS-4,2015-16,intensity,Not specified,38.99,percent
+Kerala,NFHS-5,2019-21,intensity,Not specified,36.92,percent
+Kerala,NFHS-4,2015-16,mpi,Not specified,0.003,index
+Kerala,NFHS-5,2019-21,mpi,Not specified,0.002,index
+Madhya Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,36.57,percent
+Madhya Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,20.63,percent
+Madhya Pradesh,NFHS-4,2015-16,intensity,Not specified,47.25,percent
+Madhya Pradesh,NFHS-5,2019-21,intensity,Not specified,43.7,percent
+Madhya Pradesh,NFHS-4,2015-16,mpi,Not specified,0.173,index
+Madhya Pradesh,NFHS-5,2019-21,mpi,Not specified,0.09,index
+Maharashtra,NFHS-4,2015-16,headcount_ratio,Not specified,14.8,percent
+Maharashtra,NFHS-5,2019-21,headcount_ratio,Not specified,7.81,percent
+Maharashtra,NFHS-4,2015-16,intensity,Not specified,43.76,percent
+Maharashtra,NFHS-5,2019-21,intensity,Not specified,41.77,percent
+Maharashtra,NFHS-4,2015-16,mpi,Not specified,0.065,index
+Maharashtra,NFHS-5,2019-21,mpi,Not specified,0.033,index
+Manipur,NFHS-4,2015-16,headcount_ratio,Not specified,16.96,percent
+Manipur,NFHS-5,2019-21,headcount_ratio,Not specified,8.1,percent
+Manipur,NFHS-4,2015-16,intensity,Not specified,44.61,percent
+Manipur,NFHS-5,2019-21,intensity,Not specified,41.91,percent
+Manipur,NFHS-4,2015-16,mpi,Not specified,0.076,index
+Manipur,NFHS-5,2019-21,mpi,Not specified,0.034,index
+Meghalaya,NFHS-4,2015-16,headcount_ratio,Not specified,32.54,percent
+Meghalaya,NFHS-5,2019-21,headcount_ratio,Not specified,27.79,percent
+Meghalaya,NFHS-4,2015-16,intensity,Not specified,48.08,percent
+Meghalaya,NFHS-5,2019-21,intensity,Not specified,48.01,percent
+Meghalaya,NFHS-4,2015-16,mpi,Not specified,0.156,index
+Meghalaya,NFHS-5,2019-21,mpi,Not specified,0.133,index
+Mizoram,NFHS-4,2015-16,headcount_ratio,Not specified,9.78,percent
+Mizoram,NFHS-5,2019-21,headcount_ratio,Not specified,5.3,percent
+Mizoram,NFHS-4,2015-16,intensity,Not specified,47.42,percent
+Mizoram,NFHS-5,2019-21,intensity,Not specified,45.62,percent
+Mizoram,NFHS-4,2015-16,mpi,Not specified,0.046,index
+Mizoram,NFHS-5,2019-21,mpi,Not specified,0.024,index
+Nagaland,NFHS-4,2015-16,headcount_ratio,Not specified,25.16,percent
+Nagaland,NFHS-5,2019-21,headcount_ratio,Not specified,15.43,percent
+Nagaland,NFHS-4,2015-16,intensity,Not specified,46.29,percent
+Nagaland,NFHS-5,2019-21,intensity,Not specified,42.61,percent
+Nagaland,NFHS-4,2015-16,mpi,Not specified,0.116,index
+Nagaland,NFHS-5,2019-21,mpi,Not specified,0.066,index
+Odisha,NFHS-4,2015-16,headcount_ratio,Not specified,29.34,percent
+Odisha,NFHS-5,2019-21,headcount_ratio,Not specified,15.68,percent
+Odisha,NFHS-4,2015-16,intensity,Not specified,46.42,percent
+Odisha,NFHS-5,2019-21,intensity,Not specified,44.5,percent
+Odisha,NFHS-4,2015-16,mpi,Not specified,0.136,index
+Odisha,NFHS-5,2019-21,mpi,Not specified,0.07,index
+Punjab,NFHS-4,2015-16,headcount_ratio,Not specified,5.57,percent
+Punjab,NFHS-5,2019-21,headcount_ratio,Not specified,4.75,percent
+Punjab,NFHS-4,2015-16,intensity,Not specified,43.74,percent
+Punjab,NFHS-5,2019-21,intensity,Not specified,41.22,percent
+Punjab,NFHS-4,2015-16,mpi,Not specified,0.024,index
+Punjab,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Rajasthan,NFHS-4,2015-16,headcount_ratio,Not specified,28.86,percent
+Rajasthan,NFHS-5,2019-21,headcount_ratio,Not specified,15.31,percent
+Rajasthan,NFHS-4,2015-16,intensity,Not specified,47.34,percent
+Rajasthan,NFHS-5,2019-21,intensity,Not specified,42.7,percent
+Rajasthan,NFHS-4,2015-16,mpi,Not specified,0.137,index
+Rajasthan,NFHS-5,2019-21,mpi,Not specified,0.065,index
+Sikkim,NFHS-4,2015-16,headcount_ratio,Not specified,3.82,percent
+Sikkim,NFHS-5,2019-21,headcount_ratio,Not specified,2.6,percent
+Sikkim,NFHS-4,2015-16,intensity,Not specified,41.2,percent
+Sikkim,NFHS-5,2019-21,intensity,Not specified,41.02,percent
+Sikkim,NFHS-4,2015-16,mpi,Not specified,0.016,index
+Sikkim,NFHS-5,2019-21,mpi,Not specified,0.011,index
+Tamil Nadu,NFHS-4,2015-16,headcount_ratio,Not specified,4.76,percent
+Tamil Nadu,NFHS-5,2019-21,headcount_ratio,Not specified,2.2,percent
+Tamil Nadu,NFHS-4,2015-16,intensity,Not specified,39.97,percent
+Tamil Nadu,NFHS-5,2019-21,intensity,Not specified,38.7,percent
+Tamil Nadu,NFHS-4,2015-16,mpi,Not specified,0.019,index
+Tamil Nadu,NFHS-5,2019-21,mpi,Not specified,0.009,index
+Telangana,NFHS-4,2015-16,headcount_ratio,Not specified,13.18,percent
+Telangana,NFHS-5,2019-21,headcount_ratio,Not specified,5.88,percent
+Telangana,NFHS-4,2015-16,intensity,Not specified,43.29,percent
+Telangana,NFHS-5,2019-21,intensity,Not specified,40.85,percent
+Telangana,NFHS-4,2015-16,mpi,Not specified,0.057,index
+Telangana,NFHS-5,2019-21,mpi,Not specified,0.024,index
+Tripura,NFHS-4,2015-16,headcount_ratio,Not specified,16.62,percent
+Tripura,NFHS-5,2019-21,headcount_ratio,Not specified,13.11,percent
+Tripura,NFHS-4,2015-16,intensity,Not specified,45.03,percent
+Tripura,NFHS-5,2019-21,intensity,Not specified,42.68,percent
+Tripura,NFHS-4,2015-16,mpi,Not specified,0.075,index
+Tripura,NFHS-5,2019-21,mpi,Not specified,0.056,index
+Uttar Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,37.68,percent
+Uttar Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,22.93,percent
+Uttar Pradesh,NFHS-4,2015-16,intensity,Not specified,47.6,percent
+Uttar Pradesh,NFHS-5,2019-21,intensity,Not specified,44.83,percent
+Uttar Pradesh,NFHS-4,2015-16,mpi,Not specified,0.179,index
+Uttar Pradesh,NFHS-5,2019-21,mpi,Not specified,0.103,index
+Uttarakhand,NFHS-4,2015-16,headcount_ratio,Not specified,17.67,percent
+Uttarakhand,NFHS-5,2019-21,headcount_ratio,Not specified,9.67,percent
+Uttarakhand,NFHS-4,2015-16,intensity,Not specified,44.35,percent
+Uttarakhand,NFHS-5,2019-21,intensity,Not specified,41.99,percent
+Uttarakhand,NFHS-4,2015-16,mpi,Not specified,0.078,index
+Uttarakhand,NFHS-5,2019-21,mpi,Not specified,0.041,index
+West Bengal,NFHS-4,2015-16,headcount_ratio,Not specified,21.29,percent
+West Bengal,NFHS-5,2019-21,headcount_ratio,Not specified,11.89,percent
+West Bengal,NFHS-4,2015-16,intensity,Not specified,45.5,percent
+West Bengal,NFHS-5,2019-21,intensity,Not specified,42.35,percent
+West Bengal,NFHS-4,2015-16,mpi,Not specified,0.097,index
+West Bengal,NFHS-5,2019-21,mpi,Not specified,0.05,index
+Andaman and Nicobar Islands,NFHS-4,2015-16,headcount_ratio,Not specified,4.29,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,headcount_ratio,Not specified,2.3,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,intensity,Not specified,40.5,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,intensity,Not specified,40.62,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,mpi,Not specified,0.017,index
+Andaman and Nicobar Islands,NFHS-5,2019-21,mpi,Not specified,0.009,index
+Chandigarh,NFHS-4,2015-16,headcount_ratio,Not specified,5.97,percent
+Chandigarh,NFHS-5,2019-21,headcount_ratio,Not specified,3.52,percent
+Chandigarh,NFHS-4,2015-16,intensity,Not specified,43.39,percent
+Chandigarh,NFHS-5,2019-21,intensity,Not specified,47.41,percent
+Chandigarh,NFHS-4,2015-16,mpi,Not specified,0.026,index
+Chandigarh,NFHS-5,2019-21,mpi,Not specified,0.017,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,headcount_ratio,Not specified,19.58,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,headcount_ratio,Not specified,9.21,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,intensity,Not specified,44.23,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,intensity,Not specified,42.15,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,mpi,Not specified,0.087,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,mpi,Not specified,0.039,index
+Delhi,NFHS-4,2015-16,headcount_ratio,Not specified,4.44,percent
+Delhi,NFHS-5,2019-21,headcount_ratio,Not specified,3.43,percent
+Delhi,NFHS-4,2015-16,intensity,Not specified,43.92,percent
+Delhi,NFHS-5,2019-21,intensity,Not specified,41.99,percent
+Delhi,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Delhi,NFHS-5,2019-21,mpi,Not specified,0.014,index
+Jammu and Kashmir,NFHS-4,2015-16,headcount_ratio,Not specified,12.56,percent
+Jammu and Kashmir,NFHS-5,2019-21,headcount_ratio,Not specified,4.8,percent
+Jammu and Kashmir,NFHS-4,2015-16,intensity,Not specified,44.17,percent
+Jammu and Kashmir,NFHS-5,2019-21,intensity,Not specified,42.11,percent
+Jammu and Kashmir,NFHS-4,2015-16,mpi,Not specified,0.055,index
+Jammu and Kashmir,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Ladakh,NFHS-4,2015-16,headcount_ratio,Not specified,12.7,percent
+Ladakh,NFHS-5,2019-21,headcount_ratio,Not specified,3.53,percent
+Ladakh,NFHS-4,2015-16,intensity,Not specified,40.37,percent
+Ladakh,NFHS-5,2019-21,intensity,Not specified,41.2,percent
+Ladakh,NFHS-4,2015-16,mpi,Not specified,0.051,index
+Ladakh,NFHS-5,2019-21,mpi,Not specified,0.015,index
+Lakshadweep,NFHS-4,2015-16,headcount_ratio,Not specified,1.82,percent
+Lakshadweep,NFHS-5,2019-21,headcount_ratio,Not specified,1.11,percent
+Lakshadweep,NFHS-4,2015-16,intensity,Not specified,35.8,percent
+Lakshadweep,NFHS-5,2019-21,intensity,Not specified,36.47,percent
+Lakshadweep,NFHS-4,2015-16,mpi,Not specified,0.007,index
+Lakshadweep,NFHS-5,2019-21,mpi,Not specified,0.004,index
+Puducherry,NFHS-4,2015-16,headcount_ratio,Not specified,1.71,percent
+Puducherry,NFHS-5,2019-21,headcount_ratio,Not specified,0.85,percent
+Puducherry,NFHS-4,2015-16,intensity,Not specified,38.55,percent
+Puducherry,NFHS-5,2019-21,intensity,Not specified,38.03,percent
+Puducherry,NFHS-4,2015-16,mpi,Not specified,0.007,index
+Puducherry,NFHS-5,2019-21,mpi,Not specified,0.003,index
+Andhra Pradesh,NFHS-4,2015-16,headcount_ratio,Rural,14.72,percent
+Andhra Pradesh,NFHS-5,2019-21,headcount_ratio,Rural,7.71,percent
+Andhra Pradesh,NFHS-4,2015-16,intensity,Rural,43.32,percent
+Andhra Pradesh,NFHS-5,2019-21,intensity,Rural,41.41,percent
+Andhra Pradesh,NFHS-4,2015-16,mpi,Rural,0.064,index
+Andhra Pradesh,NFHS-5,2019-21,mpi,Rural,0.032,index
+Arunachal Pradesh,NFHS-4,2015-16,headcount_ratio,Rural,29.2,percent
+Arunachal Pradesh,NFHS-5,2019-21,headcount_ratio,Rural,15.14,percent
+Arunachal Pradesh,NFHS-4,2015-16,intensity,Rural,47.59,percent
+Arunachal Pradesh,NFHS-5,2019-21,intensity,Rural,43.15,percent
+Arunachal Pradesh,NFHS-4,2015-16,mpi,Rural,0.139,index
+Arunachal Pradesh,NFHS-5,2019-21,mpi,Rural,0.065,index
+Assam,NFHS-4,2015-16,headcount_ratio,Rural,36.14,percent
+Assam,NFHS-5,2019-21,headcount_ratio,Rural,21.41,percent
+Assam,NFHS-4,2015-16,intensity,Rural,48.06,percent
+Assam,NFHS-5,2019-21,intensity,Rural,44.5,percent
+Assam,NFHS-4,2015-16,mpi,Rural,0.174,index
+Assam,NFHS-5,2019-21,mpi,Rural,0.095,index
+Bihar,NFHS-4,2015-16,headcount_ratio,Rural,56.0,percent
+Bihar,NFHS-5,2019-21,headcount_ratio,Rural,36.95,percent
+Bihar,NFHS-4,2015-16,intensity,Rural,51.14,percent
+Bihar,NFHS-5,2019-21,intensity,Rural,47.52,percent
+Bihar,NFHS-4,2015-16,mpi,Rural,0.286,index
+Bihar,NFHS-5,2019-21,mpi,Rural,0.176,index
+Chhattisgarh,NFHS-4,2015-16,headcount_ratio,Rural,35.73,percent
+Chhattisgarh,NFHS-5,2019-21,headcount_ratio,Rural,19.71,percent
+Chhattisgarh,NFHS-4,2015-16,intensity,Rural,44.83,percent
+Chhattisgarh,NFHS-5,2019-21,intensity,Rural,42.67,percent
+Chhattisgarh,NFHS-4,2015-16,mpi,Rural,0.16,index
+Chhattisgarh,NFHS-5,2019-21,mpi,Rural,0.084,index
+Goa,NFHS-4,2015-16,headcount_ratio,Rural,4.44,percent
+Goa,NFHS-5,2019-21,headcount_ratio,Rural,1.9,percent
+Goa,NFHS-4,2015-16,intensity,Rural,39.25,percent
+Goa,NFHS-5,2019-21,intensity,Rural,39.15,percent
+Goa,NFHS-4,2015-16,mpi,Rural,0.017,index
+Goa,NFHS-5,2019-21,mpi,Rural,0.007,index
+Gujarat,NFHS-4,2015-16,headcount_ratio,Rural,27.25,percent
+Gujarat,NFHS-5,2019-21,headcount_ratio,Rural,17.15,percent
+Gujarat,NFHS-4,2015-16,intensity,Rural,45.11,percent
+Gujarat,NFHS-5,2019-21,intensity,Rural,43.47,percent
+Gujarat,NFHS-4,2015-16,mpi,Rural,0.123,index
+Gujarat,NFHS-5,2019-21,mpi,Rural,0.075,index
+Haryana,NFHS-4,2015-16,headcount_ratio,Rural,14.61,percent
+Haryana,NFHS-5,2019-21,headcount_ratio,Rural,8.41,percent
+Haryana,NFHS-4,2015-16,intensity,Rural,44.29,percent
+Haryana,NFHS-5,2019-21,intensity,Rural,43.42,percent
+Haryana,NFHS-4,2015-16,mpi,Rural,0.065,index
+Haryana,NFHS-5,2019-21,mpi,Rural,0.037,index
+Himachal Pradesh,NFHS-4,2015-16,headcount_ratio,Rural,8.21,percent
+Himachal Pradesh,NFHS-5,2019-21,headcount_ratio,Rural,5.23,percent
+Himachal Pradesh,NFHS-4,2015-16,intensity,Rural,39.29,percent
+Himachal Pradesh,NFHS-5,2019-21,intensity,Rural,39.46,percent
+Himachal Pradesh,NFHS-4,2015-16,mpi,Rural,0.032,index
+Himachal Pradesh,NFHS-5,2019-21,mpi,Rural,0.021,index
+Jharkhand,NFHS-4,2015-16,headcount_ratio,Rural,50.92,percent
+Jharkhand,NFHS-5,2019-21,headcount_ratio,Rural,34.93,percent
+Jharkhand,NFHS-4,2015-16,intensity,Rural,48.26,percent
+Jharkhand,NFHS-5,2019-21,intensity,Rural,45.76,percent
+Jharkhand,NFHS-4,2015-16,mpi,Rural,0.246,index
+Jharkhand,NFHS-5,2019-21,mpi,Rural,0.16,index
+Karnataka,NFHS-4,2015-16,headcount_ratio,Rural,18.45,percent
+Karnataka,NFHS-5,2019-21,headcount_ratio,Rural,10.33,percent
+Karnataka,NFHS-4,2015-16,intensity,Rural,42.87,percent
+Karnataka,NFHS-5,2019-21,intensity,Rural,41.36,percent
+Karnataka,NFHS-4,2015-16,mpi,Rural,0.079,index
+Karnataka,NFHS-5,2019-21,mpi,Rural,0.043,index
+Kerala,NFHS-4,2015-16,headcount_ratio,Rural,0.95,percent
+Kerala,NFHS-5,2019-21,headcount_ratio,Rural,0.76,percent
+Kerala,NFHS-4,2015-16,intensity,Rural,39.76,percent
+Kerala,NFHS-5,2019-21,intensity,Rural,37.14,percent
+Kerala,NFHS-4,2015-16,mpi,Rural,0.004,index
+Kerala,NFHS-5,2019-21,mpi,Rural,0.003,index
+Madhya Pradesh,NFHS-4,2015-16,headcount_ratio,Rural,45.9,percent
+Madhya Pradesh,NFHS-5,2019-21,headcount_ratio,Rural,25.32,percent
+Madhya Pradesh,NFHS-4,2015-16,intensity,Rural,47.57,percent
+Madhya Pradesh,NFHS-5,2019-21,intensity,Rural,43.82,percent
+Madhya Pradesh,NFHS-4,2015-16,mpi,Rural,0.218,index
+Madhya Pradesh,NFHS-5,2019-21,mpi,Rural,0.111,index
+Maharashtra,NFHS-4,2015-16,headcount_ratio,Rural,22.74,percent
+Maharashtra,NFHS-5,2019-21,headcount_ratio,Rural,11.49,percent
+Maharashtra,NFHS-4,2015-16,intensity,Rural,43.98,percent
+Maharashtra,NFHS-5,2019-21,intensity,Rural,41.94,percent
+Maharashtra,NFHS-4,2015-16,mpi,Rural,0.1,index
+Maharashtra,NFHS-5,2019-21,mpi,Rural,0.048,index
+Manipur,NFHS-4,2015-16,headcount_ratio,Rural,22.33,percent
+Manipur,NFHS-5,2019-21,headcount_ratio,Rural,10.95,percent
+Manipur,NFHS-4,2015-16,intensity,Rural,45.11,percent
+Manipur,NFHS-5,2019-21,intensity,Rural,42.2,percent
+Manipur,NFHS-4,2015-16,mpi,Rural,0.101,index
+Manipur,NFHS-5,2019-21,mpi,Rural,0.046,index
+Meghalaya,NFHS-4,2015-16,headcount_ratio,Rural,38.49,percent
+Meghalaya,NFHS-5,2019-21,headcount_ratio,Rural,32.43,percent
+Meghalaya,NFHS-4,2015-16,intensity,Rural,48.39,percent
+Meghalaya,NFHS-5,2019-21,intensity,Rural,48.17,percent
+Meghalaya,NFHS-4,2015-16,mpi,Rural,0.186,index
+Meghalaya,NFHS-5,2019-21,mpi,Rural,0.156,index
+Mizoram,NFHS-4,2015-16,headcount_ratio,Rural,20.45,percent
+Mizoram,NFHS-5,2019-21,headcount_ratio,Rural,10.77,percent
+Mizoram,NFHS-4,2015-16,intensity,Rural,47.95,percent
+Mizoram,NFHS-5,2019-21,intensity,Rural,45.86,percent
+Mizoram,NFHS-4,2015-16,mpi,Rural,0.098,index
+Mizoram,NFHS-5,2019-21,mpi,Rural,0.049,index
+Nagaland,NFHS-4,2015-16,headcount_ratio,Rural,32.73,percent
+Nagaland,NFHS-5,2019-21,headcount_ratio,Rural,19.88,percent
+Nagaland,NFHS-4,2015-16,intensity,Rural,46.65,percent
+Nagaland,NFHS-5,2019-21,intensity,Rural,42.67,percent
+Nagaland,NFHS-4,2015-16,mpi,Rural,0.153,index
+Nagaland,NFHS-5,2019-21,mpi,Rural,0.085,index
+Odisha,NFHS-4,2015-16,headcount_ratio,Rural,32.64,percent
+Odisha,NFHS-5,2019-21,headcount_ratio,Rural,17.72,percent
+Odisha,NFHS-4,2015-16,intensity,Rural,46.44,percent
+Odisha,NFHS-5,2019-21,intensity,Rural,44.58,percent
+Odisha,NFHS-4,2015-16,mpi,Rural,0.152,index
+Odisha,NFHS-5,2019-21,mpi,Rural,0.079,index
+Punjab,NFHS-4,2015-16,headcount_ratio,Rural,6.38,percent
+Punjab,NFHS-5,2019-21,headcount_ratio,Rural,4.74,percent
+Punjab,NFHS-4,2015-16,intensity,Rural,43.21,percent
+Punjab,NFHS-5,2019-21,intensity,Rural,41.19,percent
+Punjab,NFHS-4,2015-16,mpi,Rural,0.028,index
+Punjab,NFHS-5,2019-21,mpi,Rural,0.02,index
+Rajasthan,NFHS-4,2015-16,headcount_ratio,Rural,34.53,percent
+Rajasthan,NFHS-5,2019-21,headcount_ratio,Rural,18.62,percent
+Rajasthan,NFHS-4,2015-16,intensity,Rural,47.6,percent
+Rajasthan,NFHS-5,2019-21,intensity,Rural,42.8,percent
+Rajasthan,NFHS-4,2015-16,mpi,Rural,0.164,index
+Rajasthan,NFHS-5,2019-21,mpi,Rural,0.08,index
+Sikkim,NFHS-4,2015-16,headcount_ratio,Rural,4.25,percent
+Sikkim,NFHS-5,2019-21,headcount_ratio,Rural,3.75,percent
+Sikkim,NFHS-4,2015-16,intensity,Rural,41.15,percent
+Sikkim,NFHS-5,2019-21,intensity,Rural,41.22,percent
+Sikkim,NFHS-4,2015-16,mpi,Rural,0.018,index
+Sikkim,NFHS-5,2019-21,mpi,Rural,0.015,index
+Tamil Nadu,NFHS-4,2015-16,headcount_ratio,Rural,7.18,percent
+Tamil Nadu,NFHS-5,2019-21,headcount_ratio,Rural,2.9,percent
+Tamil Nadu,NFHS-4,2015-16,intensity,Rural,40.21,percent
+Tamil Nadu,NFHS-5,2019-21,intensity,Rural,38.84,percent
+Tamil Nadu,NFHS-4,2015-16,mpi,Rural,0.029,index
+Tamil Nadu,NFHS-5,2019-21,mpi,Rural,0.011,index
+Telangana,NFHS-4,2015-16,headcount_ratio,Rural,19.51,percent
+Telangana,NFHS-5,2019-21,headcount_ratio,Rural,7.51,percent
+Telangana,NFHS-4,2015-16,intensity,Rural,43.33,percent
+Telangana,NFHS-5,2019-21,intensity,Rural,40.88,percent
+Telangana,NFHS-4,2015-16,mpi,Rural,0.085,index
+Telangana,NFHS-5,2019-21,mpi,Rural,0.031,index
+Tripura,NFHS-4,2015-16,headcount_ratio,Rural,20.93,percent
+Tripura,NFHS-5,2019-21,headcount_ratio,Rural,16.47,percent
+Tripura,NFHS-4,2015-16,intensity,Rural,45.34,percent
+Tripura,NFHS-5,2019-21,intensity,Rural,42.84,percent
+Tripura,NFHS-4,2015-16,mpi,Rural,0.095,index
+Tripura,NFHS-5,2019-21,mpi,Rural,0.071,index
+Uttar Pradesh,NFHS-4,2015-16,headcount_ratio,Rural,44.29,percent
+Uttar Pradesh,NFHS-5,2019-21,headcount_ratio,Rural,26.35,percent
+Uttar Pradesh,NFHS-4,2015-16,intensity,Rural,47.66,percent
+Uttar Pradesh,NFHS-5,2019-21,intensity,Rural,44.89,percent
+Uttar Pradesh,NFHS-4,2015-16,mpi,Rural,0.211,index
+Uttar Pradesh,NFHS-5,2019-21,mpi,Rural,0.118,index
+Uttarakhand,NFHS-4,2015-16,headcount_ratio,Rural,21.87,percent
+Uttarakhand,NFHS-5,2019-21,headcount_ratio,Rural,10.84,percent
+Uttarakhand,NFHS-4,2015-16,intensity,Rural,43.75,percent
+Uttarakhand,NFHS-5,2019-21,intensity,Rural,41.13,percent
+Uttarakhand,NFHS-4,2015-16,mpi,Rural,0.096,index
+Uttarakhand,NFHS-5,2019-21,mpi,Rural,0.045,index
+West Bengal,NFHS-4,2015-16,headcount_ratio,Rural,25.66,percent
+West Bengal,NFHS-5,2019-21,headcount_ratio,Rural,15.15,percent
+West Bengal,NFHS-4,2015-16,intensity,Rural,45.39,percent
+West Bengal,NFHS-5,2019-21,intensity,Rural,42.26,percent
+West Bengal,NFHS-4,2015-16,mpi,Rural,0.116,index
+West Bengal,NFHS-5,2019-21,mpi,Rural,0.064,index
+Andaman and Nicobar Islands,NFHS-4,2015-16,headcount_ratio,Rural,6.75,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,headcount_ratio,Rural,2.71,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,intensity,Rural,40.79,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,intensity,Rural,41.55,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,mpi,Rural,0.028,index
+Andaman and Nicobar Islands,NFHS-5,2019-21,mpi,Rural,0.011,index
+Chandigarh,NFHS-4,2015-16,headcount_ratio,Rural,18.56,percent
+Chandigarh,NFHS-5,2019-21,headcount_ratio,Rural,3.88,percent
+Chandigarh,NFHS-4,2015-16,intensity,Rural,47.88,percent
+Chandigarh,NFHS-5,2019-21,intensity,Rural,38.1,percent
+Chandigarh,NFHS-4,2015-16,mpi,Rural,0.089,index
+Chandigarh,NFHS-5,2019-21,mpi,Rural,0.015,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,headcount_ratio,Rural,35.74,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,headcount_ratio,Rural,12.27,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,intensity,Rural,44.42,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,intensity,Rural,41.48,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,mpi,Rural,0.159,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,mpi,Rural,0.051,index
+Delhi,NFHS-4,2015-16,headcount_ratio,Rural,2.39,percent
+Delhi,NFHS-5,2019-21,headcount_ratio,Rural,2.57,percent
+Delhi,NFHS-4,2015-16,intensity,Rural,39.74,percent
+Delhi,NFHS-5,2019-21,intensity,Rural,42.72,percent
+Delhi,NFHS-4,2015-16,mpi,Rural,0.01,index
+Delhi,NFHS-5,2019-21,mpi,Rural,0.011,index
+Jammu and Kashmir,NFHS-4,2015-16,headcount_ratio,Rural,16.37,percent
+Jammu and Kashmir,NFHS-5,2019-21,headcount_ratio,Rural,6.1,percent
+Jammu and Kashmir,NFHS-4,2015-16,intensity,Rural,44.34,percent
+Jammu and Kashmir,NFHS-5,2019-21,intensity,Rural,42.29,percent
+Jammu and Kashmir,NFHS-4,2015-16,mpi,Rural,0.073,index
+Jammu and Kashmir,NFHS-5,2019-21,mpi,Rural,0.026,index
+Ladakh,NFHS-4,2015-16,headcount_ratio,Rural,16.2,percent
+Ladakh,NFHS-5,2019-21,headcount_ratio,Rural,3.89,percent
+Ladakh,NFHS-4,2015-16,intensity,Rural,40.27,percent
+Ladakh,NFHS-5,2019-21,intensity,Rural,41.44,percent
+Ladakh,NFHS-4,2015-16,mpi,Rural,0.065,index
+Ladakh,NFHS-5,2019-21,mpi,Rural,0.016,index
+Lakshadweep,NFHS-4,2015-16,headcount_ratio,Rural,1.16,percent
+Lakshadweep,NFHS-5,2019-21,headcount_ratio,Rural,0.36,percent
+Lakshadweep,NFHS-4,2015-16,intensity,Rural,42.86,percent
+Lakshadweep,NFHS-5,2019-21,intensity,Rural,35.71,percent
+Lakshadweep,NFHS-4,2015-16,mpi,Rural,0.005,index
+Lakshadweep,NFHS-5,2019-21,mpi,Rural,0.001,index
+Puducherry,NFHS-4,2015-16,headcount_ratio,Rural,3.33,percent
+Puducherry,NFHS-5,2019-21,headcount_ratio,Rural,0.71,percent
+Puducherry,NFHS-4,2015-16,intensity,Rural,36.74,percent
+Puducherry,NFHS-5,2019-21,intensity,Rural,38.9,percent
+Puducherry,NFHS-4,2015-16,mpi,Rural,0.012,index
+Puducherry,NFHS-5,2019-21,mpi,Rural,0.003,index
+Andhra Pradesh,NFHS-4,2015-16,headcount_ratio,Urban,4.63,percent
+Andhra Pradesh,NFHS-5,2019-21,headcount_ratio,Urban,2.2,percent
+Andhra Pradesh,NFHS-4,2015-16,intensity,Urban,42.97,percent
+Andhra Pradesh,NFHS-5,2019-21,intensity,Urban,38.77,percent
+Andhra Pradesh,NFHS-4,2015-16,mpi,Urban,0.02,index
+Andhra Pradesh,NFHS-5,2019-21,mpi,Urban,0.009,index
+Arunachal Pradesh,NFHS-4,2015-16,headcount_ratio,Urban,8.08,percent
+Arunachal Pradesh,NFHS-5,2019-21,headcount_ratio,Urban,5.9,percent
+Arunachal Pradesh,NFHS-4,2015-16,intensity,Urban,43.24,percent
+Arunachal Pradesh,NFHS-5,2019-21,intensity,Urban,41.53,percent
+Arunachal Pradesh,NFHS-4,2015-16,mpi,Urban,0.035,index
+Arunachal Pradesh,NFHS-5,2019-21,mpi,Urban,0.025,index
+Assam,NFHS-4,2015-16,headcount_ratio,Urban,9.94,percent
+Assam,NFHS-5,2019-21,headcount_ratio,Urban,6.88,percent
+Assam,NFHS-4,2015-16,intensity,Urban,43.57,percent
+Assam,NFHS-5,2019-21,intensity,Urban,42.61,percent
+Assam,NFHS-4,2015-16,mpi,Urban,0.043,index
+Assam,NFHS-5,2019-21,mpi,Urban,0.029,index
+Bihar,NFHS-4,2015-16,headcount_ratio,Urban,23.85,percent
+Bihar,NFHS-5,2019-21,headcount_ratio,Urban,16.67,percent
+Bihar,NFHS-4,2015-16,intensity,Urban,49.02,percent
+Bihar,NFHS-5,2019-21,intensity,Urban,45.95,percent
+Bihar,NFHS-4,2015-16,mpi,Urban,0.117,index
+Bihar,NFHS-5,2019-21,mpi,Urban,0.077,index
+Chhattisgarh,NFHS-4,2015-16,headcount_ratio,Urban,10.17,percent
+Chhattisgarh,NFHS-5,2019-21,headcount_ratio,Urban,4.59,percent
+Chhattisgarh,NFHS-4,2015-16,intensity,Urban,42.34,percent
+Chhattisgarh,NFHS-5,2019-21,intensity,Urban,41.69,percent
+Chhattisgarh,NFHS-4,2015-16,mpi,Urban,0.043,index
+Chhattisgarh,NFHS-5,2019-21,mpi,Urban,0.019,index
+Goa,NFHS-4,2015-16,headcount_ratio,Urban,3.34,percent
+Goa,NFHS-5,2019-21,headcount_ratio,Urban,0.12,percent
+Goa,NFHS-4,2015-16,intensity,Urban,40.84,percent
+Goa,NFHS-5,2019-21,intensity,Urban,33.94,percent
+Goa,NFHS-4,2015-16,mpi,Urban,0.014,index
+Goa,NFHS-5,2019-21,mpi,Urban,0.0,index
+Gujarat,NFHS-4,2015-16,headcount_ratio,Urban,6.49,percent
+Gujarat,NFHS-5,2019-21,headcount_ratio,Urban,3.81,percent
+Gujarat,NFHS-4,2015-16,intensity,Urban,44.19,percent
+Gujarat,NFHS-5,2019-21,intensity,Urban,41.79,percent
+Gujarat,NFHS-4,2015-16,mpi,Urban,0.029,index
+Gujarat,NFHS-5,2019-21,mpi,Urban,0.016,index
+Haryana,NFHS-4,2015-16,headcount_ratio,Urban,7.52,percent
+Haryana,NFHS-5,2019-21,headcount_ratio,Urban,4.26,percent
+Haryana,NFHS-4,2015-16,intensity,Urban,44.74,percent
+Haryana,NFHS-5,2019-21,intensity,Urban,43.0,percent
+Haryana,NFHS-4,2015-16,mpi,Urban,0.034,index
+Haryana,NFHS-5,2019-21,mpi,Urban,0.018,index
+Himachal Pradesh,NFHS-4,2015-16,headcount_ratio,Urban,1.46,percent
+Himachal Pradesh,NFHS-5,2019-21,headcount_ratio,Urban,2.96,percent
+Himachal Pradesh,NFHS-4,2015-16,intensity,Urban,47.61,percent
+Himachal Pradesh,NFHS-5,2019-21,intensity,Urban,49.27,percent
+Himachal Pradesh,NFHS-4,2015-16,mpi,Urban,0.007,index
+Himachal Pradesh,NFHS-5,2019-21,mpi,Urban,0.015,index
+Jharkhand,NFHS-4,2015-16,headcount_ratio,Urban,15.04,percent
+Jharkhand,NFHS-5,2019-21,headcount_ratio,Urban,8.67,percent
+Jharkhand,NFHS-4,2015-16,intensity,Urban,44.32,percent
+Jharkhand,NFHS-5,2019-21,intensity,Urban,43.24,percent
+Jharkhand,NFHS-4,2015-16,mpi,Urban,0.067,index
+Jharkhand,NFHS-5,2019-21,mpi,Urban,0.038,index
+Karnataka,NFHS-4,2015-16,headcount_ratio,Urban,4.92,percent
+Karnataka,NFHS-5,2019-21,headcount_ratio,Urban,3.22,percent
+Karnataka,NFHS-4,2015-16,intensity,Urban,42.22,percent
+Karnataka,NFHS-5,2019-21,intensity,Urban,40.47,percent
+Karnataka,NFHS-4,2015-16,mpi,Urban,0.021,index
+Karnataka,NFHS-5,2019-21,mpi,Urban,0.013,index
+Kerala,NFHS-4,2015-16,headcount_ratio,Urban,0.43,percent
+Kerala,NFHS-5,2019-21,headcount_ratio,Urban,0.32,percent
+Kerala,NFHS-4,2015-16,intensity,Urban,37.06,percent
+Kerala,NFHS-5,2019-21,intensity,Urban,36.36,percent
+Kerala,NFHS-4,2015-16,mpi,Urban,0.002,index
+Kerala,NFHS-5,2019-21,mpi,Urban,0.001,index
+Madhya Pradesh,NFHS-4,2015-16,headcount_ratio,Urban,13.72,percent
+Madhya Pradesh,NFHS-5,2019-21,headcount_ratio,Urban,7.1,percent
+Madhya Pradesh,NFHS-4,2015-16,intensity,Urban,44.62,percent
+Madhya Pradesh,NFHS-5,2019-21,intensity,Urban,42.51,percent
+Madhya Pradesh,NFHS-4,2015-16,mpi,Urban,0.061,index
+Madhya Pradesh,NFHS-5,2019-21,mpi,Urban,0.03,index
+Maharashtra,NFHS-4,2015-16,headcount_ratio,Urban,5.54,percent
+Maharashtra,NFHS-5,2019-21,headcount_ratio,Urban,3.07,percent
+Maharashtra,NFHS-4,2015-16,intensity,Urban,42.69,percent
+Maharashtra,NFHS-5,2019-21,intensity,Urban,40.96,percent
+Maharashtra,NFHS-4,2015-16,mpi,Urban,0.024,index
+Maharashtra,NFHS-5,2019-21,mpi,Urban,0.013,index
+Manipur,NFHS-4,2015-16,headcount_ratio,Urban,8.49,percent
+Manipur,NFHS-5,2019-21,headcount_ratio,Urban,3.43,percent
+Manipur,NFHS-4,2015-16,intensity,Urban,42.51,percent
+Manipur,NFHS-5,2019-21,intensity,Urban,40.42,percent
+Manipur,NFHS-4,2015-16,mpi,Urban,0.036,index
+Manipur,NFHS-5,2019-21,mpi,Urban,0.014,index
+Meghalaya,NFHS-4,2015-16,headcount_ratio,Urban,8.41,percent
+Meghalaya,NFHS-5,2019-21,headcount_ratio,Urban,8.14,percent
+Meghalaya,NFHS-4,2015-16,intensity,Urban,42.43,percent
+Meghalaya,NFHS-5,2019-21,intensity,Urban,45.4,percent
+Meghalaya,NFHS-4,2015-16,mpi,Urban,0.036,index
+Meghalaya,NFHS-5,2019-21,mpi,Urban,0.037,index
+Mizoram,NFHS-4,2015-16,headcount_ratio,Urban,1.4,percent
+Mizoram,NFHS-5,2019-21,headcount_ratio,Urban,0.58,percent
+Mizoram,NFHS-4,2015-16,intensity,Urban,41.39,percent
+Mizoram,NFHS-5,2019-21,intensity,Urban,41.68,percent
+Mizoram,NFHS-4,2015-16,mpi,Urban,0.006,index
+Mizoram,NFHS-5,2019-21,mpi,Urban,0.002,index
+Nagaland,NFHS-4,2015-16,headcount_ratio,Urban,10.7,percent
+Nagaland,NFHS-5,2019-21,headcount_ratio,Urban,6.14,percent
+Nagaland,NFHS-4,2015-16,intensity,Urban,44.23,percent
+Nagaland,NFHS-5,2019-21,intensity,Urban,42.2,percent
+Nagaland,NFHS-4,2015-16,mpi,Urban,0.047,index
+Nagaland,NFHS-5,2019-21,mpi,Urban,0.026,index
+Odisha,NFHS-4,2015-16,headcount_ratio,Urban,12.32,percent
+Odisha,NFHS-5,2019-21,headcount_ratio,Urban,5.42,percent
+Odisha,NFHS-4,2015-16,intensity,Urban,46.11,percent
+Odisha,NFHS-5,2019-21,intensity,Urban,43.15,percent
+Odisha,NFHS-4,2015-16,mpi,Urban,0.057,index
+Odisha,NFHS-5,2019-21,mpi,Urban,0.023,index
+Punjab,NFHS-4,2015-16,headcount_ratio,Urban,4.32,percent
+Punjab,NFHS-5,2019-21,headcount_ratio,Urban,4.76,percent
+Punjab,NFHS-4,2015-16,intensity,Urban,44.95,percent
+Punjab,NFHS-5,2019-21,intensity,Urban,41.27,percent
+Punjab,NFHS-4,2015-16,mpi,Urban,0.019,index
+Punjab,NFHS-5,2019-21,mpi,Urban,0.02,index
+Rajasthan,NFHS-4,2015-16,headcount_ratio,Urban,11.21,percent
+Rajasthan,NFHS-5,2019-21,headcount_ratio,Urban,4.54,percent
+Rajasthan,NFHS-4,2015-16,intensity,Urban,44.79,percent
+Rajasthan,NFHS-5,2019-21,intensity,Urban,41.39,percent
+Rajasthan,NFHS-4,2015-16,mpi,Urban,0.05,index
+Rajasthan,NFHS-5,2019-21,mpi,Urban,0.019,index
+Sikkim,NFHS-4,2015-16,headcount_ratio,Urban,2.8,percent
+Sikkim,NFHS-5,2019-21,headcount_ratio,Urban,0.51,percent
+Sikkim,NFHS-4,2015-16,intensity,Urban,41.36,percent
+Sikkim,NFHS-5,2019-21,intensity,Urban,38.44,percent
+Sikkim,NFHS-4,2015-16,mpi,Urban,0.012,index
+Sikkim,NFHS-5,2019-21,mpi,Urban,0.002,index
+Tamil Nadu,NFHS-4,2015-16,headcount_ratio,Urban,2.37,percent
+Tamil Nadu,NFHS-5,2019-21,headcount_ratio,Urban,1.41,percent
+Tamil Nadu,NFHS-4,2015-16,intensity,Urban,39.25,percent
+Tamil Nadu,NFHS-5,2019-21,intensity,Urban,38.37,percent
+Tamil Nadu,NFHS-4,2015-16,mpi,Urban,0.009,index
+Tamil Nadu,NFHS-5,2019-21,mpi,Urban,0.005,index
+Telangana,NFHS-4,2015-16,headcount_ratio,Urban,4.92,percent
+Telangana,NFHS-5,2019-21,headcount_ratio,Urban,2.73,percent
+Telangana,NFHS-4,2015-16,intensity,Urban,43.06,percent
+Telangana,NFHS-5,2019-21,intensity,Urban,40.7,percent
+Telangana,NFHS-4,2015-16,mpi,Urban,0.021,index
+Telangana,NFHS-5,2019-21,mpi,Urban,0.011,index
+Tripura,NFHS-4,2015-16,headcount_ratio,Urban,5.5,percent
+Tripura,NFHS-5,2019-21,headcount_ratio,Urban,4.69,percent
+Tripura,NFHS-4,2015-16,intensity,Urban,42.08,percent
+Tripura,NFHS-5,2019-21,intensity,Urban,41.26,percent
+Tripura,NFHS-4,2015-16,mpi,Urban,0.023,index
+Tripura,NFHS-5,2019-21,mpi,Urban,0.019,index
+Uttar Pradesh,NFHS-4,2015-16,headcount_ratio,Urban,17.72,percent
+Uttar Pradesh,NFHS-5,2019-21,headcount_ratio,Urban,11.57,percent
+Uttar Pradesh,NFHS-4,2015-16,intensity,Urban,47.14,percent
+Uttar Pradesh,NFHS-5,2019-21,intensity,Urban,44.36,percent
+Uttar Pradesh,NFHS-4,2015-16,mpi,Urban,0.084,index
+Uttar Pradesh,NFHS-5,2019-21,mpi,Urban,0.051,index
+Uttarakhand,NFHS-4,2015-16,headcount_ratio,Urban,9.89,percent
+Uttarakhand,NFHS-5,2019-21,headcount_ratio,Urban,7.0,percent
+Uttarakhand,NFHS-4,2015-16,intensity,Urban,46.8,percent
+Uttarakhand,NFHS-5,2019-21,intensity,Urban,45.03,percent
+Uttarakhand,NFHS-4,2015-16,mpi,Urban,0.046,index
+Uttarakhand,NFHS-5,2019-21,mpi,Urban,0.032,index
+West Bengal,NFHS-4,2015-16,headcount_ratio,Urban,11.56,percent
+West Bengal,NFHS-5,2019-21,headcount_ratio,Urban,5.04,percent
+West Bengal,NFHS-4,2015-16,intensity,Urban,46.02,percent
+West Bengal,NFHS-5,2019-21,intensity,Urban,42.92,percent
+West Bengal,NFHS-4,2015-16,mpi,Urban,0.053,index
+West Bengal,NFHS-5,2019-21,mpi,Urban,0.022,index
+Andaman and Nicobar Islands,NFHS-4,2015-16,headcount_ratio,Urban,0.97,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,headcount_ratio,Urban,1.6,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,intensity,Urban,37.76,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,intensity,Urban,37.96,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,mpi,Urban,0.004,index
+Andaman and Nicobar Islands,NFHS-5,2019-21,mpi,Urban,0.006,index
+Chandigarh,NFHS-4,2015-16,headcount_ratio,Urban,5.45,percent
+Chandigarh,NFHS-5,2019-21,headcount_ratio,Urban,3.51,percent
+Chandigarh,NFHS-4,2015-16,intensity,Urban,42.76,percent
+Chandigarh,NFHS-5,2019-21,intensity,Urban,47.55,percent
+Chandigarh,NFHS-4,2015-16,mpi,Urban,0.023,index
+Chandigarh,NFHS-5,2019-21,mpi,Urban,0.017,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,headcount_ratio,Urban,5.72,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,headcount_ratio,Urban,5.67,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,intensity,Urban,43.2,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,intensity,Urban,43.85,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,mpi,Urban,0.025,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,mpi,Urban,0.025,index
+Delhi,NFHS-4,2015-16,headcount_ratio,Urban,4.46,percent
+Delhi,NFHS-5,2019-21,headcount_ratio,Urban,3.45,percent
+Delhi,NFHS-4,2015-16,intensity,Urban,43.94,percent
+Delhi,NFHS-5,2019-21,intensity,Urban,41.98,percent
+Delhi,NFHS-4,2015-16,mpi,Urban,0.02,index
+Delhi,NFHS-5,2019-21,mpi,Urban,0.014,index
+Jammu and Kashmir,NFHS-4,2015-16,headcount_ratio,Urban,3.51,percent
+Jammu and Kashmir,NFHS-5,2019-21,headcount_ratio,Urban,1.09,percent
+Jammu and Kashmir,NFHS-4,2015-16,intensity,Urban,42.3,percent
+Jammu and Kashmir,NFHS-5,2019-21,intensity,Urban,39.26,percent
+Jammu and Kashmir,NFHS-4,2015-16,mpi,Urban,0.015,index
+Jammu and Kashmir,NFHS-5,2019-21,mpi,Urban,0.004,index
+Ladakh,NFHS-4,2015-16,headcount_ratio,Urban,3.02,percent
+Ladakh,NFHS-5,2019-21,headcount_ratio,Urban,2.0,percent
+Ladakh,NFHS-4,2015-16,intensity,Urban,41.82,percent
+Ladakh,NFHS-5,2019-21,intensity,Urban,39.27,percent
+Ladakh,NFHS-4,2015-16,mpi,Urban,0.013,index
+Ladakh,NFHS-5,2019-21,mpi,Urban,0.008,index
+Lakshadweep,NFHS-4,2015-16,headcount_ratio,Urban,2.0,percent
+Lakshadweep,NFHS-5,2019-21,headcount_ratio,Urban,1.32,percent
+Lakshadweep,NFHS-4,2015-16,intensity,Urban,34.69,percent
+Lakshadweep,NFHS-5,2019-21,intensity,Urban,36.52,percent
+Lakshadweep,NFHS-4,2015-16,mpi,Urban,0.007,index
+Lakshadweep,NFHS-5,2019-21,mpi,Urban,0.005,index
+Puducherry,NFHS-4,2015-16,headcount_ratio,Urban,0.98,percent
+Puducherry,NFHS-5,2019-21,headcount_ratio,Urban,0.91,percent
+Puducherry,NFHS-4,2015-16,intensity,Urban,41.33,percent
+Puducherry,NFHS-5,2019-21,intensity,Urban,37.72,percent
+Puducherry,NFHS-4,2015-16,mpi,Urban,0.004,index
+Puducherry,NFHS-5,2019-21,mpi,Urban,0.003,index
+Andhra Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,11.77,percent
+Andhra Pradesh,NFHS-4,2015-16,intensity,Not specified,43.28,percent
+Andhra Pradesh,NFHS-4,2015-16,mpi,Not specified,0.05,index
+Andhra Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,6.06,percent
+Andhra Pradesh,NFHS-5,2019-21,intensity,Not specified,41.12,percent
+Andhra Pradesh,NFHS-5,2019-21,mpi,Not specified,0.03,index
+Arunachal Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,24.23,percent
+Arunachal Pradesh,NFHS-4,2015-16,intensity,Not specified,47.25,percent
+Arunachal Pradesh,NFHS-4,2015-16,mpi,Not specified,0.12,index
+Arunachal Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,13.76,percent
+Arunachal Pradesh,NFHS-5,2019-21,intensity,Not specified,43.04,percent
+Arunachal Pradesh,NFHS-5,2019-21,mpi,Not specified,0.06,index
+Assam,NFHS-4,2015-16,headcount_ratio,Not specified,32.65,percent
+Assam,NFHS-4,2015-16,intensity,Not specified,47.88,percent
+Assam,NFHS-4,2015-16,mpi,Not specified,0.16,index
+Assam,NFHS-5,2019-21,headcount_ratio,Not specified,19.35,percent
+Assam,NFHS-5,2019-21,intensity,Not specified,44.41,percent
+Assam,NFHS-5,2019-21,mpi,Not specified,0.09,index
+Bihar,NFHS-4,2015-16,headcount_ratio,Not specified,51.89,percent
+Bihar,NFHS-4,2015-16,intensity,Not specified,51.01,percent
+Bihar,NFHS-4,2015-16,mpi,Not specified,0.27,index
+Bihar,NFHS-5,2019-21,headcount_ratio,Not specified,33.76,percent
+Bihar,NFHS-5,2019-21,intensity,Not specified,47.4,percent
+Bihar,NFHS-5,2019-21,mpi,Not specified,0.16,index
+Chhattisgarh,NFHS-4,2015-16,headcount_ratio,Not specified,29.9,percent
+Chhattisgarh,NFHS-4,2015-16,intensity,Not specified,44.64,percent
+Chhattisgarh,NFHS-4,2015-16,mpi,Not specified,0.13,index
+Chhattisgarh,NFHS-5,2019-21,headcount_ratio,Not specified,16.37,percent
+Chhattisgarh,NFHS-5,2019-21,intensity,Not specified,42.61,percent
+Chhattisgarh,NFHS-5,2019-21,mpi,Not specified,0.07,index
+Goa,NFHS-4,2015-16,headcount_ratio,Not specified,3.76,percent
+Goa,NFHS-4,2015-16,intensity,Not specified,40.13,percent
+Goa,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Goa,NFHS-5,2019-21,headcount_ratio,Not specified,0.84,percent
+Goa,NFHS-5,2019-21,intensity,Not specified,38.69,percent
+Goa,NFHS-5,2019-21,mpi,Not specified,0.0,index
+Gujarat,NFHS-4,2015-16,headcount_ratio,Not specified,18.47,percent
+Gujarat,NFHS-4,2015-16,intensity,Not specified,44.97,percent
+Gujarat,NFHS-4,2015-16,mpi,Not specified,0.08,index
+Gujarat,NFHS-5,2019-21,headcount_ratio,Not specified,11.66,percent
+Gujarat,NFHS-5,2019-21,intensity,Not specified,43.25,percent
+Gujarat,NFHS-5,2019-21,mpi,Not specified,0.05,index
+Haryana,NFHS-4,2015-16,headcount_ratio,Not specified,11.88,percent
+Haryana,NFHS-4,2015-16,intensity,Not specified,44.4,percent
+Haryana,NFHS-4,2015-16,mpi,Not specified,0.05,index
+Haryana,NFHS-5,2019-21,headcount_ratio,Not specified,7.07,percent
+Haryana,NFHS-5,2019-21,intensity,Not specified,43.34,percent
+Haryana,NFHS-5,2019-21,mpi,Not specified,0.03,index
+Himachal Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,7.59,percent
+Himachal Pradesh,NFHS-4,2015-16,intensity,Not specified,39.44,percent
+Himachal Pradesh,NFHS-4,2015-16,mpi,Not specified,0.03,index
+Himachal Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,4.93,percent
+Himachal Pradesh,NFHS-5,2019-21,intensity,Not specified,40.22,percent
+Himachal Pradesh,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Jharkhand,NFHS-4,2015-16,headcount_ratio,Not specified,42.1,percent
+Jharkhand,NFHS-4,2015-16,intensity,Not specified,47.92,percent
+Jharkhand,NFHS-4,2015-16,mpi,Not specified,0.2,index
+Jharkhand,NFHS-5,2019-21,headcount_ratio,Not specified,28.81,percent
+Jharkhand,NFHS-5,2019-21,intensity,Not specified,45.59,percent
+Jharkhand,NFHS-5,2019-21,mpi,Not specified,0.13,index
+Karnataka,NFHS-4,2015-16,headcount_ratio,Not specified,12.77,percent
+Karnataka,NFHS-4,2015-16,intensity,Not specified,42.76,percent
+Karnataka,NFHS-4,2015-16,mpi,Not specified,0.06,index
+Karnataka,NFHS-5,2019-21,headcount_ratio,Not specified,7.58,percent
+Karnataka,NFHS-5,2019-21,intensity,Not specified,41.21,percent
+Karnataka,NFHS-5,2019-21,mpi,Not specified,0.03,index
+Kerala,NFHS-4,2015-16,headcount_ratio,Not specified,0.7,percent
+Kerala,NFHS-4,2015-16,intensity,Not specified,38.99,percent
+Kerala,NFHS-4,2015-16,mpi,Not specified,0.0,index
+Kerala,NFHS-5,2019-21,headcount_ratio,Not specified,0.55,percent
+Kerala,NFHS-5,2019-21,intensity,Not specified,36.92,percent
+Kerala,NFHS-5,2019-21,mpi,Not specified,0.0,index
+Madhya Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,36.57,percent
+Madhya Pradesh,NFHS-4,2015-16,intensity,Not specified,47.25,percent
+Madhya Pradesh,NFHS-4,2015-16,mpi,Not specified,0.17,index
+Madhya Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,20.63,percent
+Madhya Pradesh,NFHS-5,2019-21,intensity,Not specified,43.7,percent
+Madhya Pradesh,NFHS-5,2019-21,mpi,Not specified,0.09,index
+Maharashtra,NFHS-4,2015-16,headcount_ratio,Not specified,14.8,percent
+Maharashtra,NFHS-4,2015-16,intensity,Not specified,43.76,percent
+Maharashtra,NFHS-4,2015-16,mpi,Not specified,0.07,index
+Maharashtra,NFHS-5,2019-21,headcount_ratio,Not specified,7.81,percent
+Maharashtra,NFHS-5,2019-21,intensity,Not specified,41.77,percent
+Maharashtra,NFHS-5,2019-21,mpi,Not specified,0.03,index
+Manipur,NFHS-4,2015-16,headcount_ratio,Not specified,16.96,percent
+Manipur,NFHS-4,2015-16,intensity,Not specified,44.61,percent
+Manipur,NFHS-4,2015-16,mpi,Not specified,0.08,index
+Manipur,NFHS-5,2019-21,headcount_ratio,Not specified,8.1,percent
+Manipur,NFHS-5,2019-21,intensity,Not specified,41.91,percent
+Manipur,NFHS-5,2019-21,mpi,Not specified,0.03,index
+Meghalaya,NFHS-4,2015-16,headcount_ratio,Not specified,32.54,percent
+Meghalaya,NFHS-4,2015-16,intensity,Not specified,48.08,percent
+Meghalaya,NFHS-4,2015-16,mpi,Not specified,0.16,index
+Meghalaya,NFHS-5,2019-21,headcount_ratio,Not specified,27.79,percent
+Meghalaya,NFHS-5,2019-21,intensity,Not specified,48.01,percent
+Meghalaya,NFHS-5,2019-21,mpi,Not specified,0.13,index
+Mizoram,NFHS-4,2015-16,headcount_ratio,Not specified,9.78,percent
+Mizoram,NFHS-4,2015-16,intensity,Not specified,47.42,percent
+Mizoram,NFHS-4,2015-16,mpi,Not specified,0.05,index
+Mizoram,NFHS-5,2019-21,headcount_ratio,Not specified,5.3,percent
+Mizoram,NFHS-5,2019-21,intensity,Not specified,45.62,percent
+Mizoram,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Nagaland,NFHS-4,2015-16,headcount_ratio,Not specified,25.16,percent
+Nagaland,NFHS-4,2015-16,intensity,Not specified,46.29,percent
+Nagaland,NFHS-4,2015-16,mpi,Not specified,0.12,index
+Nagaland,NFHS-5,2019-21,headcount_ratio,Not specified,15.43,percent
+Nagaland,NFHS-5,2019-21,intensity,Not specified,42.61,percent
+Nagaland,NFHS-5,2019-21,mpi,Not specified,0.07,index
+Odisha,NFHS-4,2015-16,headcount_ratio,Not specified,29.34,percent
+Odisha,NFHS-4,2015-16,intensity,Not specified,46.42,percent
+Odisha,NFHS-4,2015-16,mpi,Not specified,0.14,index
+Odisha,NFHS-5,2019-21,headcount_ratio,Not specified,15.68,percent
+Odisha,NFHS-5,2019-21,intensity,Not specified,44.5,percent
+Odisha,NFHS-5,2019-21,mpi,Not specified,0.07,index
+Punjab,NFHS-4,2015-16,headcount_ratio,Not specified,5.57,percent
+Punjab,NFHS-4,2015-16,intensity,Not specified,43.74,percent
+Punjab,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Punjab,NFHS-5,2019-21,headcount_ratio,Not specified,4.75,percent
+Punjab,NFHS-5,2019-21,intensity,Not specified,41.22,percent
+Punjab,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Rajasthan,NFHS-4,2015-16,headcount_ratio,Not specified,28.86,percent
+Rajasthan,NFHS-4,2015-16,intensity,Not specified,47.34,percent
+Rajasthan,NFHS-4,2015-16,mpi,Not specified,0.14,index
+Rajasthan,NFHS-5,2019-21,headcount_ratio,Not specified,15.31,percent
+Rajasthan,NFHS-5,2019-21,intensity,Not specified,42.7,percent
+Rajasthan,NFHS-5,2019-21,mpi,Not specified,0.07,index
+Sikkim,NFHS-4,2015-16,headcount_ratio,Not specified,3.82,percent
+Sikkim,NFHS-4,2015-16,intensity,Not specified,41.2,percent
+Sikkim,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Sikkim,NFHS-5,2019-21,headcount_ratio,Not specified,2.6,percent
+Sikkim,NFHS-5,2019-21,intensity,Not specified,41.02,percent
+Sikkim,NFHS-5,2019-21,mpi,Not specified,0.01,index
+Tamil Nadu,NFHS-4,2015-16,headcount_ratio,Not specified,4.76,percent
+Tamil Nadu,NFHS-4,2015-16,intensity,Not specified,39.97,percent
+Tamil Nadu,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Tamil Nadu,NFHS-5,2019-21,headcount_ratio,Not specified,2.2,percent
+Tamil Nadu,NFHS-5,2019-21,intensity,Not specified,38.7,percent
+Tamil Nadu,NFHS-5,2019-21,mpi,Not specified,0.01,index
+Telangana,NFHS-4,2015-16,headcount_ratio,Not specified,13.18,percent
+Telangana,NFHS-4,2015-16,intensity,Not specified,43.29,percent
+Telangana,NFHS-4,2015-16,mpi,Not specified,0.06,index
+Telangana,NFHS-5,2019-21,headcount_ratio,Not specified,5.88,percent
+Telangana,NFHS-5,2019-21,intensity,Not specified,40.85,percent
+Telangana,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Tripura,NFHS-4,2015-16,headcount_ratio,Not specified,16.62,percent
+Tripura,NFHS-4,2015-16,intensity,Not specified,45.03,percent
+Tripura,NFHS-4,2015-16,mpi,Not specified,0.08,index
+Tripura,NFHS-5,2019-21,headcount_ratio,Not specified,13.11,percent
+Tripura,NFHS-5,2019-21,intensity,Not specified,42.68,percent
+Tripura,NFHS-5,2019-21,mpi,Not specified,0.06,index
+Uttar Pradesh,NFHS-4,2015-16,headcount_ratio,Not specified,37.68,percent
+Uttar Pradesh,NFHS-4,2015-16,intensity,Not specified,47.6,percent
+Uttar Pradesh,NFHS-4,2015-16,mpi,Not specified,0.18,index
+Uttar Pradesh,NFHS-5,2019-21,headcount_ratio,Not specified,22.93,percent
+Uttar Pradesh,NFHS-5,2019-21,intensity,Not specified,44.83,percent
+Uttar Pradesh,NFHS-5,2019-21,mpi,Not specified,0.1,index
+Uttarakhand,NFHS-4,2015-16,headcount_ratio,Not specified,17.67,percent
+Uttarakhand,NFHS-4,2015-16,intensity,Not specified,44.35,percent
+Uttarakhand,NFHS-4,2015-16,mpi,Not specified,0.08,index
+Uttarakhand,NFHS-5,2019-21,headcount_ratio,Not specified,9.67,percent
+Uttarakhand,NFHS-5,2019-21,intensity,Not specified,41.99,percent
+Uttarakhand,NFHS-5,2019-21,mpi,Not specified,0.04,index
+West Bengal,NFHS-4,2015-16,headcount_ratio,Not specified,21.29,percent
+West Bengal,NFHS-4,2015-16,intensity,Not specified,45.5,percent
+West Bengal,NFHS-4,2015-16,mpi,Not specified,0.1,index
+West Bengal,NFHS-5,2019-21,headcount_ratio,Not specified,11.89,percent
+West Bengal,NFHS-5,2019-21,intensity,Not specified,42.35,percent
+West Bengal,NFHS-5,2019-21,mpi,Not specified,0.05,index
+Andaman and Nicobar Islands,NFHS-4,2015-16,headcount_ratio,Not specified,4.29,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,intensity,Not specified,40.5,percent
+Andaman and Nicobar Islands,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Andaman and Nicobar Islands,NFHS-5,2019-21,headcount_ratio,Not specified,2.3,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,intensity,Not specified,40.62,percent
+Andaman and Nicobar Islands,NFHS-5,2019-21,mpi,Not specified,0.01,index
+Chandigarh,NFHS-4,2015-16,headcount_ratio,Not specified,5.97,percent
+Chandigarh,NFHS-4,2015-16,intensity,Not specified,43.39,percent
+Chandigarh,NFHS-4,2015-16,mpi,Not specified,0.03,index
+Chandigarh,NFHS-5,2019-21,headcount_ratio,Not specified,3.52,percent
+Chandigarh,NFHS-5,2019-21,intensity,Not specified,47.41,percent
+Chandigarh,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,headcount_ratio,Not specified,19.58,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,intensity,Not specified,44.23,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-4,2015-16,mpi,Not specified,0.09,index
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,headcount_ratio,Not specified,9.21,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,intensity,Not specified,42.15,percent
+Dadra and Nagar Haveli and Daman and Diu,NFHS-5,2019-21,mpi,Not specified,0.04,index
+Delhi,NFHS-4,2015-16,headcount_ratio,Not specified,4.44,percent
+Delhi,NFHS-4,2015-16,intensity,Not specified,43.92,percent
+Delhi,NFHS-4,2015-16,mpi,Not specified,0.02,index
+Delhi,NFHS-5,2019-21,headcount_ratio,Not specified,3.43,percent
+Delhi,NFHS-5,2019-21,intensity,Not specified,41.99,percent
+Delhi,NFHS-5,2019-21,mpi,Not specified,0.01,index
+Jammu and Kashmir,NFHS-4,2015-16,headcount_ratio,Not specified,12.56,percent
+Jammu and Kashmir,NFHS-4,2015-16,intensity,Not specified,44.17,percent
+Jammu and Kashmir,NFHS-4,2015-16,mpi,Not specified,0.06,index
+Jammu and Kashmir,NFHS-5,2019-21,headcount_ratio,Not specified,4.8,percent
+Jammu and Kashmir,NFHS-5,2019-21,intensity,Not specified,42.11,percent
+Jammu and Kashmir,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Ladakh,NFHS-4,2015-16,headcount_ratio,Not specified,12.7,percent
+Ladakh,NFHS-4,2015-16,intensity,Not specified,40.37,percent
+Ladakh,NFHS-4,2015-16,mpi,Not specified,0.05,index
+Ladakh,NFHS-5,2019-21,headcount_ratio,Not specified,3.53,percent
+Ladakh,NFHS-5,2019-21,intensity,Not specified,41.2,percent
+Ladakh,NFHS-5,2019-21,mpi,Not specified,0.02,index
+Lakshadweep,NFHS-4,2015-16,headcount_ratio,Not specified,1.82,percent
+Lakshadweep,NFHS-4,2015-16,intensity,Not specified,35.8,percent
+Lakshadweep,NFHS-4,2015-16,mpi,Not specified,0.01,index
+Lakshadweep,NFHS-5,2019-21,headcount_ratio,Not specified,1.11,percent
+Lakshadweep,NFHS-5,2019-21,intensity,Not specified,36.47,percent
+Lakshadweep,NFHS-5,2019-21,mpi,Not specified,0.0,index
+Puducherry,NFHS-4,2015-16,headcount_ratio,Not specified,1.71,percent
+Puducherry,NFHS-4,2015-16,intensity,Not specified,38.55,percent
+Puducherry,NFHS-4,2015-16,mpi,Not specified,0.01,index
+Puducherry,NFHS-5,2019-21,headcount_ratio,Not specified,0.85,percent
+Puducherry,NFHS-5,2019-21,intensity,Not specified,38.03,percent
+Puducherry,NFHS-5,2019-21,mpi,Not specified,0.0,index

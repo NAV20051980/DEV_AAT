@@ -451,18 +451,24 @@ plt.rcParams.update({
     "figure.dpi": 300,
 })
 
-# Paths
-DATA_APP_DIR = os.path.join("..", "data", "app")
+# Paths: look first in local data/ folder (notebooks/data/), then fallback to ../data/app
+if os.path.exists(os.path.join("data", "app_dropout.csv")):
+    DATA_DIR = "data"
+elif os.path.exists(os.path.join("..", "data", "app", "app_dropout.csv")):
+    DATA_DIR = os.path.join("..", "data", "app")
+else:
+    DATA_DIR = os.path.join("data", "app")
+
 FIGS_DIR = os.path.join("figures")
 os.makedirs(FIGS_DIR, exist_ok=True)
 
 # Ingest core datasets
-df_dropout = pd.read_csv(os.path.join(DATA_APP_DIR, "app_dropout.csv"))
-df_retention = pd.read_csv(os.path.join(DATA_APP_DIR, "app_retention.csv"))
-df_transition = pd.read_csv(os.path.join(DATA_APP_DIR, "app_transition.csv"))
-df_ptr = pd.read_csv(os.path.join(DATA_APP_DIR, "app_ptr.csv"))
-df_mpi = pd.read_csv(os.path.join(DATA_APP_DIR, "app_mpi.csv"))
-df_heatmap = pd.read_csv(os.path.join(DATA_APP_DIR, "heatmap_secondary.csv"))
+df_dropout = pd.read_csv(os.path.join(DATA_DIR, "app_dropout.csv"))
+df_retention = pd.read_csv(os.path.join(DATA_DIR, "app_retention.csv"))
+df_transition = pd.read_csv(os.path.join(DATA_DIR, "app_transition.csv"))
+df_ptr = pd.read_csv(os.path.join(DATA_DIR, "app_ptr.csv"))
+df_mpi = pd.read_csv(os.path.join(DATA_DIR, "app_mpi.csv"))
+df_heatmap = pd.read_csv(os.path.join(DATA_DIR, "heatmap_secondary.csv"))
 
 print("Datasets successfully loaded:")
 print(f"  Dropout records: {len(df_dropout)}")
