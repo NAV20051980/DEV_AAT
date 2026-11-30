@@ -111,18 +111,26 @@ def _build_choropleth_map(
     # Separate valid data states from missing/NaN states
     valid_mask = merged["value"].notna()
     valid_df = merged[valid_mask].copy()
-    missing_df = merged[~valid_mask].copy()
+
+    # Build complete India boundary coverage independently of filtered data
+    all_geo_names = [
+        feat["properties"]["st_nm"]
+        for feat in geojson.get("features", [])
+        if feat.get("properties", {}).get("st_nm")
+    ]
+    covered_geo_names = set(valid_df["geojson_name"].dropna().tolist())
+    missing_geo_names = [name for name in all_geo_names if name not in covered_geo_names]
 
     fig = go.Figure()
 
-    # Base Trace 1: Missing / Unreported States (Colored Solid Grey, NEVER Zero)
-    if not missing_df.empty:
+    # Base Trace 1: Missing / Unreported States (Separate constant-colour grey layer, NEVER zero in data)
+    if missing_geo_names:
         fig.add_trace(
             go.Choropleth(
                 geojson=geojson,
                 featureidkey="properties.st_nm",
-                locations=missing_df["geojson_name"],
-                z=[0] * len(missing_df),
+                locations=missing_geo_names,
+                z=[1] * len(missing_geo_names),
                 colorscale=[[0, "#d3d3d3"], [1, "#d3d3d3"]],  # Solid neutral light grey
                 showscale=False,
                 name="Missing / outside filter",
@@ -136,8 +144,8 @@ def _build_choropleth_map(
     # Base Trace 2: Valid States with Measured Indicator
     if not valid_df.empty:
         # Choose continuous color scale:
-        # If dropout (higher is worse): Reds / YlOrRd
-        # If retention (higher is better): Greens / Viridis
+        # If dropout (higher is worse): custom blue/teal scale
+        # If retention (higher is better): Viridis
         color_scale = ["#263470", "#6372ef", "#61daf9"] if not reverse_color else "Viridis"
 
         min_val = float(valid_df["value"].min())
@@ -172,12 +180,14 @@ def _build_choropleth_map(
             )
         )
 
-    # Fit India geographic bounds
+    # Set explicit geographic bounds for India so the entire map stays visible regardless of filter
     fig.update_geos(
-        fitbounds="locations",
         visible=False,
         bgcolor="#111827",
         projection_type="mercator",
+        lonaxis_range=[67.0, 98.5],
+        lataxis_range=[6.0, 38.0],
+        center=dict(lat=22.5, lon=82.5),
     )
 
     fig.update_layout(

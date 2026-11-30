@@ -453,16 +453,24 @@ def render_objective_4(
     valid_df = merged[valid_mask].copy()
     missing_df = merged[~valid_mask].copy()
 
+    all_geo_names = [
+        feat["properties"]["st_nm"]
+        for feat in geojson.get("features", [])
+        if feat.get("properties", {}).get("st_nm")
+    ]
+    covered_geo_names = set(valid_df["geojson_name"].dropna().tolist())
+    missing_geo_names = [name for name in all_geo_names if name not in covered_geo_names]
+
     fig = go.Figure()
 
     # Trace 1: Grey base for missing states
-    if not missing_df.empty:
+    if missing_geo_names:
         fig.add_trace(
             go.Choropleth(
                 geojson=geojson,
                 featureidkey="properties.st_nm",
-                locations=missing_df["geojson_name"],
-                z=[0] * len(missing_df),
+                locations=missing_geo_names,
+                z=[1] * len(missing_geo_names),
                 colorscale=[[0, "#d3d3d3"], [1, "#d3d3d3"]],
                 showscale=False,
                 name="Missing / Unreported",
@@ -491,7 +499,14 @@ def render_objective_4(
             )
         )
 
-    fig.update_geos(fitbounds="locations", visible=False, projection_type="mercator")
+    fig.update_geos(
+        visible=False,
+        bgcolor="#111827",
+        projection_type="mercator",
+        lonaxis_range=[67.0, 98.5],
+        lataxis_range=[6.0, 38.0],
+        center=dict(lat=22.5, lon=82.5),
+    )
     fig.update_layout(
         title=f"India Secondary School Dropout Geographic Distribution ({yr})",
         margin=dict(l=10, r=10, t=50, b=10),
