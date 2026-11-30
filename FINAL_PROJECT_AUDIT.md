@@ -25,3 +25,9 @@ Created and verified [NAV20051980/DEV_AAT](https://github.com/NAV20051980/DEV_AA
 ## Faculty revision and final publication checkpoint
 
 The current working tree uses the openly licensed DataMeet boundary distributed through geoBoundaries. The original blob remains reachable. See the exact boundary and [release disposition](docs/PUBLICATION_CLEARANCE.md) for publisher extracts and historical objects. The ten-question evidence package passed local verification. Final project readiness is 91/100. Team authorization and approval to prepare a clean-history release were confirmed. The publisher data remains outside the independently tested publication tree.
+
+## Verified GitHub publication
+
+The separate clean-history root commit `bce6e11cbba82e0d001d79120fd070d29139c1b8` was pushed to private `NAV20051980/DEV_AAT:main` after team authorization and approval of the clean-history publication. GitHub's recursive tree matched all 33 local file paths and blob IDs. The sole remote branch was main. No inherited commits, publisher datasets or row-bearing chart exports were sent. The annotated working history remains local.
+
+The safe publication checkout starts with a setup screen before an authorised mount is attached. All eleven production views and the academic regression suite passed with the local authorised dataset mounted. Full cloud data hosting remains pending publisher clearance and provision of an accessible private mount.

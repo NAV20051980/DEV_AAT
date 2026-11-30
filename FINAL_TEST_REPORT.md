@@ -24,3 +24,4 @@ Screenshots are in `docs/screenshots/`. The baseline image shows the original Ov
 - The rebuilt coverage map matches all 36 supplied polygons. The national aggregate and the two separately named historical UTs are left unmapped. This avoids assigning historical records to a merged geometry.
 - The local server returned a healthy response. A publication-only file set and its hosted deployment remain unverified pending rights decisions. The private origin had no branches at verification.
 - The browser downloaded the Q1 evidence CSV and verified seven data rows.
+- The exact 33-file publication tree passed a code-only setup smoke test and rendered all 11 views when connected to the authorised local dataset. GitHub confirmed the private remote tree matched all 33 local paths and blob IDs after push.
