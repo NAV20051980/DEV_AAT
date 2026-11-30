@@ -10,6 +10,7 @@ import json
 import os
 import sys
 import tempfile
+import shutil
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -26,6 +27,8 @@ DATA_APP_DIR = os.path.join(ROOT_DIR, "data", "app")
 NOTEBOOKS_DIR = os.path.join(ROOT_DIR, "notebooks")
 FIGS_DIR = os.path.join(NOTEBOOKS_DIR, "figures")
 os.makedirs(FIGS_DIR, exist_ok=True)
+for filename in ("app_dropout.csv", "app_retention.csv", "app_transition.csv", "app_ptr.csv", "app_mpi.csv", "heatmap_secondary.csv"):
+    shutil.copyfile(os.path.join(DATA_APP_DIR, filename), os.path.join(NOTEBOOKS_DIR, "data", filename))
 
 # Set global plotting style
 sns.set_theme(style="whitegrid", font="sans-serif")
@@ -163,14 +166,14 @@ mpi_headcount = df_mpi[
     (df_mpi["indicator"] == "headcount_ratio") &
     (df_mpi["survey_round"] == "NFHS-5") &
     (df_mpi["location"] == "Not specified")
-][["state", "value"]].rename(columns={"value": "mpi_headcount"})
+][["state", "value"]].drop_duplicates().rename(columns={"value": "mpi_headcount"})
 
 drop_20_sec = drop_std[
     (drop_std["year"] == "2020-21") &
     (drop_std["level_group"] == "Secondary")
 ][["state", "value"]].rename(columns={"value": "secondary_dropout"})
 
-merged_mpi = pd.merge(drop_20_sec, mpi_headcount, on="state").dropna()
+merged_mpi = pd.merge(drop_20_sec, mpi_headcount, on="state", validate="one_to_one").dropna()
 n_mpi = len(merged_mpi)
 spearman_mpi = stats.spearmanr(merged_mpi["mpi_headcount"], merged_mpi["secondary_dropout"])
 pearson_mpi = stats.pearsonr(merged_mpi["mpi_headcount"], merged_mpi["secondary_dropout"])
@@ -216,7 +219,7 @@ drop_25_sec = drop_std[
     (drop_std["level_group"] == "Secondary")
 ][["state", "value"]].rename(columns={"value": "secondary_dropout"})
 
-merged_ptr = pd.merge(drop_25_sec, ptr_sec, on="state").dropna()
+merged_ptr = pd.merge(drop_25_sec, ptr_sec, on="state", validate="one_to_one").dropna()
 n_ptr = len(merged_ptr)
 spearman_ptr = stats.spearmanr(merged_ptr["ptr_secondary"], merged_ptr["secondary_dropout"])
 pearson_ptr = stats.pearsonr(merged_ptr["ptr_secondary"], merged_ptr["secondary_dropout"])
@@ -260,13 +263,13 @@ gender_sub = df_drop[
     (~df_drop["pre_merger"])
 ].dropna(subset=["value"])
 
-boys_vals = gender_sub[gender_sub["gender"] == "Boys"]["value"]
-girls_vals = gender_sub[gender_sub["gender"] == "Girls"]["value"]
+gender_pairs = gender_sub.pivot(index="state", columns="gender", values="value").dropna()
+boys_vals = gender_pairs["Boys"]
+girls_vals = gender_pairs["Girls"]
 n_boys = len(boys_vals)
 n_girls = len(girls_vals)
 
-mw_gender = stats.mannwhitneyu(boys_vals, girls_vals, alternative="two-sided")
-ttest_gender = stats.ttest_ind(boys_vals, girls_vals)
+ttest_gender = stats.ttest_rel(boys_vals, girls_vals)
 wilcoxon_gender = stats.wilcoxon(boys_vals.values, girls_vals.values)
 
 # Fig 6: Gender Disparity Distribution
@@ -302,13 +305,14 @@ social_sub = df_drop[
     (~df_drop["pre_merger"])
 ].dropna(subset=["value"])
 
-sc_vals = social_sub[social_sub["social_category"] == "SC"]["value"]
-st_vals = social_sub[social_sub["social_category"] == "ST"]["value"]
+social_pairs = social_sub.pivot(index="state", columns="social_category", values="value").dropna()
+sc_vals = social_pairs["SC"]
+st_vals = social_pairs["ST"]
 n_sc = len(sc_vals)
 n_st = len(st_vals)
 
-mw_social = stats.mannwhitneyu(st_vals, sc_vals, alternative="greater")
-ttest_social = stats.ttest_ind(st_vals, sc_vals)
+wilcoxon_social = stats.wilcoxon(st_vals, sc_vals, alternative="greater")
+ttest_social = stats.ttest_rel(st_vals, sc_vals)
 
 # Fig 7: SC vs ST Boxplot and Density
 fig, ax = plt.subplots(figsize=(9, 5.5))
@@ -316,7 +320,7 @@ sns.boxplot(data=social_sub, x="social_category", y="value", palette={"SC": "#dc
 sns.stripplot(data=social_sub, x="social_category", y="value", color="black", alpha=0.6, jitter=0.2, ax=ax)
 stats_text_social = (
     f"Sample sizes: n_SC = {n_sc}, n_ST = {n_st}\n"
-    f"Mann-Whitney U = {mw_social.statistic:.1f} (p = {mw_social.pvalue:.4f})\n"
+    f"Wilcoxon W = {wilcoxon_social.statistic:.1f} (p = {wilcoxon_social.pvalue:.4f})\n"
     f"t-test t = {ttest_social.statistic:.2f} (p = {ttest_social.pvalue:.4f})\n"
     f"ST Median = {st_vals.median():.1f}%, SC Median = {sc_vals.median():.1f}%"
 )
@@ -339,13 +343,13 @@ p_drop = drop_std[(drop_std["year"] == "2020-21") & (drop_std["level_group"] == 
 s_ret = df_ret[(df_ret["year"] == "2020-21") & (df_ret["level"] == "Secondary") & (df_ret["gender"] == "Total") & (~df_ret["pre_merger"])][["state", "value"]].rename(columns={"value": "Secondary Retention"})
 s_trans = df_trans[(df_trans["year"] == "2020-21") & (df_trans["level"] == "Secondary to Higher Secondary") & (df_trans["gender"] == "Total") & (~df_trans["pre_merger"])][["state", "value"]].rename(columns={"value": "Secondary Transition"})
 s_ptr_m = df_ptr[(df_ptr["year"] == "2020-21") & (df_ptr["level"] == "Secondary") & (df_ptr["management"] == "All")][["state", "value"]].rename(columns={"value": "Secondary PTR"})
-s_mpi_m = df_mpi[(df_mpi["indicator"] == "headcount_ratio") & (df_mpi["survey_round"] == "NFHS-5") & (df_mpi["location"] == "Not specified")][["state", "value"]].rename(columns={"value": "MPI Headcount"})
+s_mpi_m = df_mpi[(df_mpi["indicator"] == "headcount_ratio") & (df_mpi["survey_round"] == "NFHS-5") & (df_mpi["location"] == "Not specified")][["state", "value"]].drop_duplicates().rename(columns={"value": "MPI Headcount"})
 
-mv_df = s_drop.merge(p_drop, on="state", how="inner") \
-              .merge(s_ret, on="state", how="inner") \
-              .merge(s_trans, on="state", how="inner") \
-              .merge(s_ptr_m, on="state", how="inner") \
-              .merge(s_mpi_m, on="state", how="inner") \
+mv_df = s_drop.merge(p_drop, on="state", how="inner", validate="one_to_one") \
+              .merge(s_ret, on="state", how="inner", validate="one_to_one") \
+              .merge(s_trans, on="state", how="inner", validate="one_to_one") \
+              .merge(s_ptr_m, on="state", how="inner", validate="one_to_one") \
+              .merge(s_mpi_m, on="state", how="inner", validate="one_to_one") \
               .set_index("state")
 
 n_mv = len(mv_df)
@@ -464,16 +468,16 @@ os.makedirs(FIGS_DIR, exist_ok=True)
 
 # Ingest core datasets
 df_dropout = pd.read_csv(os.path.join(DATA_DIR, "app_dropout.csv"))
-df_retention = pd.read_csv(os.path.join(DATA_DIR, "app_retention.csv"))
-df_transition = pd.read_csv(os.path.join(DATA_DIR, "app_transition.csv"))
+df_ret = pd.read_csv(os.path.join(DATA_DIR, "app_retention.csv"))
+df_trans = pd.read_csv(os.path.join(DATA_DIR, "app_transition.csv"))
 df_ptr = pd.read_csv(os.path.join(DATA_DIR, "app_ptr.csv"))
 df_mpi = pd.read_csv(os.path.join(DATA_DIR, "app_mpi.csv"))
 df_heatmap = pd.read_csv(os.path.join(DATA_DIR, "heatmap_secondary.csv"))
 
 print("Datasets successfully loaded:")
 print(f"  Dropout records: {len(df_dropout)}")
-print(f"  Retention records: {len(df_retention)}")
-print(f"  Transition records: {len(df_transition)}")
+print(f"  Retention records: {len(df_ret)}")
+print(f"  Transition records: {len(df_trans)}")
 print(f"  PTR records: {len(df_ptr)}")
 print(f"  MPI records: {len(df_mpi)}")
 """))
@@ -623,14 +627,14 @@ mpi_headcount = df_mpi[
     (df_mpi["indicator"] == "headcount_ratio") &
     (df_mpi["survey_round"] == "NFHS-5") &
     (df_mpi["location"] == "Not specified")
-][["state", "value"]].rename(columns={"value": "mpi_headcount"})
+][["state", "value"]].drop_duplicates().rename(columns={"value": "mpi_headcount"})
 
 drop_20_sec = drop_std[
     (drop_std["year"] == "2020-21") &
     (drop_std["level_group"] == "Secondary")
 ][["state", "value"]].rename(columns={"value": "secondary_dropout"})
 
-merged_mpi = pd.merge(drop_20_sec, mpi_headcount, on="state").dropna()
+merged_mpi = pd.merge(drop_20_sec, mpi_headcount, on="state", validate="one_to_one").dropna()
 n_mpi = len(merged_mpi)
 
 spearman_mpi = stats.spearmanr(merged_mpi["mpi_headcount"], merged_mpi["secondary_dropout"])
@@ -683,7 +687,7 @@ drop_25_sec = drop_std[
     (drop_std["level_group"] == "Secondary")
 ][["state", "value"]].rename(columns={"value": "secondary_dropout"})
 
-merged_ptr = pd.merge(drop_25_sec, ptr_sec, on="state").dropna()
+merged_ptr = pd.merge(drop_25_sec, ptr_sec, on="state", validate="one_to_one").dropna()
 n_ptr = len(merged_ptr)
 
 spearman_ptr = stats.spearmanr(merged_ptr["ptr_secondary"], merged_ptr["secondary_dropout"])
@@ -726,7 +730,7 @@ plt.show()
 
 cells.append(make_markdown_cell("""### 3.2 Hypothesis Testing: Gender and Social Category Disparities
 
-We conduct formal non-parametric hypothesis testing (Mann-Whitney U, Wilcoxon signed-rank) and parametric t-tests to evaluate:
+We conduct formal paired Wilcoxon signed-rank tests and paired t-tests to evaluate:
 1. **Gender Hypothesis ($H_1$):** Secondary dropout rates differ significantly between Boys and Girls.
 2. **Social Inclusion Hypothesis ($H_2$):** Secondary dropout rates for Scheduled Tribe (ST) students are significantly higher than Scheduled Caste (SC) students.
 """))
@@ -741,21 +745,20 @@ gender_sub = df_dropout[
     (~df_dropout["pre_merger"])
 ].dropna(subset=["value"])
 
-boys_vals = gender_sub[gender_sub["gender"] == "Boys"]["value"]
-girls_vals = gender_sub[gender_sub["gender"] == "Girls"]["value"]
+gender_pairs = gender_sub.pivot(index="state", columns="gender", values="value").dropna()
+boys_vals = gender_pairs["Boys"]
+girls_vals = gender_pairs["Girls"]
 n_boys = len(boys_vals)
 n_girls = len(girls_vals)
 
-mw_gender = stats.mannwhitneyu(boys_vals, girls_vals, alternative="two-sided")
-ttest_gender = stats.ttest_ind(boys_vals, girls_vals)
+ttest_gender = stats.ttest_rel(boys_vals, girls_vals)
 wilcoxon_gender = stats.wilcoxon(boys_vals.values, girls_vals.values)
 
 print("--- Boys vs Girls Secondary Dropout Test Results (2025-26) ---")
 print(f"Sample sizes: n_Boys = {n_boys}, n_Girls = {n_girls}")
 print(f"Boys: Mean = {boys_vals.mean():.2f}%, Median = {boys_vals.median():.2f}%")
 print(f"Girls: Mean = {girls_vals.mean():.2f}%, Median = {girls_vals.median():.2f}%")
-print(f"Mann-Whitney U: statistic = {mw_gender.statistic:.1f}, p-value = {mw_gender.pvalue:.4f}")
-print(f"Independent t-test: t = {ttest_gender.statistic:.2f}, p-value = {ttest_gender.pvalue:.4f}")
+print(f"Paired t-test: t = {ttest_gender.statistic:.2f}, p-value = {ttest_gender.pvalue:.4f}")
 print(f"Paired Wilcoxon Signed-Rank: W = {wilcoxon_gender.statistic:.1f}, p-value = {wilcoxon_gender.pvalue:.2e}")
 
 # Figure 6
@@ -789,20 +792,21 @@ social_sub = df_dropout[
     (~df_dropout["pre_merger"])
 ].dropna(subset=["value"])
 
-sc_vals = social_sub[social_sub["social_category"] == "SC"]["value"]
-st_vals = social_sub[social_sub["social_category"] == "ST"]["value"]
+social_pairs = social_sub.pivot(index="state", columns="social_category", values="value").dropna()
+sc_vals = social_pairs["SC"]
+st_vals = social_pairs["ST"]
 n_sc = len(sc_vals)
 n_st = len(st_vals)
 
-mw_social = stats.mannwhitneyu(st_vals, sc_vals, alternative="greater")
-ttest_social = stats.ttest_ind(st_vals, sc_vals)
+wilcoxon_social = stats.wilcoxon(st_vals, sc_vals, alternative="greater")
+ttest_social = stats.ttest_rel(st_vals, sc_vals)
 
 print("--- SC vs ST Secondary Dropout Test Results (2024-25) ---")
 print(f"Sample sizes: n_SC = {n_sc}, n_ST = {n_st}")
 print(f"SC: Mean = {sc_vals.mean():.2f}%, Median = {sc_vals.median():.2f}%")
 print(f"ST: Mean = {st_vals.mean():.2f}%, Median = {st_vals.median():.2f}%")
-print(f"Mann-Whitney U (ST > SC): statistic = {mw_social.statistic:.1f}, p-value = {mw_social.pvalue:.4f}")
-print(f"Independent t-test: t = {ttest_social.statistic:.2f}, p-value = {ttest_social.pvalue:.4f}")
+print(f"Wilcoxon W (ST > SC): statistic = {wilcoxon_social.statistic:.1f}, p-value = {wilcoxon_social.pvalue:.4f}")
+print(f"Paired t-test: t = {ttest_social.statistic:.2f}, p-value = {ttest_social.pvalue:.4f}")
 
 # Figure 7
 fig, ax = plt.subplots(figsize=(9, 5.5))
@@ -810,7 +814,7 @@ sns.boxplot(data=social_sub, x="social_category", y="value", palette={"SC": "#dc
 sns.stripplot(data=social_sub, x="social_category", y="value", color="black", alpha=0.6, jitter=0.2, ax=ax)
 stats_text_social = (
     f"Sample sizes: n_SC = {n_sc}, n_ST = {n_st}\\n"
-    f"Mann-Whitney U = {mw_social.statistic:.1f} (p = {mw_social.pvalue:.4f})\\n"
+    f"Wilcoxon W = {wilcoxon_social.statistic:.1f} (p = {wilcoxon_social.pvalue:.4f})\\n"
     f"t-test t = {ttest_social.statistic:.2f} (p = {ttest_social.pvalue:.4f})\\n"
     f"ST Median = {st_vals.median():.1f}%, SC Median = {sc_vals.median():.1f}%"
 )
@@ -838,13 +842,13 @@ p_drop = drop_std[(drop_std["year"] == "2020-21") & (drop_std["level_group"] == 
 s_ret = df_ret[(df_ret["year"] == "2020-21") & (df_ret["level"] == "Secondary") & (df_ret["gender"] == "Total") & (~df_ret["pre_merger"])][["state", "value"]].rename(columns={"value": "Secondary Retention"})
 s_trans = df_trans[(df_trans["year"] == "2020-21") & (df_trans["level"] == "Secondary to Higher Secondary") & (df_trans["gender"] == "Total") & (~df_trans["pre_merger"])][["state", "value"]].rename(columns={"value": "Secondary Transition"})
 s_ptr_m = df_ptr[(df_ptr["year"] == "2020-21") & (df_ptr["level"] == "Secondary") & (df_ptr["management"] == "All")][["state", "value"]].rename(columns={"value": "Secondary PTR"})
-s_mpi_m = df_mpi[(df_mpi["indicator"] == "headcount_ratio") & (df_mpi["survey_round"] == "NFHS-5") & (df_mpi["location"] == "Not specified")][["state", "value"]].rename(columns={"value": "MPI Headcount"})
+s_mpi_m = df_mpi[(df_mpi["indicator"] == "headcount_ratio") & (df_mpi["survey_round"] == "NFHS-5") & (df_mpi["location"] == "Not specified")][["state", "value"]].drop_duplicates().rename(columns={"value": "MPI Headcount"})
 
-mv_df = s_drop.merge(p_drop, on="state", how="inner") \\
-              .merge(s_ret, on="state", how="inner") \\
-              .merge(s_trans, on="state", how="inner") \\
-              .merge(s_ptr_m, on="state", how="inner") \\
-              .merge(s_mpi_m, on="state", how="inner") \\
+mv_df = s_drop.merge(p_drop, on="state", how="inner", validate="one_to_one") \\
+              .merge(s_ret, on="state", how="inner", validate="one_to_one") \\
+              .merge(s_trans, on="state", how="inner", validate="one_to_one") \\
+              .merge(s_ptr_m, on="state", how="inner", validate="one_to_one") \\
+              .merge(s_mpi_m, on="state", how="inner", validate="one_to_one") \\
               .set_index("state")
 
 n_mv = len(mv_df)
@@ -892,10 +896,10 @@ cells.append(make_markdown_cell("""## 5. Statistical Synthesis & Export Verifica
 
 ### Core Empirical Findings:
 1. **Univariate Structure:** School dropout in India is fundamentally zero-inflated and positively skewed at lower educational stages (Primary zeros = $38.9\\%$), transitioning into a continuous, zero-free distribution with high variance at Secondary level (IQR = $7.25\\%$, max = $18.1\\%$).
-2. **Poverty as the Primary Predictor:** Multidimensional Poverty (MPI headcount ratio) exhibits a robust positive correlation with Secondary dropout ($\\rho = +0.663, p < 10^{-9}$), explaining over $40\\%$ of interstate variation.
-3. **Gender Inversion:** Boys suffer higher secondary dropout rates than girls across $86.1\\%$ of Indian states, with a national paired difference of $-2.40$ percentage points ($p < 0.001$).
-4. **Social Disadvantage:** Scheduled Tribe cohorts encounter the highest median secondary dropout rates ($14.55\\%$), followed by Scheduled Castes ($12.90\\%$), both significantly exceeding All-Category aggregates.
-5. **Structural Bottleneck:** School attrition peaks between Upper Primary and Secondary completion, with Higher Secondary retention falling to $51.9\\%$.
+2. **Poverty and dropout:** Report the matched-jurisdiction association and descriptive linear fit from the executed results. The sample is 36 jurisdictions and the fit is exploratory.
+3. **Gender comparisons:** The paired comparison uses one matched record per group within each jurisdiction. It does not estimate a pupil-weighted national difference.
+4. **Social-category comparisons:** The paired SC/ST test does not test either group against All Categories. Consult sample coverage before generalizing.
+5. **Progression:** Retention and transition use different definitions and may involve different reporting cohorts.
 
 ### Verified File Exports:
 - Summary Table: `notebooks/statistical_summary_table.csv`

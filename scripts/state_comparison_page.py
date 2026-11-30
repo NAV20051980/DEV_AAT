@@ -98,13 +98,14 @@ def _build_choropleth_map(
 
     # Merge full geo mapping with current dataset
     # Only keep actual state polygons (clean_name != 'India')
-    states_only_mapping = geo_mapping[geo_mapping["clean_name"] != "India"].copy()
+    states_only_mapping = geo_mapping[geo_mapping["matched"]].copy()
     merged = pd.merge(
         states_only_mapping,
         df,
         left_on="clean_name",
         right_on="state",
         how="left",
+        validate="one_to_one",
     )
 
     # Separate valid data states from missing/NaN states
@@ -124,7 +125,8 @@ def _build_choropleth_map(
                 z=[0] * len(missing_df),
                 colorscale=[[0, "#d3d3d3"], [1, "#d3d3d3"]],  # Solid neutral light grey
                 showscale=False,
-                name="Missing / Not Reported",
+                name="Missing / outside filter",
+                showlegend=True,
                 marker_line_color="#ffffff",
                 marker_line_width=0.8,
                 hovertemplate="<b>%{location}</b><br>Status: <i>No Data / Missing (NaN)</i><extra></extra>",
@@ -136,7 +138,7 @@ def _build_choropleth_map(
         # Choose continuous color scale:
         # If dropout (higher is worse): Reds / YlOrRd
         # If retention (higher is better): Greens / Viridis
-        color_scale = "YlOrRd" if not reverse_color else "Greens"
+        color_scale = ["#263470", "#6372ef", "#61daf9"] if not reverse_color else "Viridis"
 
         min_val = float(valid_df["value"].min())
         max_val = float(valid_df["value"].max())
@@ -174,6 +176,7 @@ def _build_choropleth_map(
     fig.update_geos(
         fitbounds="locations",
         visible=False,
+        bgcolor="#111827",
         projection_type="mercator",
     )
 
@@ -293,7 +296,7 @@ def render_state_comparison_page(filters: Optional[Dict[str, Any]] = None) -> No
             levels="Secondary",
             genders=selected_gender,
             social_categories=selected_social,
-            managements="All Managements",
+            managements=selected_mgt,
             include_pre_merger=include_pre_merger,
         )
         metric_title = f"Secondary Retention Rate ({selected_year})"
@@ -307,6 +310,9 @@ def render_state_comparison_page(filters: Optional[Dict[str, Any]] = None) -> No
                 options=["Secondary", "Primary", "Upper Primary", "Overall"],
                 index=0,
             )
+        if selected_mgt != "All Managements" or selected_gender != "Total" or selected_social != "All Categories":
+            st.info("Comparable aggregate PTR is unavailable for this selection. Government source records retain separate strata.")
+            return
         data_df = df_ptr[
             (df_ptr["year"] == selected_year) &
             (df_ptr["management"] == "All") &

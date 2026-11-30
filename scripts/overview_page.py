@@ -44,6 +44,7 @@ def render_overview_page(filters: Optional[Dict[str, Any]] = None) -> None:
     selected_social = filters.get("social_category", "All Categories")
     selected_mgt = filters.get("management", "All Managements")
     selected_states = filters.get("states", [])
+    selected_level = filters.get("level", "Secondary")
     include_pre_merger = filters.get("include_pre_merger", False)
 
     # 1. Page Header
@@ -68,7 +69,7 @@ def render_overview_page(filters: Optional[Dict[str, Any]] = None) -> None:
     kpi_drop = loaders.get_latest_national_metric(
         df_nat_rates,
         indicator="dropout_rate",
-        level="Secondary",
+        level=selected_level,
         gender=selected_gender,
         social_category=selected_social,
         management=selected_mgt,
@@ -79,7 +80,7 @@ def render_overview_page(filters: Optional[Dict[str, Any]] = None) -> None:
     kpi_ret = loaders.get_latest_national_metric(
         df_nat_rates,
         indicator="retention_rate",
-        level="Secondary",
+        level=selected_level,
         gender=selected_gender,
         social_category=selected_social,
         management=selected_mgt,
@@ -98,51 +99,62 @@ def render_overview_page(filters: Optional[Dict[str, Any]] = None) -> None:
     )
 
     # KPI 4: States / UTs Covered
-    drop_year_states = df_drop[
-        (df_drop["year"] == selected_year) &
-        (df_drop["pre_merger"] == include_pre_merger if not include_pre_merger else True)
-    ]["state"].dropna().unique()
-    num_states_covered = len(drop_year_states)
+    covered = loaders.filter_data(
+        df_drop, states=selected_states or None, years=selected_year,
+        levels=filters.get("level", "Secondary"), genders=selected_gender,
+        social_categories=selected_social, managements=selected_mgt,
+        include_pre_merger=include_pre_merger,
+    )
+    num_states_covered = covered.dropna(subset=["value"])["state"].nunique()
 
     # 5. Render KPI Cards
     st.subheader(f"Key National Indicators ({selected_year})")
-    col1, col2, col3, col4 = st.columns(4)
+    st.caption(f"{selected_mgt} · {selected_gender} · {selected_social} · national indicators")
+    ptr = loaders.get_latest_national_metric(
+        loaders.load_national(), "pupil_teacher_ratio", level=selected_level,
+        gender=selected_gender, social_category=selected_social,
+        management=selected_mgt, target_year=selected_year,
+    )
+    col1, col2, col3, col4, col5 = st.columns(5)
+    ratio = ptr["latest_value"]
+    col5.metric("National pupils per teacher", f"{ratio:.1f}" if pd.notna(ratio) else "N/A", border=True)
+    col5.caption(f"{selected_level} · {selected_year}")
 
     with col1:
         if pd.notna(kpi_drop["latest_value"]):
-            delta_val = f"{kpi_drop['change']:+.1f}%" if pd.notna(kpi_drop["change"]) else "N/A"
+            delta_val = f"{kpi_drop['change']:+.1f} pp" if pd.notna(kpi_drop["change"]) else "N/A"
             if kpi_drop.get("has_break"):
                 delta_val += " ⚠️ (Method Reform)"
             st.metric(
-                label="National Secondary Dropout",
+                label=f"National {selected_level} Dropout",
                 value=f"{kpi_drop['latest_value']:.1f}%",
                 delta=delta_val,
                 delta_color="inverse",  # Lower dropout is positive
-                help="Proportion of students enrolled in Class IX-X who discontinued schooling without completing Class X.",
+                help="Published dropout rate for the selected stage and reporting series.",
             )
             st.caption(f"Ref: {kpi_drop['latest_year']} ({kpi_drop['method_series']})")
         else:
-            st.metric(label="National Secondary Dropout", value="N/A", help="Data not reported for selection.")
+            st.metric(label=f"National {selected_level} Dropout", value="N/A", help="Data not reported for selection.")
 
     with col2:
         if pd.notna(kpi_ret["latest_value"]):
-            delta_val = f"{kpi_ret['change']:+.1f}%" if pd.notna(kpi_ret["change"]) else "N/A"
+            delta_val = f"{kpi_ret['change']:+.1f} pp" if pd.notna(kpi_ret["change"]) else "N/A"
             if kpi_ret.get("has_break"):
                 delta_val += " ⚠️ (Method Reform)"
             st.metric(
-                label="National Secondary Retention",
+                label=f"National {selected_level} Retention",
                 value=f"{kpi_ret['latest_value']:.1f}%",
                 delta=delta_val,
                 delta_color="normal",  # Higher retention is positive
-                help="Proportion of enrolled students who successfully remain enrolled through Secondary education.",
+                help="Published retention rate for the selected stage and reporting series.",
             )
             st.caption(f"Ref: {kpi_ret['latest_year']} ({kpi_ret['method_series']})")
         else:
-            st.metric(label="National Secondary Retention", value="N/A", help="Data not reported for selection.")
+            st.metric(label=f"National {selected_level} Retention", value="N/A", help="Data not reported for selection.")
 
     with col3:
         if pd.notna(kpi_trans["latest_value"]):
-            delta_val = f"{kpi_trans['change']:+.1f}%" if pd.notna(kpi_trans["change"]) else "N/A"
+            delta_val = f"{kpi_trans['change']:+.1f} pp" if pd.notna(kpi_trans["change"]) else "N/A"
             if kpi_trans.get("has_break"):
                 delta_val += " ⚠️ (Method Reform)"
             st.metric(
@@ -160,7 +172,7 @@ def render_overview_page(filters: Optional[Dict[str, Any]] = None) -> None:
         st.metric(
             label="States & UTs Covered",
             value=f"{num_states_covered}",
-            delta="Complete National Coverage" if num_states_covered >= 36 else None,
+
             help="Total number of States and Union Territories with validated UDISE+ returns.",
         )
         st.caption(f"Reporting entities in {selected_year}")

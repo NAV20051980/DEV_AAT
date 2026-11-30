@@ -1,0 +1,7 @@
+category,maximum,baseline,verified_revision,evidence
+Cleaning and QA,20,17,17,Tagged source tables and inherited 87/100 cleaning audit retained; source gaps persist
+Integration,20,14,18,Exact scope and one-to-one joins verified; incompatible PTR strata preserved separately
+Research and analysis,20,15,17,Corrected MPI and paired comparisons; nationwide Government coverage gaps
+Dashboard,20,16,18,Eleven rendered routes and scoped filters; limited cross-device coverage
+Submission reproducibility,20,10,16,Fresh local install and data and notebook replay; private release approval and cloud verification pending
+Total,100,72,86,Same five-category rubric

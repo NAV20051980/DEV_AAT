@@ -38,7 +38,12 @@ def render_sidebar_filters(
     if st is None:
         return {}
 
-    st.sidebar.header("🔍 Filter Data")
+    st.sidebar.header("Filter data")
+    if st.sidebar.button("Reset filters"):
+        for key in tuple(st.session_state):
+            if key.startswith("filters_"):
+                del st.session_state[key]
+        st.rerun()
 
     # 1. Academic Year Filter
     if available_years is None:
@@ -50,6 +55,7 @@ def render_sidebar_filters(
     if multi_year:
         selected_years = st.sidebar.multiselect(
             "Academic Years",
+        key="filters_years",
             options=available_years,
             default=available_years,
             help="Select one or more academic years to inspect trends."
@@ -63,6 +69,7 @@ def render_sidebar_filters(
         )
         selected_year = st.sidebar.selectbox(
             "Academic Year",
+        key="filters_year",
             options=available_years,
             index=default_idx,
             help="Select academic year for cross-sectional views."
@@ -79,6 +86,7 @@ def render_sidebar_filters(
 
     include_nep = st.sidebar.checkbox(
         "Show NEP / Non-standard Stages",
+        key="filters_nep",
         value=show_nep_levels,
         help="Include NEP 2020 transitional stages (Preparatory, Middle) and non-standard stages."
     )
@@ -86,24 +94,27 @@ def render_sidebar_filters(
     level_options = standard_levels + (nep_levels if include_nep else [])
     selected_level = st.sidebar.selectbox(
         "Educational Stage (Level)",
+        key="filters_level",
         options=level_options,
         index=level_options.index("Secondary") if "Secondary" in level_options else 0,
         help="Default is Secondary. Trends focus strictly on standard levels."
     )
 
     # 3. Gender Filter
-    gender_options = ["Total", "Boys", "Girls"]
+    gender_options = ["Total", "Boys", "Girls", "Not specified"]
     selected_gender = st.sidebar.selectbox(
         "Gender",
+        key="filters_gender",
         options=gender_options,
         index=0,  # 'Total'
         help="Default is 'Total' to avoid double-counting."
     )
 
     # 4. Social Category Filter
-    social_options = ["All Categories", "SC", "ST"]
+    social_options = ["All Categories", "SC", "ST", "Not specified"]
     selected_social = st.sidebar.selectbox(
         "Social Category",
+        key="filters_social",
         options=social_options,
         index=0,  # 'All Categories'
         help="Default is 'All Categories'. Small cohorts (SC/ST) in certain states require caution."
@@ -113,6 +124,7 @@ def render_sidebar_filters(
     mgt_options = ["All Managements", "Government"]
     selected_mgt = st.sidebar.selectbox(
         "School Management",
+        key="filters_management",
         options=mgt_options,
         index=0,  # 'All Managements'
         help="Default is 'All Managements'. PTR comparisons use 'All'."
@@ -129,6 +141,7 @@ def render_sidebar_filters(
 
     show_pre_merger = st.sidebar.checkbox(
         "Include Pre-merger UTs",
+        key="filters_history",
         value=False,
         help="Include historical Dadra & Nagar Haveli and Daman & Diu prior to merger."
     )
@@ -141,6 +154,7 @@ def render_sidebar_filters(
 
     selected_states = st.sidebar.multiselect(
         "States / UTs",
+        key="filters_states",
         options=all_state_options,
         default=[],
         help="Leave empty to analyze all states / national aggregate."
@@ -164,6 +178,9 @@ def render_series_banner(years_or_df: Union[Sequence[str], pd.DataFrame]) -> Non
     if st is None:
         return
 
+    years = years_or_df["year"].tolist() if isinstance(years_or_df, pd.DataFrame) else years_or_df
+    if "2025-26" in years:
+        st.caption("2025–26 source coverage varies by indicator and subgroup.")
     has_break, msg = loaders.detect_method_break(years_or_df)
     if has_break:
         st.warning(msg)
@@ -180,8 +197,8 @@ def render_small_cohort_caution(social_category: str) -> None:
         st.caption(
             f"⚠️ **Small-Cohort Statistical Caution ({social_category}):** "
             "Published dropout rates above 40% in certain States/UTs (e.g. Northeast tribal states, Andaman & Nicobar) "
-            "stem from extremely small demographic cohort denominators (< 0.5% of student population) rather than widespread "
-            "discontinuation. Do not use extreme minority values in cross-state rankings without noting cohort sizes."
+            "may be sensitive to small cohorts. The dashboard does not independently establish cohort sizes or the causes of "
+            "discontinuation. Interpret extreme values with the source denominator and coverage in view."
         )
 
 

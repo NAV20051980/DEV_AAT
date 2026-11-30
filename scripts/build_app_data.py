@@ -63,7 +63,7 @@ def apply_cleaning_rules(df):
         start_years = pd.to_numeric(df["year"].astype(str).str[:4], errors="coerce")
         df["method_series"] = np.where(
             start_years.isna(), np.nan,
-            np.where(start_years >= 2022, "student_wise", "school_wise")
+            np.where(start_years >= 2022, "student_wise", "school_wise").astype(object)
         )
         df["break_flag"] = np.where(
             start_years.isna(), False,
@@ -380,7 +380,7 @@ def step_bc():
     mpi = load("mpi_state_clean.csv")
     standardise_state(mpi, lookup)
     mpi_out = mpi[["state_ut", "survey_round", "reference_period", "indicator",
-                    "location_category", "value", "unit"]].copy()
+                    "location_category", "value", "unit", "source_id", "source_edition"]].copy()
     mpi_out = mpi_out.rename(columns={
         "state_ut": "state", "location_category": "location"
     })

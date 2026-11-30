@@ -385,16 +385,14 @@ def get_latest_national_metric(
         (national_rates_df["level"] == level)
     ]
 
-    if "gender" in sub.columns and gender in sub["gender"].values:
-        sub = sub[sub["gender"] == gender]
-    if "social_category" in sub.columns and social_category in sub["social_category"].values:
-        sub = sub[sub["social_category"] == social_category]
-    if "management" in sub.columns and management in sub["management"].values:
-        sub = sub[sub["management"] == management]
+    sub = sub[
+        sub["gender"].eq(gender) & sub["social_category"].eq(social_category)
+        & sub["management"].eq(management)
+    ].sort_values("year").reset_index(drop=True)
+    if sub["year"].duplicated().any():
+        raise ValueError("National indicator has multiple records for the same analytical key.")
 
-    sub = sub.sort_values("year").reset_index(drop=True)
-
-    if sub.empty:
+    if sub.empty or (target_year is not None and not sub["year"].eq(target_year).any()):
         return {
             "latest_year": None,
             "latest_value": np.nan,
@@ -424,6 +422,8 @@ def get_latest_national_metric(
         prev_yr = prev_row["year"]
         change = latest_val - prev_val if (pd.notna(latest_val) and pd.notna(prev_val)) else np.nan
         has_break = prev_row.get("method_series") != latest_row.get("method_series")
+        if has_break or int(latest_yr[:4]) - int(prev_yr[:4]) != 1:
+            change = np.nan
     else:
         prev_val = np.nan
         prev_yr = None

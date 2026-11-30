@@ -1,0 +1,9 @@
+# Fixes implemented
+
+- Exact school management, stage, selected year and demographic filters for national cards. Unsupported matches remain unavailable, and adjacent comparable years are required for a delta. Deltas use percentage points.
+- Scoped state comparison and map. Government retention cannot fall through to an all-school result. Government PTR source rows remain available in the explorer, where their geography and original indicator can be inspected without treating overlapping strata as equivalent ratios.
+- The 539 cleaned Government dropout rows comprise 222 comparable state-rate rows from Lok Sabha Q2444, 147 district-rate rows, 11 separate Kerala state-rate rows, and 159 counts. The main view uses the 222-row series. The Government explorer exposes the cleaner's original source categories and units so other observations can be studied in their own context.
+- The MPI table now carries source ID and source edition. The current NFHS-5 headcount duplicates agree in value. The application validates that agreement and validates the jurisdiction join. The notebook also validates all relevant merge cardinalities.
+- Paired gender and social-category analysis explicitly aligns rates by jurisdiction. The notebook, figures and snapshots were regenerated. Updated wording distinguishes reporting changes from causal effects.
+- Dark theme, grouped sidebar navigation, home page with evidence-based coverage, harmonised charts, executive overview, India map, research views, source explorer and methodology page. The shared filters include a reset action and allow explicitly selecting unspecified source labels.
+- Existing Streamlit caching remains in use. Source tables are selected on demand, the explorer limits each visible table page to 100 rows, and the runtime installs separately from Jupyter. No external data service is needed at application startup.

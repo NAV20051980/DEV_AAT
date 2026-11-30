@@ -37,6 +37,7 @@ except ImportError:
     px = None  # type: ignore
     go = None  # type: ignore
 
+from scripts.research_statistics import mpi_headcounts
 from scripts import loaders
 from scripts import ui_components
 
@@ -170,7 +171,7 @@ def render_objective_1(df_nat_rates: pd.DataFrame) -> None:
   - Upper Primary: **{piv.loc['2021-22', 'Upper Primary']:.1f}%**
   - Secondary: **{piv.loc['2021-22', 'Secondary']:.1f}%**
 - **Post-break surge (2022-23, student-wise electronic child-tracking reform):**
-  - Primary: **{piv.loc['2022-23', 'Primary']:.1f}%** (jump of **{piv.loc['2022-23', 'Primary'] - piv.loc['2021-22', 'Primary']:+.1f}** percentage points due to method transition)
+  - Primary: **{piv.loc['2022-23', 'Primary']:.1f}%** (jump of **{piv.loc['2022-23', 'Primary'] - piv.loc['2021-22', 'Primary']:+.1f}** percentage points across the methodology boundary; the values are not directly comparable)
   - Upper Primary: **{piv.loc['2022-23', 'Upper Primary']:.1f}%** (jump of **{piv.loc['2022-23', 'Upper Primary'] - piv.loc['2021-22', 'Upper Primary']:+.1f}** pp)
   - Secondary: **{piv.loc['2022-23', 'Secondary']:.1f}%** (jump of **{piv.loc['2022-23', 'Secondary'] - piv.loc['2021-22', 'Secondary']:+.1f}** pp)
 - **Latest figures (2025-26, student-wise):**
@@ -874,6 +875,7 @@ def render_objective_7(
     # Chart A: Retention Rate by Stage
     ret_stages = ["Primary", "Elementary", "Secondary", "Higher Secondary"]
     ret_sub = df_ret[
+        (df_ret["management"] == "All Managements") &
         (df_ret["year"] == latest_ret_yr) &
         (df_ret["gender"] == "Total") &
         (df_ret["level"].isin(ret_stages)) &
@@ -943,6 +945,7 @@ def render_objective_7(
         "Secondary to Higher Secondary",
     ]
     trans_sub = df_trans[
+        (df_trans["management"] == "All Managements") &
         (df_trans["year"] == latest_ret_yr) &
         (df_trans["level"].isin(trans_stages)) &
         (df_trans["gender"].isin(["Boys", "Girls", "Total"])) &
@@ -979,7 +982,7 @@ def render_objective_7(
 
     st.caption(
         "ℹ️ **Technical Note on Transition Rates > 100%:** Transition rates can mathematically exceed 100% in certain jurisdictions "
-        "because of grade repeaters re-entering the schooling cohort and interstate student immigration into higher grades."
+        "in the source. The available tables do not establish the reason for any individual value."
     )
 
     # Caption
@@ -1237,7 +1240,7 @@ def render_objective_9() -> None:
   - Lowest dropout state: **{lowest_s}** ({low_val:.1f}%)
   - Interstate spread: **{high_val - low_val:.1f} percentage points**
 - **Persistently high dropout states (≥ 15% in 3+ reporting years):** {', '.join(persistent_high)}
-- **Methodology reform impact:** A noticeable horizontal step-change is visible at the **2021-22 / 2022-23** boundary, where adoption of electronic student tracking (PEN) revealed previously unrecorded discontinuations across multiple states.
+- **Methodology reform impact:** A noticeable horizontal step-change is visible at the **2021-22 / 2022-23** boundary, where the reporting methodology changes. The size of underlying change cannot be isolated from these data.
             """
         )
 
@@ -1258,11 +1261,7 @@ def render_objective_10(
     st.header("Objective 10: Multidimensional Poverty & Resources vs Secondary Dropout")
 
     # MPI: NFHS-5 (2019-21) Headcount Ratio (Overall, Rural, Urban)
-    mpi_sub = df_mpi[
-        (df_mpi["indicator"] == "headcount_ratio") &
-        (df_mpi["survey_round"] == "NFHS-5") &
-        (df_mpi["location"] == "Not specified")
-    ][["state", "value"]].rename(columns={"value": "mpi_headcount_ratio"})
+    mpi_sub = mpi_headcounts(df_mpi)
 
     # Dropout: Secondary Total All Categories
     # We choose 2020-21 as it corresponds temporally with NFHS-5 (2019-21)
@@ -1283,8 +1282,8 @@ def render_objective_10(
     ][["state", "value"]].rename(columns={"value": "secondary_ptr"})
 
     # Merge datasets
-    merged = pd.merge(drop_sub, mpi_sub, on="state", how="inner")
-    merged = pd.merge(merged, ptr_sub, on="state", how="left").dropna(subset=["secondary_dropout", "mpi_headcount_ratio"])
+    merged = pd.merge(drop_sub, mpi_sub, on="state", how="inner", validate="one_to_one")
+    merged = pd.merge(merged, ptr_sub, on="state", how="left", validate="one_to_one").dropna(subset=["secondary_dropout", "mpi_headcount_ratio"])
 
     if merged.empty:
         st.info("No matching state records found across MPI and dropout datasets.")
@@ -1354,8 +1353,8 @@ def render_objective_10(
         st.markdown(
             f"""
 - **Sample size:** **{len(merged)} States and UTs** matched across UDISE+ and NFHS-5 MPI datasets.
-- **Spearman Rank Correlation (ρ):** **{rho:+.3f}** (p-value = **{p_val:.2e}**, statistically significant at p < 0.001)
-- **Correlation Strength:** A robust positive association: states with higher multidimensional poverty exhibit significantly higher secondary school dropout rates.
+- **Spearman Rank Correlation (ρ):** **{rho:+.3f}** (p-value = **{p_val:.2e}**)
+- **Correlation Strength:** This is an exploratory association between jurisdiction-level indicators. It does not establish causation or individual risk.
 - **Top Dual-Burden States (High Poverty & High Dropout):**
   - **Bihar:** MPI Poverty = **{float(merged[merged['state']=='Bihar']['mpi_headcount_ratio'].iloc[0]):.1f}%**, Secondary Dropout = **{float(merged[merged['state']=='Bihar']['secondary_dropout'].iloc[0]):.1f}%**
   - **Meghalaya:** MPI Poverty = **{float(merged[merged['state']=='Meghalaya']['mpi_headcount_ratio'].iloc[0]):.1f}%**, Secondary Dropout = **{float(merged[merged['state']=='Meghalaya']['secondary_dropout'].iloc[0]):.1f}%**
@@ -1364,6 +1363,7 @@ def render_objective_10(
   - **Kerala:** MPI Poverty = **{float(merged[merged['state']=='Kerala']['mpi_headcount_ratio'].iloc[0]):.1f}%**, Secondary Dropout = **{float(merged[merged['state']=='Kerala']['secondary_dropout'].iloc[0]):.1f}%**
   - **Puducherry:** MPI Poverty = **{float(merged[merged['state']=='Puducherry']['mpi_headcount_ratio'].iloc[0]):.1f}%**, Secondary Dropout = **{float(merged[merged['state']=='Puducherry']['secondary_dropout'].iloc[0]):.1f}%**
   - **Punjab:** MPI Poverty = **{float(merged[merged['state']=='Punjab']['mpi_headcount_ratio'].iloc[0]):.1f}%**, Secondary Dropout = **{float(merged[merged['state']=='Punjab']['secondary_dropout'].iloc[0]):.1f}%**
+- **Descriptive linear fit:** R² = {r_value**2:.3f}.
 - **Resource Context (Bubble Size):** Bubble dimensions reflect Secondary Pupil-Teacher Ratio (PTR).
             """
         )
@@ -1397,6 +1397,8 @@ def render_objectives_page(filters: Optional[Dict[str, Any]] = None) -> None:
         "Structured empirical inquiry into public school dropout patterns in India. "
         "Every figure, ratio, and statistic is computed dynamically from UDISE+ datasets."
     )
+
+    st.caption("All Managements contextual analysis. The year filter applies to the state rankings, map and distribution; other objectives retain their evidence periods.")
 
     # Active Series Banner
     ui_components.render_series_banner([selected_year] if selected_year else [])

@@ -1,32 +1,53 @@
-# Public School Dropout and Retention in India (UDISE+)
+# Public School Dropout and Retention Rates in India
 
-**Course:** BMSCE - 23CS5PCDEV  
-**Team Size:** 4  
+**Education Insights India** is an academic Streamlit dashboard for exploring school dropout, retention, transition, and reporting coverage across Indian states and union territories. The research asks where school progression weakens, which groups have different reported outcomes, and how state-level rates are associated with poverty and staffing.
 
-## Project Goal
-This project focuses on the exploratory analysis of public school dropout and retention across states in India using UDISE+ data. The central objective is to understand where, and for whom, are students leaving school or staying, and how has that changed over time. Through an interactive Streamlit and Plotly dashboard, alongside statistical analyses, the study highlights regional disparities, demographic patterns, and longitudinal trends without applying predictive or black-box modeling.
+## Explore
 
-## Folder Layout
+The dashboard groups 11 views into exploration, research and evidence. Start with the National Overview and its map, then explore trends, state rankings, progression, gender and social comparisons, poverty and staffing, and Government-school source records. Research Findings retains all ten course objectives. Data Explorer supports scoped filtering, source links, 100-row pages and CSV downloads.
 
-```text
-data/
-  incoming/        # Drop ALL CSV/MD/PY files here, unsorted
-  raw_small/       # Small cleaned CSVs (under 50 MB), tracked in git
-  big/             # Files 50 MB or larger, NEVER tracked in git
-  app/             # Small aggregated files the dashboard reads, tracked in git
-docs/              # Data dictionary, manifest, audit files, spec, objectives
-scripts/           # Data-building scripts
-pages/             # Streamlit pages (empty for now)
-notebooks/         # Chapter 8 statistics (empty for now)
-app.py             # Minimal Streamlit stub: page title and placeholder line
-requirements.txt   # Project dependencies
-README.md          # Project documentation
+## Architecture and research methods
+
+- `data/raw_small/` holds the team's cleaned, source-tagged inputs and QA evidence. The separate source and QA register describes how original observations were mapped, standardised and checked. Large underlying archives are outside this repository.
+- `scripts/build_app_data.py` and `scripts/apply_fixes_and_map.py` create the app-ready tables and geographic lookup. The app reads prepared files through cached loaders. Government records are shown separately from comparison series.
+- `app.py` defines Streamlit navigation. `scripts/dashboard.py` provides the landing page, scope-aware map and source explorer. Existing analysis modules provide Plotly figures and objective-specific downloads.
+- `notebooks/chapter8_statistics.ipynb` reproduces distributions, paired jurisdiction comparisons, Spearman correlations, a descriptive OLS fit and a correlation matrix. Source-equivalent MPI rows collapse to one analytical observation per state. Conflicting values fail validation.
+
+Primary references include the [UDISE+ archive](https://dashboard.udiseplus.gov.in/udiseplus-archive/), [Lok Sabha Q2444](https://www.sansad.in/getFile/loksabhaquestions/annex/179/AU2444.pdf?source=pqals), [NITI Aayog's National MPI 2023 report](https://www.niti.gov.in/sites/default/files/2023-07/National-Multidimentional-Poverty-Index-2023-Final-17th-July.pdf) and the source register at `data/raw_small/source_registry.csv`.
+
+## Findings and limitations
+
+Across 36 matched jurisdictions, 2020–21 all-school secondary dropout and the NFHS-5 MPI headcount are positively associated (Spearman ρ = 0.663, p = 1.05 × 10⁻⁵; descriptive OLS R² = 0.287). This ecological comparison cannot establish causation. Government retention is limited to a separately defined Tamil Nadu source series, and the verified Government transition table is empty. The 2022–23 reporting change divides two comparison periods. 2025–26 coverage varies by indicator and demographic. The original cleaning-quality score is 87/100.
+
+## Install and run
+
+Use Python 3.13 from the repository root.
+
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
-## Project rules
-1. **Libraries:** `pandas`, `numpy`, and `scipy` for all data work and statistics. NO machine learning of any kind (no scikit-learn, no clustering, no PCA, no predictive models).
-2. **Visualizations:** Dashboard charts use Plotly only. Notebook figures (Chapter 8) use Matplotlib and Seaborn only.
-3. **Data Handling:** Files of 50 MB or larger must never be loaded whole: use pandas with `usecols` and `chunksize`.
+To regenerate outputs and run the tests:
 
-## Where to put data
-Drop all files into `data/incoming/`, then run the sorting step.
+```sh
+python -m pip install -r requirements-analysis.txt
+python scripts/build_app_data.py
+python scripts/apply_fixes_and_map.py
+python scripts/build_chapter8_notebook.py
+python -m nbconvert --to notebook --execute --output /tmp/dev-aat-executed.ipynb notebooks/chapter8_statistics.ipynb
+python -m unittest discover -s tests -v
+python tests/interaction_matrix.py "$PWD"
+```
+
+## Deployment preparation
+
+After release clearance and push, connect Streamlit Community Cloud to the independent private repository and select branch `main`, entry point `app.py` and Python 3.13. The bundled app inputs need no credentials. Verify application visibility and test a signed-out session before sending evaluator links. A local run uses the same entry point. See [official deployment instructions](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) and [private app access guidance](https://docs.streamlit.io/deploy/streamlit-community-cloud/share-your-app).
+
+## Contributors
+
+The original team's Git history, code, datasets and QA documentation remain the foundation of this revision. Navaneet S contributed data collection, cleaning, standardisation and quality assurance, and prepared this independent revision. The original integration, analysis and visualisation are credited to the team. The independent workspace does not write to the [team repository](https://github.com/n-sindhuja/DEV_AAT).
+
+See the [technical fixes](FIXES_IMPLEMENTED.md), [research status](RESEARCH_OBJECTIVE_STATUS.md), [test report](FINAL_TEST_REPORT.md) and [release audit](FINAL_PROJECT_AUDIT.md).

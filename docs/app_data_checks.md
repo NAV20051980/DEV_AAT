@@ -2,27 +2,27 @@
 
 **Total files in `data/app/`:** 14
 
-**Total size of `data/app/`:** 3.18 MB
+**Total size of `data/app/`:** 3.16 MB
 ✅ **Validation Pass:** Total size is well under 50 MB limit.
 
 ## 1. Output Files Summary
 
 | Output File | Rows / Features | Columns | Size (KB) |
 | :--- | ---: | ---: | ---: |
-| `app_dropout.csv` | 3,734 rows | 15 | 519.1 |
-| `app_dropout_district.csv` | 590 rows | 14 | 66.6 |
-| `app_dropout_kerala.csv` | 47 rows | 13 | 5.0 |
-| `app_mpi.csv` | 864 rows | 7 | 51.1 |
-| `app_national.csv` | 4,316 rows | 15 | 858.8 |
-| `app_national_rates.csv` | 1,380 rows | 15 | 247.1 |
-| `app_national_retention.csv` | 75 rows | 14 | 9.3 |
-| `app_ptr.csv` | 10,546 rows | 5 | 473.0 |
-| `app_retention.csv` | 2,712 rows | 14 | 344.6 |
-| `app_state_lookup.csv` | 110 rows | 2 | 3.5 |
-| `app_transition.csv` | 2,277 rows | 14 | 325.3 |
-| `heatmap_secondary.csv` | 253 rows | 4 | 9.3 |
-| `india_states.geojson` | 38 features | N/A | 347.3 |
-| `state_geo_mapping.csv` | 39 rows | 3 | 1.2 |
+| `app_dropout.csv` | 3,734 rows | 15 | 515.4 |
+| `app_dropout_district.csv` | 590 rows | 14 | 66.0 |
+| `app_dropout_kerala.csv` | 47 rows | 13 | 4.9 |
+| `app_mpi.csv` | 864 rows | 9 | 66.3 |
+| `app_national.csv` | 4,316 rows | 15 | 854.6 |
+| `app_national_rates.csv` | 1,380 rows | 15 | 245.8 |
+| `app_national_retention.csv` | 75 rows | 14 | 9.2 |
+| `app_ptr.csv` | 10,546 rows | 5 | 462.7 |
+| `app_retention.csv` | 2,712 rows | 14 | 341.9 |
+| `app_state_lookup.csv` | 110 rows | 2 | 3.4 |
+| `app_transition.csv` | 2,277 rows | 14 | 323.1 |
+| `heatmap_secondary.csv` | 253 rows | 4 | 9.1 |
+| `india_states.geojson` | 38 features | N/A | 333.3 |
+| `state_geo_mapping.csv` | 39 rows | 3 | 1.1 |
 
 ## 2. Duplicate Rows Validation
 

@@ -225,7 +225,7 @@ def render_trends_page(filters: Optional[Dict[str, Any]] = None) -> None:
         )
 
         st.caption(
-            "ℹ️ Main trend charts filter on `management == 'All Managements'`, "
+            f"Main trend charts use {selected_mgt}. "
             f"`gender == '{selected_gender}'`, and `social_category == '{selected_social}'`."
         )
 
